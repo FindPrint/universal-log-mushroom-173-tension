@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,cap-diameter__min,ring-type__e,stem-width__largeur,SATURATED,NULL_CONTRADICTED,True
+class,cap-diameter__min,ring-type__e,gill-spacing__f,SATURATED,NULL_CONTRADICTED,True
+class,cap-diameter__min,ring-type__e,ring-type__g,SATURATED,SATURATED,False
+class,cap-diameter__min,ring-type__e,stem-root__manquant,SATURATED,NULL_CONTRADICTED,True
+class,cap-diameter__min,stem-width__largeur,gill-spacing__f,SATURATED,NULL_CONTRADICTED,True
+class,cap-diameter__min,stem-width__largeur,ring-type__g,SATURATED,SATURATED,False
+class,cap-diameter__min,stem-width__largeur,stem-root__manquant,SATURATED,SATURATED,False
+class,cap-diameter__min,gill-spacing__f,ring-type__g,SATURATED,TENSION_SPLIT,True
+class,cap-diameter__min,gill-spacing__f,stem-root__manquant,SATURATED,SATURATED,False
+class,cap-diameter__min,ring-type__g,stem-root__manquant,SATURATED,SATURATED,False

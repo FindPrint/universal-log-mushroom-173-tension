@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,Cap-surface__nb_modalites,stem-root__f,veil-color__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,stem-root__f,habitat__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,stem-root__f,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,stem-root__f,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,veil-color__e,habitat__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,veil-color__e,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,veil-color__e,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,habitat__l,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,habitat__l,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__nb_modalites,stem-surface__f,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False

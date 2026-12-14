@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,Cap-surface__s,Cap-surface__nb_modalites,Cap-surface__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,Cap-surface__nb_modalites,Cap-surface__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,Cap-surface__nb_modalites,ring-type__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,Cap-surface__nb_modalites,gill-spacing__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,Cap-surface__e,Cap-surface__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,Cap-surface__e,ring-type__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,Cap-surface__e,gill-spacing__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,Cap-surface__d,ring-type__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,Cap-surface__d,gill-spacing__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Cap-surface__s,ring-type__l,gill-spacing__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False

@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,does-bruise-or-bleed__f,family,cap-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,family,cap-shape__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,family,cap-shape__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,family,cap-shape__c,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,cap-color__u,cap-shape__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,cap-color__u,cap-shape__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,cap-color__u,cap-shape__c,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,cap-shape__f,cap-shape__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,cap-shape__f,cap-shape__c,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,does-bruise-or-bleed__f,cap-shape__b,cap-shape__c,NULL_CONTRADICTED,NULL_CONTRADICTED,False

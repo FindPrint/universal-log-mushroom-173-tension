@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,Spore-print-color__nb_modalites,Spore-print-color__r,ring-type__manquant,NULL_CONTRADICTED,SATURATED,True
+class,Spore-print-color__nb_modalites,Spore-print-color__r,gill-color__w,NULL_CONTRADICTED,SATURATED,True
+class,Spore-print-color__nb_modalites,Spore-print-color__r,veil-color__w,NULL_CONTRADICTED,SATURATED,True
+class,Spore-print-color__nb_modalites,Spore-print-color__r,gill-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Spore-print-color__nb_modalites,ring-type__manquant,gill-color__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Spore-print-color__nb_modalites,ring-type__manquant,veil-color__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Spore-print-color__nb_modalites,ring-type__manquant,gill-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Spore-print-color__nb_modalites,gill-color__w,veil-color__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Spore-print-color__nb_modalites,gill-color__w,gill-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,Spore-print-color__nb_modalites,veil-color__w,gill-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
