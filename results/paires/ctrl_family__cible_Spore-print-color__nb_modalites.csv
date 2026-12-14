@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,Spore-print-color__nb_modalites,Spore-print-color__k,ring-type__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__nb_modalites,Spore-print-color__k,does-bruise-or-bleed__nb_modalites,NULL_CONTRADICTED,DIVERGENT,True
+family,Spore-print-color__nb_modalites,Spore-print-color__k,ring-type__f,NULL_CONTRADICTED,DIVERGENT,True
+family,Spore-print-color__nb_modalites,Spore-print-color__k,gill-color__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__nb_modalites,ring-type__manquant,does-bruise-or-bleed__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__nb_modalites,ring-type__manquant,ring-type__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__nb_modalites,ring-type__manquant,gill-color__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__nb_modalites,does-bruise-or-bleed__nb_modalites,ring-type__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__nb_modalites,does-bruise-or-bleed__nb_modalites,gill-color__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__nb_modalites,ring-type__f,gill-color__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False

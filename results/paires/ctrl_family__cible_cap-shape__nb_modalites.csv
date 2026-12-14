@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,cap-shape__nb_modalites,Cap-surface__h,cap-color__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,Cap-surface__h,cap-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,Cap-surface__h,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,Cap-surface__h,veil-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,cap-color__l,cap-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,cap-color__l,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,cap-color__l,veil-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,cap-color__u,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,cap-color__u,veil-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-shape__nb_modalites,gill-attachment__manquant,veil-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False

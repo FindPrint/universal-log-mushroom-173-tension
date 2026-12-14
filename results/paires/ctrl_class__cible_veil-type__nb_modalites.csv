@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,veil-type__nb_modalites,Cap-surface__manquant,veil-color__manquant,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__nb_modalites,Cap-surface__manquant,gill-attachment__f,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__nb_modalites,Cap-surface__manquant,habitat__p,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__nb_modalites,Cap-surface__manquant,ring-type__manquant,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__nb_modalites,veil-color__manquant,gill-attachment__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-type__nb_modalites,veil-color__manquant,habitat__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-type__nb_modalites,veil-color__manquant,ring-type__manquant,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__nb_modalites,gill-attachment__f,habitat__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-type__nb_modalites,gill-attachment__f,ring-type__manquant,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__nb_modalites,habitat__p,ring-type__manquant,NULL_CONTRADICTED,SATURATED,True

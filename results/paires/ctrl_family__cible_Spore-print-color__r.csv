@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,Spore-print-color__r,Spore-print-color__g,has-ring__t,NULL_CONTRADICTED,SATURATED,True
+family,Spore-print-color__r,Spore-print-color__g,stem-color__g,NULL_CONTRADICTED,SATURATED,True
+family,Spore-print-color__r,Spore-print-color__g,Spore-print-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__r,Spore-print-color__g,season__u,NULL_CONTRADICTED,SATURATED,True
+family,Spore-print-color__r,has-ring__t,stem-color__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__r,has-ring__t,Spore-print-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__r,has-ring__t,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__r,stem-color__g,Spore-print-color__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__r,stem-color__g,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Spore-print-color__r,Spore-print-color__u,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False

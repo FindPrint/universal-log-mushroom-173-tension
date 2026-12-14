@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,Cap-surface__s,Cap-surface__e,class,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,Cap-surface__e,Cap-surface__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,Cap-surface__e,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,Cap-surface__e,Cap-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,class,Cap-surface__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,class,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,class,Cap-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,Cap-surface__k,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,Cap-surface__k,Cap-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__s,Cap-surface__y,Cap-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False

@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,Cap-surface__manquant,stem-surface__manquant,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,stem-surface__manquant,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,stem-surface__manquant,season__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,stem-surface__manquant,Spore-print-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,season__u,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,season__u,season__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,season__u,Spore-print-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,does-bruise-or-bleed__f,season__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,does-bruise-or-bleed__f,Spore-print-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,Cap-surface__manquant,season__nb_modalites,Spore-print-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False

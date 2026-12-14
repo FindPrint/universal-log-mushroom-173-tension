@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,does-bruise-or-bleed__f,ring-type__manquant,gill-spacing__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,ring-type__manquant,Cap-surface__i,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,ring-type__manquant,habitat__m,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,ring-type__manquant,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,gill-spacing__d,Cap-surface__i,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,gill-spacing__d,habitat__m,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,gill-spacing__d,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,Cap-surface__i,habitat__m,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,Cap-surface__i,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__f,habitat__m,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False

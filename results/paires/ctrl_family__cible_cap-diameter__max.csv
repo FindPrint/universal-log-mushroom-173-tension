@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,cap-diameter__max,stem-height__max,Cap-surface__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,stem-height__max,veil-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,stem-height__max,cap-shape__x,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,stem-height__max,cap-shape__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,Cap-surface__manquant,veil-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,Cap-surface__manquant,cap-shape__x,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,Cap-surface__manquant,cap-shape__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,veil-type__nb_modalites,cap-shape__x,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,veil-type__nb_modalites,cap-shape__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,cap-diameter__max,cap-shape__x,cap-shape__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False

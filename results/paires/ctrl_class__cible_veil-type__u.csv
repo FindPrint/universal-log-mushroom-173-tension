@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,veil-type__u,ring-type__manquant,Cap-surface__manquant,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__u,ring-type__manquant,stem-root__r,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__u,ring-type__manquant,has-ring__t,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__u,ring-type__manquant,Cap-surface__t,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__u,Cap-surface__manquant,stem-root__r,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__u,Cap-surface__manquant,has-ring__t,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__u,Cap-surface__manquant,Cap-surface__t,NULL_CONTRADICTED,SATURATED,True
+class,veil-type__u,stem-root__r,has-ring__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-type__u,stem-root__r,Cap-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-type__u,has-ring__t,Cap-surface__t,NULL_CONTRADICTED,SATURATED,True
