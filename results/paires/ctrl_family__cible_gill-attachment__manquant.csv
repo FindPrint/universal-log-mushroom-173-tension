@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,gill-attachment__manquant,cap-color__b,Cap-surface__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,cap-color__b,stem-root__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,cap-color__b,Cap-surface__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,cap-color__b,veil-type__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,Cap-surface__manquant,stem-root__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,Cap-surface__manquant,Cap-surface__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,Cap-surface__manquant,veil-type__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,stem-root__s,Cap-surface__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,stem-root__s,veil-type__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__manquant,Cap-surface__d,veil-type__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False

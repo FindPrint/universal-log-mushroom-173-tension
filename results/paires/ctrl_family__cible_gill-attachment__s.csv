@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,gill-attachment__s,gill-attachment__d,gill-attachment__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__s,gill-attachment__d,gill-attachment__a,NULL_CONTRADICTED,DIVERGENT,True
+family,gill-attachment__s,gill-attachment__d,veil-type__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__s,gill-attachment__d,stem-height__max,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__s,gill-attachment__nb_modalites,gill-attachment__a,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__s,gill-attachment__nb_modalites,veil-type__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__s,gill-attachment__nb_modalites,stem-height__max,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__s,gill-attachment__a,veil-type__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__s,gill-attachment__a,stem-height__max,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__s,veil-type__u,stem-height__max,NULL_CONTRADICTED,NULL_CONTRADICTED,False

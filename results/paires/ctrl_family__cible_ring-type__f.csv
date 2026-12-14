@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,ring-type__f,ring-type__e,stem-height__largeur,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,ring-type__e,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,ring-type__e,stem-root__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,ring-type__e,class,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,stem-height__largeur,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,stem-height__largeur,stem-root__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,stem-height__largeur,class,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,stem-surface__f,stem-root__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,stem-surface__f,class,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__f,stem-root__nb_modalites,class,NULL_CONTRADICTED,NULL_CONTRADICTED,False

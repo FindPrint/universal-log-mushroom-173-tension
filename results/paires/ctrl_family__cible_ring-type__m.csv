@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,ring-type__m,ring-type__g,ring-type__f,SATURATED,NULL_CONTRADICTED,True
+family,ring-type__m,ring-type__g,does-bruise-or-bleed__nb_modalites,SATURATED,NULL_CONTRADICTED,True
+family,ring-type__m,ring-type__g,stem-surface__manquant,SATURATED,NULL_CONTRADICTED,True
+family,ring-type__m,ring-type__g,gill-attachment__f,SATURATED,NULL_CONTRADICTED,True
+family,ring-type__m,ring-type__f,does-bruise-or-bleed__nb_modalites,SATURATED,NULL_CONTRADICTED,True
+family,ring-type__m,ring-type__f,stem-surface__manquant,SATURATED,NULL_CONTRADICTED,True
+family,ring-type__m,ring-type__f,gill-attachment__f,SATURATED,NULL_CONTRADICTED,True
+family,ring-type__m,does-bruise-or-bleed__nb_modalites,stem-surface__manquant,SATURATED,NULL_CONTRADICTED,True
+family,ring-type__m,does-bruise-or-bleed__nb_modalites,gill-attachment__f,SATURATED,SATURATED,False
+family,ring-type__m,stem-surface__manquant,gill-attachment__f,SATURATED,NULL_CONTRADICTED,True

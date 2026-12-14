@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,ring-type__r,ring-type__m,ring-type__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__r,ring-type__m,ring-type__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__r,ring-type__m,ring-type__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__r,ring-type__m,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__r,ring-type__l,ring-type__e,NULL_CONTRADICTED,DIVERGENT,True
+family,ring-type__r,ring-type__l,ring-type__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__r,ring-type__l,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__r,ring-type__e,ring-type__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__r,ring-type__e,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,ring-type__r,ring-type__p,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False

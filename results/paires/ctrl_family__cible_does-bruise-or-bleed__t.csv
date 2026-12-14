@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,does-bruise-or-bleed__t,ring-type__manquant,gill-attachment__x,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__t,ring-type__manquant,Cap-surface__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__t,ring-type__manquant,cap-shape__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__t,ring-type__manquant,Cap-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__t,gill-attachment__x,Cap-surface__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__t,gill-attachment__x,cap-shape__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__t,gill-attachment__x,Cap-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__t,Cap-surface__g,cap-shape__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__t,Cap-surface__g,Cap-surface__t,NULL_CONTRADICTED,DIVERGENT,True
+family,does-bruise-or-bleed__t,cap-shape__nb_modalites,Cap-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False

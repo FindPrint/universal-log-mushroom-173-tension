@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,does-bruise-or-bleed__nb_modalites,class,cap-shape__x,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,class,cap-shape__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,class,cap-shape__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,class,cap-shape__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,cap-shape__x,cap-shape__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,cap-shape__x,cap-shape__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,cap-shape__x,cap-shape__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,cap-shape__f,cap-shape__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,cap-shape__f,cap-shape__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,does-bruise-or-bleed__nb_modalites,cap-shape__p,cap-shape__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False

@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,habitat__u,ring-type__p,class,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,ring-type__p,habitat__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,ring-type__p,gill-color__o,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,ring-type__p,Spore-print-color__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,class,habitat__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,class,gill-color__o,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,class,Spore-print-color__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,habitat__g,gill-color__o,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,habitat__g,Spore-print-color__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,habitat__u,gill-color__o,Spore-print-color__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False

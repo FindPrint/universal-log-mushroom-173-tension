@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,gill-attachment__a,gill-attachment__manquant,gill-attachment__x,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__manquant,gill-attachment__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__manquant,gill-attachment__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__manquant,gill-attachment__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__x,gill-attachment__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__x,gill-attachment__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__x,gill-attachment__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__s,gill-attachment__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__s,gill-attachment__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__a,gill-attachment__nb_modalites,gill-attachment__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False

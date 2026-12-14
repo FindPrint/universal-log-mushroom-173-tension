@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,gill-attachment__nb_modalites,gill-attachment__p,cap-color__y,NULL_CONTRADICTED,DIVERGENT,True
+family,gill-attachment__nb_modalites,gill-attachment__p,gill-color__w,NULL_CONTRADICTED,DIVERGENT,True
+family,gill-attachment__nb_modalites,gill-attachment__p,habitat__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__nb_modalites,gill-attachment__p,gill-color__p,NULL_CONTRADICTED,DIVERGENT,True
+family,gill-attachment__nb_modalites,cap-color__y,gill-color__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__nb_modalites,cap-color__y,habitat__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__nb_modalites,cap-color__y,gill-color__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__nb_modalites,gill-color__w,habitat__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__nb_modalites,gill-color__w,gill-color__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,gill-attachment__nb_modalites,habitat__w,gill-color__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
