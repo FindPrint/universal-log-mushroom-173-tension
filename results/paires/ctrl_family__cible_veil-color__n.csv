@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,veil-color__n,veil-color__u,habitat__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,veil-color__u,ring-type__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,veil-color__u,stem-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,veil-color__u,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,habitat__g,ring-type__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,habitat__g,stem-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,habitat__g,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,ring-type__e,stem-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,ring-type__e,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__n,stem-color__y,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False

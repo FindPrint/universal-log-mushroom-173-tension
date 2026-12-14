@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,season__s,ring-type__manquant,stem-color__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,ring-type__manquant,ring-type__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,ring-type__manquant,gill-color__n,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,ring-type__manquant,does-bruise-or-bleed__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,stem-color__b,ring-type__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,stem-color__b,gill-color__n,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,stem-color__b,does-bruise-or-bleed__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,ring-type__l,gill-color__n,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,ring-type__l,does-bruise-or-bleed__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,season__s,gill-color__n,does-bruise-or-bleed__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False

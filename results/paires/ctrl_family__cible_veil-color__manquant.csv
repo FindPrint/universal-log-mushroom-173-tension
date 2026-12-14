@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,veil-color__manquant,cap-color__r,season__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,cap-color__r,ring-type__r,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,cap-color__r,gill-attachment__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,cap-color__r,veil-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,season__nb_modalites,ring-type__r,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,season__nb_modalites,gill-attachment__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,season__nb_modalites,veil-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,ring-type__r,gill-attachment__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,ring-type__r,veil-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,veil-color__manquant,gill-attachment__s,veil-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False

@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,stem-height__max,stem-height__largeur,ring-type__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,stem-height__largeur,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,stem-height__largeur,Cap-surface__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,stem-height__largeur,stem-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,ring-type__manquant,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,ring-type__manquant,Cap-surface__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,ring-type__manquant,stem-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,season__u,Cap-surface__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,season__u,stem-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-height__max,Cap-surface__manquant,stem-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False

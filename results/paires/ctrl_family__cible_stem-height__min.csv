@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,stem-height__min,ring-type__manquant,Spore-print-color__manquant,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,ring-type__manquant,stem-height__largeur,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,ring-type__manquant,class,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,ring-type__manquant,ring-type__g,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,Spore-print-color__manquant,stem-height__largeur,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,Spore-print-color__manquant,class,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,Spore-print-color__manquant,ring-type__g,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,stem-height__largeur,class,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,stem-height__largeur,ring-type__g,DIVERGENT,NULL_CONTRADICTED,True
+family,stem-height__min,class,ring-type__g,DIVERGENT,NULL_CONTRADICTED,True

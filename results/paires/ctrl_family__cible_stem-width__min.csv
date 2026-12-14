@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,stem-width__min,veil-color__manquant,does-bruise-or-bleed__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-width__min,veil-color__manquant,cap-color__r,NULL_CONTRADICTED,DIVERGENT,True
+family,stem-width__min,veil-color__manquant,veil-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-width__min,veil-color__manquant,gill-spacing__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-width__min,does-bruise-or-bleed__t,cap-color__r,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-width__min,does-bruise-or-bleed__t,veil-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-width__min,does-bruise-or-bleed__t,gill-spacing__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-width__min,cap-color__r,veil-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-width__min,cap-color__r,gill-spacing__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-width__min,veil-color__nb_modalites,gill-spacing__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False

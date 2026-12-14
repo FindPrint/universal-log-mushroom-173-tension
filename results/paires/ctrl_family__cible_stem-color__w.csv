@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+family,stem-color__w,stem-color__o,stem-color__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-color__w,stem-color__o,stem-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-color__w,stem-color__o,stem-surface__f,NULL_CONTRADICTED,DIVERGENT,True
+family,stem-color__w,stem-color__o,stem-root__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-color__w,stem-color__b,stem-color__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-color__w,stem-color__b,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-color__w,stem-color__b,stem-root__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-color__w,stem-color__nb_modalites,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-color__w,stem-color__nb_modalites,stem-root__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+family,stem-color__w,stem-surface__f,stem-root__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
