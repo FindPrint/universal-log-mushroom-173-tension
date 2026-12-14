@@ -1,0 +1,6390 @@
+{
+ "comptes": {
+  "moteur1": 47424,
+  "paires": 3040,
+  "champion": 7600,
+  "total": 58064
+ },
+ "comptes_geles": {
+  "moteur1": 47424,
+  "paires": 3040,
+  "champion": 7600,
+  "total": 58064
+ },
+ "sha256": {
+  "results/moteur1_rotations_signatures.csv": "e7711b98710e82d480dbd6cd8a08b880c9050a4bd62b5ca1805c779838a9f7d9",
+  "results/moteur1_paires_top5.csv": "6d1c4b8c50b671911a187ac32c0b10cbddc8f7c828472855af4cc04d90f0aca6",
+  "results/champion_signatures.csv": "6dafd83638ff48fc84ca83ee08d575d627239bc8fe670cf306627cdb3636a1d9",
+  "data/mushrooms_173_encoded.csv": "7ecb60be8f07ce9d27c8d3b0156b292d0f49117aa662b9e1c2c4683c9fd59024",
+  "data/mapping_encodage.json": "2a68916baa8c2e5eecbceb99d4d3fb823cc50fd008094f8e3a8359ac2d1b6060",
+  "campaign.log": "c43e88a6cffb1199d83230cac23a62f01a2e974476e0e9fb599a26f6d04bdba8"
+ },
+ "checkpoints": {
+  "moteur1": 306,
+  "paires": 304,
+  "champion": 304
+ },
+ "moteur1": {
+  "full_n": 304,
+  "full_verdicts": {
+   "NULL_CONTRADICTED": 285,
+   "DIVERGENT": 12,
+   "SATURATED": 5,
+   "TENSION_SPLIT": 2
+  },
+  "all_verdicts": {
+   "NULL_CONTRADICTED": 44074,
+   "DIVERGENT": 2008,
+   "SATURATED": 1056,
+   "TENSION_SPLIT": 285,
+   "CRITICAL": 1
+  },
+  "par_loupe": {
+   "class": {
+    "full_n": 152,
+    "full_verdicts": {
+     "NULL_CONTRADICTED": 144,
+     "DIVERGENT": 3,
+     "SATURATED": 3,
+     "TENSION_SPLIT": 2
+    },
+    "ablation": {
+     "changes": 1281,
+     "n": 22952,
+     "taux": 0.055812129661903104
+    },
+    "transitions_ablation": {
+     "NULL_CONTRADICTED -> SATURATED": 477,
+     "NULL_CONTRADICTED -> DIVERGENT": 209,
+     "SATURATED -> NULL_CONTRADICTED": 187,
+     "DIVERGENT -> NULL_CONTRADICTED": 147,
+     "TENSION_SPLIT -> SATURATED": 104,
+     "SATURATED -> TENSION_SPLIT": 104,
+     "SATURATED -> DIVERGENT": 25,
+     "TENSION_SPLIT -> NULL_CONTRADICTED": 24,
+     "NULL_CONTRADICTED -> TENSION_SPLIT": 4
+    },
+    "add": {
+     "ADD_ALL": {
+      "changes": 18,
+      "n": 152,
+      "taux": 0.11842105263157894
+     },
+     "ADD_entropie_rang": {
+      "changes": 15,
+      "n": 152,
+      "taux": 0.09868421052631579
+     },
+     "ADD_nb_modalites_rares": {
+      "changes": 13,
+      "n": 152,
+      "taux": 0.08552631578947369
+     },
+     "ADD_rarete_moyenne": {
+      "changes": 28,
+      "n": 152,
+      "taux": 0.18421052631578946
+     },
+     "TOUS": {
+      "changes": 74,
+      "n": 608,
+      "taux": 0.12171052631578948
+     }
+    },
+    "pivots": {
+     "gill-attachment__manquant": {
+      "changes": 16,
+      "n": 151,
+      "taux": 0.10596026490066225
+     },
+     "family": {
+      "changes": 15,
+      "n": 151,
+      "taux": 0.09933774834437085
+     },
+     "Cap-surface__manquant": {
+      "changes": 14,
+      "n": 151,
+      "taux": 0.09271523178807947
+     },
+     "ring-type__manquant": {
+      "changes": 14,
+      "n": 151,
+      "taux": 0.09271523178807947
+     },
+     "Spore-print-color__manquant": {
+      "changes": 13,
+      "n": 151,
+      "taux": 0.08609271523178808
+     },
+     "gill-attachment__a": {
+      "changes": 13,
+      "n": 151,
+      "taux": 0.08609271523178808
+     },
+     "ring-type__z": {
+      "changes": 13,
+      "n": 151,
+      "taux": 0.08609271523178808
+     },
+     "Spore-print-color__nb_modalites": {
+      "changes": 12,
+      "n": 151,
+      "taux": 0.07947019867549669
+     },
+     "gill-color__b": {
+      "changes": 12,
+      "n": 151,
+      "taux": 0.07947019867549669
+     },
+     "ring-type__e": {
+      "changes": 12,
+      "n": 151,
+      "taux": 0.07947019867549669
+     },
+     "stem-surface__manquant": {
+      "changes": 12,
+      "n": 151,
+      "taux": 0.07947019867549669
+     },
+     "Cap-surface__d": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "Spore-print-color__u": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "cap-shape__s": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "gill-attachment__nb_modalites": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "gill-color__nb_modalites": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "gill-color__u": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "habitat__u": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "stem-color__p": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "stem-height__max": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "veil-color__manquant": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "veil-color__u": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "Spore-print-color__k": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "Spore-print-color__w": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "cap-color__p": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "cap-diameter__max": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "cap-shape__f": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "does-bruise-or-bleed__f": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "gill-attachment__d": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "gill-attachment__x": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "gill-color__o": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "gill-spacing__manquant": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "habitat__h": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "season__s": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "stem-color__u": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "stem-root__manquant": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "stem-surface__g": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "stem-surface__nb_modalites": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391
+     },
+     "Cap-surface__e": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "Cap-surface__g": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "Cap-surface__k": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "Spore-print-color__n": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-color__b": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-color__k": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-color__n": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-color__nb_modalites": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-color__o": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-color__r": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-color__u": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-color__w": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "cap-shape__c": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "does-bruise-or-bleed__t": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "gill-color__p": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "gill-spacing__c": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "ring-type__m": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "ring-type__nb_modalites": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "ring-type__p": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-color__nb_modalites": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-color__r": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-color__y": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-height__min": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-root__nb_modalites": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-surface__f": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-surface__h": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-surface__t": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-surface__y": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-width__largeur": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "veil-color__n": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "veil-color__y": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "veil-type__u": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "Cap-surface__h": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "Cap-surface__s": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "Cap-surface__y": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "Spore-print-color__p": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "Spore-print-color__r": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "cap-color__g": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "cap-color__l": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "cap-diameter__min": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "cap-shape__nb_modalites": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "cap-shape__o": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-attachment__e": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-attachment__s": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-color__e": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-color__w": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-spacing__f": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "habitat__d": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "habitat__m": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "has-ring__f": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "has-ring__nb_modalites": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "season__nb_modalites": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-color__b": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-color__g": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-root__b": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-root__r": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-surface__k": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-width__max": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-width__min": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "veil-color__w": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "veil-type__manquant": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "veil-type__nb_modalites": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "Cap-surface__i": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "Cap-surface__nb_modalites": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "Spore-print-color__g": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "cap-color__e": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "cap-diameter__largeur": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "cap-shape__x": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "does-bruise-or-bleed__nb_modalites": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "gill-attachment__f": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "gill-color__f": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "gill-color__g": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "gill-color__y": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "gill-spacing__d": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "habitat__l": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "habitat__nb_modalites": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "habitat__p": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "has-ring__t": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "ring-type__g": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "ring-type__r": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "season__a": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "season__u": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "stem-color__e": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "stem-color__n": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "stem-color__w": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "stem-height__largeur": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "stem-surface__s": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "veil-color__e": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "veil-color__k": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "veil-color__nb_modalites": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "Cap-surface__l": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "Cap-surface__t": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "Cap-surface__w": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "cap-color__y": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "cap-shape__b": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "cap-shape__p": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-attachment__p": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-color__n": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "habitat__g": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "season__w": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "stem-color__k": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "stem-color__l": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "stem-root__c": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-color__k": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "gill-color__r": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "habitat__w": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "ring-type__f": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "stem-color__f": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "stem-color__o": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "stem-root__f": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "stem-root__s": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "stem-surface__i": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "ring-type__l": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "gill-spacing__nb_modalites": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     }
+    },
+    "cibles_sensibles": {
+     "gill-color__p": {
+      "changes": 116,
+      "n": 151,
+      "taux": 0.7682119205298014
+     },
+     "stem-color__f": {
+      "changes": 101,
+      "n": 151,
+      "taux": 0.6688741721854304
+     },
+     "cap-diameter__min": {
+      "changes": 99,
+      "n": 151,
+      "taux": 0.6556291390728477
+     },
+     "stem-height__max": {
+      "changes": 99,
+      "n": 151,
+      "taux": 0.6556291390728477
+     },
+     "stem-color__w": {
+      "changes": 97,
+      "n": 151,
+      "taux": 0.6423841059602649
+     },
+     "cap-diameter__max": {
+      "changes": 82,
+      "n": 151,
+      "taux": 0.543046357615894
+     },
+     "stem-surface__t": {
+      "changes": 78,
+      "n": 151,
+      "taux": 0.5165562913907285
+     },
+     "stem-surface__i": {
+      "changes": 71,
+      "n": 151,
+      "taux": 0.47019867549668876
+     },
+     "stem-surface__f": {
+      "changes": 69,
+      "n": 151,
+      "taux": 0.45695364238410596
+     },
+     "stem-surface__nb_modalites": {
+      "changes": 68,
+      "n": 151,
+      "taux": 0.4503311258278146
+     },
+     "stem-root__f": {
+      "changes": 59,
+      "n": 151,
+      "taux": 0.39072847682119205
+     },
+     "veil-color__nb_modalites": {
+      "changes": 57,
+      "n": 151,
+      "taux": 0.37748344370860926
+     },
+     "veil-type__manquant": {
+      "changes": 56,
+      "n": 151,
+      "taux": 0.3708609271523179
+     },
+     "veil-type__nb_modalites": {
+      "changes": 46,
+      "n": 151,
+      "taux": 0.304635761589404
+     },
+     "veil-type__u": {
+      "changes": 36,
+      "n": 151,
+      "taux": 0.23841059602649006
+     },
+     "cap-shape__x": {
+      "changes": 30,
+      "n": 151,
+      "taux": 0.1986754966887417
+     },
+     "cap-color__y": {
+      "changes": 18,
+      "n": 151,
+      "taux": 0.11920529801324503
+     },
+     "Cap-surface__l": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-root__c": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "Spore-print-color__r": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "gill-color__b": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "gill-color__o": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "gill-spacing__d": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-color__n": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-color__p": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "veil-color__y": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Spore-print-color__k": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "Spore-print-color__u": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "gill-attachment__a": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "gill-color__nb_modalites": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "gill-color__w": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "gill-spacing__manquant": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "ring-type__e": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "ring-type__p": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-color__l": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-color__nb_modalites": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-root__r": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-surface__g": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-surface__k": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "veil-color__n": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "Cap-surface__e": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Cap-surface__k": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Cap-surface__t": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Spore-print-color__g": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Spore-print-color__n": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Spore-print-color__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__b": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__k": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__n": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__r": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-attachment__f": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-attachment__p": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-attachment__s": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-color__e": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-color__f": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-color__u": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-color__y": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-spacing__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "habitat__h": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "ring-type__l": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "ring-type__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "season__a": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "season__w": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__k": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__o": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__u": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__y": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-root__manquant": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-root__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-surface__h": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-surface__s": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-surface__y": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-width__min": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "veil-color__e": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "veil-color__u": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Cap-surface__d": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__h": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__i": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__s": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__y": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__p": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__e": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__l": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__o": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__p": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__u": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-diameter__largeur": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__b": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__c": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__o": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__p": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__s": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "does-bruise-or-bleed__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "does-bruise-or-bleed__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "does-bruise-or-bleed__t": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "family": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__d": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__e": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__x": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__k": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__n": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__r": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-spacing__c": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-spacing__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__d": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__l": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__m": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__p": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__u": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "has-ring__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "has-ring__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "has-ring__t": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "ring-type__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "ring-type__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "ring-type__m": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "ring-type__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "ring-type__r": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "ring-type__z": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "season__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "season__s": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "season__u": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__b": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__e": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__r": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-height__largeur": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-height__min": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-root__b": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-root__s": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-surface__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-width__largeur": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-width__max": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "veil-color__k": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "veil-color__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "veil-color__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     }
+    },
+    "pivots_par_bloc": {
+     "family": {
+      "changes": 15,
+      "n": 151,
+      "taux": 0.09933774834437085
+     },
+     "gill-attachment": {
+      "changes": 89,
+      "n": 1359,
+      "taux": 0.06548933038999265
+     },
+     "Spore-print-color": {
+      "changes": 88,
+      "n": 1359,
+      "taux": 0.06475349521707138
+     },
+     "stem-height": {
+      "changes": 27,
+      "n": 453,
+      "taux": 0.059602649006622516
+     },
+     "ring-type": {
+      "changes": 89,
+      "n": 1510,
+      "taux": 0.05894039735099338
+     },
+     "stem-surface": {
+      "changes": 88,
+      "n": 1510,
+      "taux": 0.05827814569536424
+     },
+     "does-bruise-or-bleed": {
+      "changes": 26,
+      "n": 453,
+      "taux": 0.05739514348785872
+     },
+     "veil-color": {
+      "changes": 69,
+      "n": 1208,
+      "taux": 0.057119205298013245
+     },
+     "cap-color": {
+      "changes": 111,
+      "n": 1963,
+      "taux": 0.056546102903718795
+     },
+     "cap-diameter": {
+      "changes": 25,
+      "n": 453,
+      "taux": 0.05518763796909492
+     },
+     "stem-width": {
+      "changes": 25,
+      "n": 453,
+      "taux": 0.05518763796909492
+     },
+     "veil-type": {
+      "changes": 25,
+      "n": 453,
+      "taux": 0.05518763796909492
+     },
+     "Cap-surface": {
+      "changes": 108,
+      "n": 1963,
+      "taux": 0.05501782985226694
+     },
+     "gill-color": {
+      "changes": 106,
+      "n": 1963,
+      "taux": 0.05399898115129903
+     },
+     "cap-shape": {
+      "changes": 65,
+      "n": 1208,
+      "taux": 0.05380794701986755
+     },
+     "habitat": {
+      "changes": 69,
+      "n": 1359,
+      "taux": 0.05077262693156733
+     },
+     "has-ring": {
+      "changes": 23,
+      "n": 453,
+      "taux": 0.05077262693156733
+     },
+     "stem-color": {
+      "changes": 107,
+      "n": 2114,
+      "taux": 0.05061494796594134
+     },
+     "season": {
+      "changes": 38,
+      "n": 755,
+      "taux": 0.05033112582781457
+     },
+     "gill-spacing": {
+      "changes": 37,
+      "n": 755,
+      "taux": 0.04900662251655629
+     },
+     "stem-root": {
+      "changes": 51,
+      "n": 1057,
+      "taux": 0.048249763481551564
+     }
+    }
+   },
+   "family": {
+    "full_n": 152,
+    "full_verdicts": {
+     "NULL_CONTRADICTED": 141,
+     "DIVERGENT": 9,
+     "SATURATED": 2
+    },
+    "ablation": {
+     "changes": 632,
+     "n": 22952,
+     "taux": 0.02753572673405368
+    },
+    "transitions_ablation": {
+     "NULL_CONTRADICTED -> DIVERGENT": 285,
+     "DIVERGENT -> NULL_CONTRADICTED": 226,
+     "SATURATED -> NULL_CONTRADICTED": 75,
+     "NULL_CONTRADICTED -> SATURATED": 45,
+     "NULL_CONTRADICTED -> CRITICAL": 1
+    },
+    "add": {
+     "ADD_ALL": {
+      "changes": 18,
+      "n": 152,
+      "taux": 0.11842105263157894
+     },
+     "ADD_entropie_rang": {
+      "changes": 11,
+      "n": 152,
+      "taux": 0.07236842105263158
+     },
+     "ADD_nb_modalites_rares": {
+      "changes": 10,
+      "n": 152,
+      "taux": 0.06578947368421052
+     },
+     "ADD_rarete_moyenne": {
+      "changes": 17,
+      "n": 152,
+      "taux": 0.1118421052631579
+     },
+     "TOUS": {
+      "changes": 56,
+      "n": 608,
+      "taux": 0.09210526315789473
+     }
+    },
+    "pivots": {
+     "class": {
+      "changes": 16,
+      "n": 151,
+      "taux": 0.10596026490066225
+     },
+     "gill-attachment__manquant": {
+      "changes": 13,
+      "n": 151,
+      "taux": 0.08609271523178808
+     },
+     "ring-type__manquant": {
+      "changes": 13,
+      "n": 151,
+      "taux": 0.08609271523178808
+     },
+     "veil-color__manquant": {
+      "changes": 13,
+      "n": 151,
+      "taux": 0.08609271523178808
+     },
+     "stem-surface__manquant": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     },
+     "Cap-surface__manquant": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "gill-color__o": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "gill-attachment__nb_modalites": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-attachment__p": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-color__nb_modalites": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-color__p": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "gill-spacing__d": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "habitat__w": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "Spore-print-color__manquant": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "gill-color__n": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "gill-spacing__manquant": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "stem-color__o": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "veil-color__n": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736
+     },
+     "cap-color__o": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-attachment__e": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-attachment__s": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-attachment__x": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-color__u": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-spacing__c": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "gill-spacing__nb_modalites": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "habitat__d": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "habitat__m": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "ring-type__l": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "ring-type__m": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "ring-type__r": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "stem-color__u": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "stem-root__c": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346
+     },
+     "Cap-surface__h": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "Spore-print-color__k": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "Spore-print-color__w": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "cap-color__n": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "cap-color__u": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "cap-color__w": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "cap-shape__b": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "cap-shape__x": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "gill-attachment__d": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "gill-color__b": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "gill-color__e": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "gill-color__r": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "gill-color__y": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "habitat__nb_modalites": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "ring-type__g": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "stem-root__s": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "stem-surface__h": {
+      "changes": 5,
+      "n": 151,
+      "taux": 0.033112582781456956
+     },
+     "Cap-surface__e": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "Cap-surface__t": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "Spore-print-color__r": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "cap-color__e": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "cap-color__k": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "cap-color__l": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "cap-color__nb_modalites": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "cap-diameter__largeur": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "cap-diameter__max": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "cap-shape__p": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "gill-attachment__a": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "gill-attachment__f": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "gill-color__g": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "gill-color__k": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "gill-color__w": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "gill-spacing__f": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "ring-type__nb_modalites": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "season__u": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "season__w": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-color__b": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-color__e": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-color__nb_modalites": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-root__f": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-root__r": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-surface__i": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-surface__nb_modalites": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-surface__s": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-width__largeur": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "stem-width__max": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "veil-color__e": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "veil-color__w": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "veil-type__nb_modalites": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "Cap-surface__d": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Cap-surface__g": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Cap-surface__i": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Cap-surface__nb_modalites": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Cap-surface__w": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Cap-surface__y": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Spore-print-color__g": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Spore-print-color__p": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "cap-color__b": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "cap-color__p": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "cap-shape__c": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "cap-shape__f": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "cap-shape__nb_modalites": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "cap-shape__s": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "does-bruise-or-bleed__nb_modalites": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "gill-color__f": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "habitat__p": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "habitat__u": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "has-ring__nb_modalites": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "has-ring__t": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "ring-type__f": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "ring-type__z": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "season__s": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-color__f": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-color__g": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-color__k": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-color__l": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-color__p": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-height__largeur": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-height__max": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-root__nb_modalites": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-surface__k": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-surface__y": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "veil-color__u": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "veil-color__y": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "veil-type__u": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Cap-surface__k": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "Cap-surface__l": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "Spore-print-color__n": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "Spore-print-color__nb_modalites": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "cap-color__r": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "cap-color__y": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "cap-diameter__min": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "cap-shape__o": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "does-bruise-or-bleed__f": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "does-bruise-or-bleed__t": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "habitat__g": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "habitat__h": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "habitat__l": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "ring-type__e": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "ring-type__p": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-color__w": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-height__min": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-root__b": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-root__manquant": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-surface__f": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-surface__g": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-surface__t": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "veil-color__k": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "veil-color__nb_modalites": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "veil-type__manquant": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "Cap-surface__s": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Spore-print-color__u": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__g": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "has-ring__f": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "season__a": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "season__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__n": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__r": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__y": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-width__min": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     }
+    },
+    "cibles_sensibles": {
+     "cap-color__y": {
+      "changes": 96,
+      "n": 151,
+      "taux": 0.6357615894039735
+     },
+     "gill-color__o": {
+      "changes": 86,
+      "n": 151,
+      "taux": 0.5695364238410596
+     },
+     "ring-type__nb_modalites": {
+      "changes": 56,
+      "n": 151,
+      "taux": 0.3708609271523179
+     },
+     "cap-color__r": {
+      "changes": 48,
+      "n": 151,
+      "taux": 0.31788079470198677
+     },
+     "gill-spacing__f": {
+      "changes": 29,
+      "n": 151,
+      "taux": 0.19205298013245034
+     },
+     "gill-attachment__f": {
+      "changes": 28,
+      "n": 151,
+      "taux": 0.18543046357615894
+     },
+     "gill-color__f": {
+      "changes": 27,
+      "n": 151,
+      "taux": 0.17880794701986755
+     },
+     "veil-color__u": {
+      "changes": 27,
+      "n": 151,
+      "taux": 0.17880794701986755
+     },
+     "habitat__h": {
+      "changes": 25,
+      "n": 151,
+      "taux": 0.16556291390728478
+     },
+     "stem-color__e": {
+      "changes": 22,
+      "n": 151,
+      "taux": 0.1456953642384106
+     },
+     "stem-surface__t": {
+      "changes": 20,
+      "n": 151,
+      "taux": 0.13245033112582782
+     },
+     "ring-type__m": {
+      "changes": 19,
+      "n": 151,
+      "taux": 0.12582781456953643
+     },
+     "veil-color__manquant": {
+      "changes": 19,
+      "n": 151,
+      "taux": 0.12582781456953643
+     },
+     "cap-color__u": {
+      "changes": 18,
+      "n": 151,
+      "taux": 0.11920529801324503
+     },
+     "cap-shape__c": {
+      "changes": 14,
+      "n": 151,
+      "taux": 0.09271523178807947
+     },
+     "ring-type__p": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516
+     },
+     "stem-height__min": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126
+     },
+     "stem-color__u": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563
+     },
+     "Spore-print-color__r": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "gill-color__u": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "ring-type__z": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "stem-color__l": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173
+     },
+     "Cap-surface__i": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "Cap-surface__s": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "cap-color__l": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "cap-color__n": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "cap-color__w": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "gill-color__nb_modalites": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "habitat__l": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "habitat__nb_modalites": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "habitat__w": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "has-ring__f": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "has-ring__t": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "ring-type__l": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "ring-type__r": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "stem-color__o": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781
+     },
+     "Cap-surface__e": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Cap-surface__w": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Cap-surface__y": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Spore-print-color__g": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Spore-print-color__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__b": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__e": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__k": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-color__p": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-shape__b": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "cap-shape__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-attachment__a": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-attachment__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-attachment__p": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-color__n": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-color__p": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-color__r": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-spacing__c": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "gill-spacing__d": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "habitat__d": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "habitat__m": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "ring-type__e": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "ring-type__g": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__b": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__n": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__w": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-color__y": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-root__manquant": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-root__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-root__r": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-root__s": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-surface__k": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "stem-surface__y": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "veil-color__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "veil-type__manquant": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "veil-type__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "veil-type__u": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391
+     },
+     "Cap-surface__d": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__h": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__k": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__l": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Cap-surface__t": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__k": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__n": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__p": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__u": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "Spore-print-color__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-color__o": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-diameter__largeur": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-diameter__max": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-diameter__min": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__o": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__p": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__s": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "cap-shape__x": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "class": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "does-bruise-or-bleed__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "does-bruise-or-bleed__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "does-bruise-or-bleed__t": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__d": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__e": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__s": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-attachment__x": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__b": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__e": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__k": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-color__y": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-spacing__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "gill-spacing__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__p": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "habitat__u": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "has-ring__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "ring-type__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "ring-type__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "season__a": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "season__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "season__s": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "season__u": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "season__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__k": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__p": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-color__r": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-height__largeur": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-height__max": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-root__b": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-root__c": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-root__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-surface__f": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-surface__g": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-surface__h": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-surface__i": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-surface__manquant": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-surface__nb_modalites": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-surface__s": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-width__largeur": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-width__max": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "stem-width__min": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "veil-color__e": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "veil-color__k": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "veil-color__n": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "veil-color__w": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     },
+     "veil-color__y": {
+      "changes": 0,
+      "n": 151,
+      "taux": 0.0
+     }
+    },
+    "pivots_par_bloc": {
+     "class": {
+      "changes": 16,
+      "n": 151,
+      "taux": 0.10596026490066225
+     },
+     "gill-attachment": {
+      "changes": 60,
+      "n": 1359,
+      "taux": 0.04415011037527594
+     },
+     "gill-spacing": {
+      "changes": 31,
+      "n": 755,
+      "taux": 0.04105960264900662
+     },
+     "gill-color": {
+      "changes": 73,
+      "n": 1963,
+      "taux": 0.03718797758532858
+     },
+     "ring-type": {
+      "changes": 50,
+      "n": 1510,
+      "taux": 0.033112582781456956
+     },
+     "veil-color": {
+      "changes": 38,
+      "n": 1208,
+      "taux": 0.03145695364238411
+     },
+     "habitat": {
+      "changes": 37,
+      "n": 1359,
+      "taux": 0.027225901398086828
+     },
+     "stem-surface": {
+      "changes": 40,
+      "n": 1510,
+      "taux": 0.026490066225165563
+     },
+     "stem-root": {
+      "changes": 26,
+      "n": 1057,
+      "taux": 0.02459791863765374
+     },
+     "cap-color": {
+      "changes": 48,
+      "n": 1963,
+      "taux": 0.02445236882322975
+     },
+     "Spore-print-color": {
+      "changes": 32,
+      "n": 1359,
+      "taux": 0.0235467255334805
+     },
+     "cap-shape": {
+      "changes": 28,
+      "n": 1208,
+      "taux": 0.023178807947019868
+     },
+     "Cap-surface": {
+      "changes": 45,
+      "n": 1963,
+      "taux": 0.02292409577177789
+     },
+     "cap-diameter": {
+      "changes": 10,
+      "n": 453,
+      "taux": 0.02207505518763797
+     },
+     "stem-color": {
+      "changes": 45,
+      "n": 2114,
+      "taux": 0.02128666035950804
+     },
+     "stem-width": {
+      "changes": 9,
+      "n": 453,
+      "taux": 0.019867549668874173
+     },
+     "veil-type": {
+      "changes": 9,
+      "n": 453,
+      "taux": 0.019867549668874173
+     },
+     "stem-height": {
+      "changes": 8,
+      "n": 453,
+      "taux": 0.017660044150110375
+     },
+     "season": {
+      "changes": 13,
+      "n": 755,
+      "taux": 0.017218543046357615
+     },
+     "does-bruise-or-bleed": {
+      "changes": 7,
+      "n": 453,
+      "taux": 0.01545253863134658
+     },
+     "has-ring": {
+      "changes": 7,
+      "n": 453,
+      "taux": 0.01545253863134658
+     }
+    }
+   }
+  },
+  "ablation_total_deux_loupes": {
+   "changes": 1913,
+   "n": 45904,
+   "taux": 0.04167392819797839
+  },
+  "add_total_deux_loupes": {
+   "ADD_ALL": {
+    "changes": 36,
+    "n": 304,
+    "taux": 0.11842105263157894
+   },
+   "ADD_entropie_rang": {
+    "changes": 26,
+    "n": 304,
+    "taux": 0.08552631578947369
+   },
+   "ADD_nb_modalites_rares": {
+    "changes": 23,
+    "n": 304,
+    "taux": 0.0756578947368421
+   },
+   "ADD_rarete_moyenne": {
+    "changes": 45,
+    "n": 304,
+    "taux": 0.14802631578947367
+   },
+   "TOUS": {
+    "changes": 130,
+    "n": 1216,
+    "taux": 0.1069078947368421
+   }
+  }
+ },
+ "champion": {
+  "full_n": 304,
+  "full_verdicts": {
+   "LINEAR_OR_STOCHASTIC_NULL": 270,
+   "DIM_ANOMALY_VS_SURROGATE": 15,
+   "NONLINEAR_STRUCTURE": 15,
+   "INSUFFICIENT_VALID_SURROGATES": 4
+  },
+  "all_verdicts": {
+   "LINEAR_OR_STOCHASTIC_NULL": 6803,
+   "NONLINEAR_STRUCTURE": 236,
+   "DIM_ANOMALY_VS_SURROGATE": 461,
+   "INSUFFICIENT_VALID_SURROGATES": 100
+  },
+  "par_loupe": {
+   "class": {
+    "full_n": 152,
+    "full_verdicts": {
+     "LINEAR_OR_STOCHASTIC_NULL": 135,
+     "DIM_ANOMALY_VS_SURROGATE": 7,
+     "NONLINEAR_STRUCTURE": 8,
+     "INSUFFICIENT_VALID_SURROGATES": 2
+    },
+    "ablation": {
+     "changes": 432,
+     "n": 3040,
+     "taux": 0.14210526315789473
+    },
+    "transitions_ablation": {
+     "NONLINEAR_STRUCTURE -> LINEAR_OR_STOCHASTIC_NULL": 131,
+     "LINEAR_OR_STOCHASTIC_NULL -> DIM_ANOMALY_VS_SURROGATE": 130,
+     "DIM_ANOMALY_VS_SURROGATE -> LINEAR_OR_STOCHASTIC_NULL": 108,
+     "LINEAR_OR_STOCHASTIC_NULL -> NONLINEAR_STRUCTURE": 55,
+     "NONLINEAR_STRUCTURE -> DIM_ANOMALY_VS_SURROGATE": 6,
+     "DIM_ANOMALY_VS_SURROGATE -> NONLINEAR_STRUCTURE": 2
+    },
+    "add": {
+     "ADD_ALL": {
+      "changes": 25,
+      "n": 152,
+      "taux": 0.16447368421052633
+     },
+     "ADD_entropie_rang": {
+      "changes": 17,
+      "n": 152,
+      "taux": 0.1118421052631579
+     },
+     "ADD_nb_modalites_rares": {
+      "changes": 26,
+      "n": 152,
+      "taux": 0.17105263157894737
+     },
+     "ADD_rarete_moyenne": {
+      "changes": 27,
+      "n": 152,
+      "taux": 0.17763157894736842
+     },
+     "TOUS": {
+      "changes": 95,
+      "n": 608,
+      "taux": 0.15625
+     }
+    },
+    "pivots": {
+     "stem-surface": {
+      "changes": 27,
+      "n": 142,
+      "taux": 0.19014084507042253
+     },
+     "cap-color": {
+      "changes": 26,
+      "n": 139,
+      "taux": 0.18705035971223022
+     },
+     "Cap-surface": {
+      "changes": 24,
+      "n": 139,
+      "taux": 0.17266187050359713
+     },
+     "ring-type": {
+      "changes": 24,
+      "n": 142,
+      "taux": 0.16901408450704225
+     },
+     "Spore-print-color": {
+      "changes": 24,
+      "n": 143,
+      "taux": 0.16783216783216784
+     },
+     "gill-color": {
+      "changes": 22,
+      "n": 139,
+      "taux": 0.15827338129496402
+     },
+     "does-bruise-or-bleed": {
+      "changes": 23,
+      "n": 149,
+      "taux": 0.15436241610738255
+     },
+     "season": {
+      "changes": 22,
+      "n": 147,
+      "taux": 0.14965986394557823
+     },
+     "stem-root": {
+      "changes": 21,
+      "n": 145,
+      "taux": 0.14482758620689656
+     },
+     "gill-spacing": {
+      "changes": 21,
+      "n": 147,
+      "taux": 0.14285714285714285
+     },
+     "has-ring": {
+      "changes": 21,
+      "n": 149,
+      "taux": 0.14093959731543623
+     },
+     "stem-width": {
+      "changes": 21,
+      "n": 149,
+      "taux": 0.14093959731543623
+     },
+     "cap-shape": {
+      "changes": 20,
+      "n": 144,
+      "taux": 0.1388888888888889
+     },
+     "veil-color": {
+      "changes": 20,
+      "n": 144,
+      "taux": 0.1388888888888889
+     },
+     "stem-color": {
+      "changes": 19,
+      "n": 138,
+      "taux": 0.13768115942028986
+     },
+     "cap-diameter": {
+      "changes": 19,
+      "n": 149,
+      "taux": 0.12751677852348994
+     },
+     "stem-height": {
+      "changes": 19,
+      "n": 149,
+      "taux": 0.12751677852348994
+     },
+     "veil-type": {
+      "changes": 19,
+      "n": 149,
+      "taux": 0.12751677852348994
+     },
+     "gill-attachment": {
+      "changes": 16,
+      "n": 143,
+      "taux": 0.11188811188811189
+     },
+     "habitat": {
+      "changes": 13,
+      "n": 143,
+      "taux": 0.09090909090909091
+     },
+     "family": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053
+     }
+    },
+    "cibles_sensibles": {
+     "Cap-surface__d": {
+      "changes": 19,
+      "n": 20,
+      "taux": 0.95
+     },
+     "gill-attachment__p": {
+      "changes": 19,
+      "n": 20,
+      "taux": 0.95
+     },
+     "stem-color__l": {
+      "changes": 19,
+      "n": 20,
+      "taux": 0.95
+     },
+     "habitat__nb_modalites": {
+      "changes": 18,
+      "n": 20,
+      "taux": 0.9
+     },
+     "ring-type__f": {
+      "changes": 18,
+      "n": 20,
+      "taux": 0.9
+     },
+     "cap-color__o": {
+      "changes": 17,
+      "n": 20,
+      "taux": 0.85
+     },
+     "stem-color__nb_modalites": {
+      "changes": 17,
+      "n": 20,
+      "taux": 0.85
+     },
+     "veil-color__manquant": {
+      "changes": 17,
+      "n": 20,
+      "taux": 0.85
+     },
+     "Cap-surface__h": {
+      "changes": 16,
+      "n": 20,
+      "taux": 0.8
+     },
+     "gill-color__e": {
+      "changes": 16,
+      "n": 20,
+      "taux": 0.8
+     },
+     "habitat__w": {
+      "changes": 16,
+      "n": 20,
+      "taux": 0.8
+     },
+     "stem-root__r": {
+      "changes": 16,
+      "n": 20,
+      "taux": 0.8
+     },
+     "Spore-print-color__r": {
+      "changes": 15,
+      "n": 20,
+      "taux": 0.75
+     },
+     "season__s": {
+      "changes": 13,
+      "n": 20,
+      "taux": 0.65
+     },
+     "stem-surface__i": {
+      "changes": 11,
+      "n": 20,
+      "taux": 0.55
+     },
+     "gill-attachment__manquant": {
+      "changes": 10,
+      "n": 20,
+      "taux": 0.5
+     },
+     "veil-color__k": {
+      "changes": 7,
+      "n": 20,
+      "taux": 0.35
+     },
+     "cap-shape__f": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "gill-attachment__x": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "ring-type__g": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "Cap-surface__k": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "Cap-surface__manquant": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "cap-color__e": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "cap-color__p": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "cap-diameter__largeur": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "cap-diameter__min": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "gill-attachment__a": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "stem-color__u": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "stem-width__max": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "Cap-surface__g": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "Spore-print-color__p": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "gill-color__b": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "gill-color__n": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "gill-spacing__d": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "habitat__m": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "ring-type__r": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "stem-color__g": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "stem-root__c": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "stem-surface__manquant": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "veil-color__e": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "veil-color__u": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "Cap-surface__l": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "Cap-surface__y": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "cap-color__nb_modalites": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "cap-shape__s": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "cap-shape__x": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "does-bruise-or-bleed__f": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "does-bruise-or-bleed__t": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-attachment__nb_modalites": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-color__f": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-color__o": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-spacing__f": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-spacing__nb_modalites": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "habitat__l": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "ring-type__l": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "ring-type__m": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "season__a": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-color__b": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-color__w": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-surface__h": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-surface__y": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-width__min": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "Cap-surface__e": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Cap-surface__i": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Cap-surface__s": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Cap-surface__t": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Spore-print-color__k": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Spore-print-color__manquant": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Spore-print-color__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Spore-print-color__w": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "cap-color__l": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "cap-color__n": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "cap-color__u": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "cap-shape__b": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "cap-shape__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "family": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-attachment__f": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-attachment__s": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-color__k": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-color__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-color__u": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-color__w": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-spacing__c": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-spacing__manquant": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "habitat__g": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "habitat__h": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "ring-type__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "ring-type__p": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-color__o": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-color__y": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-height__largeur": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-height__min": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-root__manquant": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-root__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-root__s": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-surface__k": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-surface__s": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-width__largeur": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "veil-color__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "veil-color__w": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "veil-type__manquant": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Cap-surface__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "Cap-surface__w": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "Spore-print-color__g": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "Spore-print-color__n": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "Spore-print-color__u": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__b": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__g": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__k": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__r": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__w": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__y": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-diameter__max": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-shape__c": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-shape__o": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-shape__p": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "does-bruise-or-bleed__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-attachment__d": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-attachment__e": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-color__g": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-color__p": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-color__r": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-color__y": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "habitat__d": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "habitat__p": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "habitat__u": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "has-ring__f": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "has-ring__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "has-ring__t": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "ring-type__e": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "ring-type__manquant": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "ring-type__z": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "season__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "season__u": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "season__w": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-color__e": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-color__f": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-color__k": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-color__n": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-color__p": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-color__r": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-height__max": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-root__b": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-root__f": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-surface__f": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-surface__g": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-surface__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-surface__t": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "veil-color__n": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "veil-color__y": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "veil-type__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "veil-type__u": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     }
+    }
+   },
+   "family": {
+    "full_n": 152,
+    "full_verdicts": {
+     "LINEAR_OR_STOCHASTIC_NULL": 135,
+     "DIM_ANOMALY_VS_SURROGATE": 8,
+     "NONLINEAR_STRUCTURE": 7,
+     "INSUFFICIENT_VALID_SURROGATES": 2
+    },
+    "ablation": {
+     "changes": 496,
+     "n": 3040,
+     "taux": 0.1631578947368421
+    },
+    "transitions_ablation": {
+     "LINEAR_OR_STOCHASTIC_NULL -> DIM_ANOMALY_VS_SURROGATE": 166,
+     "DIM_ANOMALY_VS_SURROGATE -> LINEAR_OR_STOCHASTIC_NULL": 127,
+     "NONLINEAR_STRUCTURE -> LINEAR_OR_STOCHASTIC_NULL": 120,
+     "LINEAR_OR_STOCHASTIC_NULL -> NONLINEAR_STRUCTURE": 74,
+     "DIM_ANOMALY_VS_SURROGATE -> NONLINEAR_STRUCTURE": 6,
+     "NONLINEAR_STRUCTURE -> DIM_ANOMALY_VS_SURROGATE": 3
+    },
+    "add": {
+     "ADD_ALL": {
+      "changes": 23,
+      "n": 152,
+      "taux": 0.1513157894736842
+     },
+     "ADD_entropie_rang": {
+      "changes": 18,
+      "n": 152,
+      "taux": 0.11842105263157894
+     },
+     "ADD_nb_modalites_rares": {
+      "changes": 18,
+      "n": 152,
+      "taux": 0.11842105263157894
+     },
+     "ADD_rarete_moyenne": {
+      "changes": 22,
+      "n": 152,
+      "taux": 0.14473684210526316
+     },
+     "TOUS": {
+      "changes": 81,
+      "n": 608,
+      "taux": 0.13322368421052633
+     }
+    },
+    "pivots": {
+     "season": {
+      "changes": 31,
+      "n": 147,
+      "taux": 0.2108843537414966
+     },
+     "veil-color": {
+      "changes": 29,
+      "n": 144,
+      "taux": 0.2013888888888889
+     },
+     "ring-type": {
+      "changes": 27,
+      "n": 142,
+      "taux": 0.19014084507042253
+     },
+     "gill-color": {
+      "changes": 26,
+      "n": 139,
+      "taux": 0.18705035971223022
+     },
+     "gill-attachment": {
+      "changes": 26,
+      "n": 143,
+      "taux": 0.18181818181818182
+     },
+     "gill-spacing": {
+      "changes": 26,
+      "n": 147,
+      "taux": 0.17687074829931973
+     },
+     "Spore-print-color": {
+      "changes": 25,
+      "n": 143,
+      "taux": 0.17482517482517482
+     },
+     "does-bruise-or-bleed": {
+      "changes": 25,
+      "n": 149,
+      "taux": 0.16778523489932887
+     },
+     "stem-color": {
+      "changes": 23,
+      "n": 138,
+      "taux": 0.16666666666666666
+     },
+     "stem-root": {
+      "changes": 24,
+      "n": 145,
+      "taux": 0.16551724137931034
+     },
+     "cap-color": {
+      "changes": 23,
+      "n": 139,
+      "taux": 0.16546762589928057
+     },
+     "stem-surface": {
+      "changes": 23,
+      "n": 142,
+      "taux": 0.1619718309859155
+     },
+     "has-ring": {
+      "changes": 24,
+      "n": 149,
+      "taux": 0.1610738255033557
+     },
+     "stem-width": {
+      "changes": 24,
+      "n": 149,
+      "taux": 0.1610738255033557
+     },
+     "cap-shape": {
+      "changes": 23,
+      "n": 144,
+      "taux": 0.1597222222222222
+     },
+     "stem-height": {
+      "changes": 23,
+      "n": 149,
+      "taux": 0.15436241610738255
+     },
+     "cap-diameter": {
+      "changes": 21,
+      "n": 149,
+      "taux": 0.14093959731543623
+     },
+     "habitat": {
+      "changes": 20,
+      "n": 143,
+      "taux": 0.13986013986013987
+     },
+     "Cap-surface": {
+      "changes": 19,
+      "n": 139,
+      "taux": 0.1366906474820144
+     },
+     "veil-type": {
+      "changes": 18,
+      "n": 149,
+      "taux": 0.12080536912751678
+     },
+     "class": {
+      "changes": 16,
+      "n": 151,
+      "taux": 0.10596026490066225
+     }
+    },
+    "cibles_sensibles": {
+     "cap-color__l": {
+      "changes": 20,
+      "n": 20,
+      "taux": 1.0
+     },
+     "gill-color__n": {
+      "changes": 20,
+      "n": 20,
+      "taux": 1.0
+     },
+     "Cap-surface__manquant": {
+      "changes": 19,
+      "n": 20,
+      "taux": 0.95
+     },
+     "ring-type__f": {
+      "changes": 19,
+      "n": 20,
+      "taux": 0.95
+     },
+     "cap-color__g": {
+      "changes": 18,
+      "n": 20,
+      "taux": 0.9
+     },
+     "habitat__nb_modalites": {
+      "changes": 18,
+      "n": 20,
+      "taux": 0.9
+     },
+     "stem-color__k": {
+      "changes": 18,
+      "n": 20,
+      "taux": 0.9
+     },
+     "Cap-surface__h": {
+      "changes": 17,
+      "n": 20,
+      "taux": 0.85
+     },
+     "stem-height__largeur": {
+      "changes": 17,
+      "n": 20,
+      "taux": 0.85
+     },
+     "cap-shape__x": {
+      "changes": 16,
+      "n": 20,
+      "taux": 0.8
+     },
+     "ring-type__m": {
+      "changes": 16,
+      "n": 20,
+      "taux": 0.8
+     },
+     "stem-root__r": {
+      "changes": 16,
+      "n": 20,
+      "taux": 0.8
+     },
+     "habitat__w": {
+      "changes": 14,
+      "n": 20,
+      "taux": 0.7
+     },
+     "stem-color__u": {
+      "changes": 14,
+      "n": 20,
+      "taux": 0.7
+     },
+     "veil-type__nb_modalites": {
+      "changes": 14,
+      "n": 20,
+      "taux": 0.7
+     },
+     "stem-surface__i": {
+      "changes": 11,
+      "n": 20,
+      "taux": 0.55
+     },
+     "gill-spacing__d": {
+      "changes": 9,
+      "n": 20,
+      "taux": 0.45
+     },
+     "gill-color__b": {
+      "changes": 7,
+      "n": 20,
+      "taux": 0.35
+     },
+     "has-ring__f": {
+      "changes": 6,
+      "n": 20,
+      "taux": 0.3
+     },
+     "season__s": {
+      "changes": 6,
+      "n": 20,
+      "taux": 0.3
+     },
+     "stem-color__g": {
+      "changes": 6,
+      "n": 20,
+      "taux": 0.3
+     },
+     "veil-color__k": {
+      "changes": 6,
+      "n": 20,
+      "taux": 0.3
+     },
+     "Cap-surface__k": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "Spore-print-color__p": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "gill-attachment__s": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "gill-color__e": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "habitat__l": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "veil-type__u": {
+      "changes": 5,
+      "n": 20,
+      "taux": 0.25
+     },
+     "Cap-surface__g": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "Spore-print-color__r": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "cap-color__p": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "cap-shape__f": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "gill-attachment__manquant": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "gill-attachment__p": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "gill-color__y": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "has-ring__t": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "ring-type__l": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "stem-width__max": {
+      "changes": 4,
+      "n": 20,
+      "taux": 0.2
+     },
+     "Cap-surface__s": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "Cap-surface__y": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "Spore-print-color__manquant": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "cap-color__e": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "cap-diameter__largeur": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "cap-shape__o": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "gill-attachment__f": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "gill-color__r": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "ring-type__e": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "stem-color__b": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "stem-surface__h": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "veil-color__manquant": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "veil-type__manquant": {
+      "changes": 3,
+      "n": 20,
+      "taux": 0.15
+     },
+     "Cap-surface__d": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "Cap-surface__e": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "Cap-surface__i": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "Cap-surface__l": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "Cap-surface__nb_modalites": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "Spore-print-color__n": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "cap-color__w": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "cap-shape__nb_modalites": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "does-bruise-or-bleed__t": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-attachment__x": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-color__g": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-color__k": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-color__w": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "gill-spacing__f": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "habitat__h": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "habitat__m": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-color__nb_modalites": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-color__r": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-root__f": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-root__s": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "stem-width__largeur": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "veil-color__w": {
+      "changes": 2,
+      "n": 20,
+      "taux": 0.1
+     },
+     "Cap-surface__t": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Spore-print-color__u": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "cap-color__k": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "cap-color__n": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "cap-color__u": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "does-bruise-or-bleed__f": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-attachment__d": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-color__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-color__o": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-color__p": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "gill-spacing__c": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "habitat__d": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "habitat__p": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "habitat__u": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "ring-type__g": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "ring-type__manquant": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "ring-type__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "ring-type__p": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "ring-type__r": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "season__u": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-color__e": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-color__f": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-color__l": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-color__n": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-color__o": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-color__w": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-root__c": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-root__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-surface__f": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-surface__g": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-surface__manquant": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-surface__s": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-surface__t": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "stem-width__min": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "veil-color__n": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "veil-color__nb_modalites": {
+      "changes": 1,
+      "n": 20,
+      "taux": 0.05
+     },
+     "Cap-surface__w": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "Spore-print-color__g": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "Spore-print-color__k": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "Spore-print-color__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "Spore-print-color__w": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__b": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__o": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__r": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-color__y": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-diameter__max": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-diameter__min": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-shape__b": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-shape__c": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-shape__p": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "cap-shape__s": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "class": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "does-bruise-or-bleed__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-attachment__a": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-attachment__e": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-attachment__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-color__f": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-color__u": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-spacing__manquant": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "gill-spacing__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "habitat__g": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "has-ring__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "ring-type__z": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "season__a": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "season__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "season__w": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-color__p": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-color__y": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-height__max": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-height__min": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-root__b": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-root__manquant": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-surface__k": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-surface__nb_modalites": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "stem-surface__y": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "veil-color__e": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "veil-color__u": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     },
+     "veil-color__y": {
+      "changes": 0,
+      "n": 20,
+      "taux": 0.0
+     }
+    }
+   }
+  },
+  "ablation_total_deux_loupes": {
+   "changes": 928,
+   "n": 6080,
+   "taux": 0.15263157894736842
+  },
+  "add_total_deux_loupes": {
+   "ADD_ALL": {
+    "changes": 48,
+    "n": 304,
+    "taux": 0.15789473684210525
+   },
+   "ADD_entropie_rang": {
+    "changes": 35,
+    "n": 304,
+    "taux": 0.11513157894736842
+   },
+   "ADD_nb_modalites_rares": {
+    "changes": 44,
+    "n": 304,
+    "taux": 0.14473684210526316
+   },
+   "ADD_rarete_moyenne": {
+    "changes": 49,
+    "n": 304,
+    "taux": 0.1611842105263158
+   },
+   "TOUS": {
+    "changes": 176,
+    "n": 1216,
+    "taux": 0.14473684210526316
+   }
+  }
+ },
+ "paires": {
+  "class": {
+   "changes": 244,
+   "n": 1520,
+   "taux": 0.16052631578947368,
+   "interactions": {
+    "invariant": 1002,
+    "flip_partage": 221,
+    "synergie_pure": 23,
+    "annulation": 274
+   }
+  },
+  "family": {
+   "changes": 255,
+   "n": 1520,
+   "taux": 0.16776315789473684,
+   "interactions": {
+    "invariant": 1036,
+    "annulation": 229,
+    "flip_partage": 233,
+    "synergie_pure": 22
+   }
+  },
+  "total_deux_loupes": {
+   "changes": 499,
+   "n": 3040,
+   "taux": 0.16414473684210526,
+   "interactions": {
+    "invariant": 2038,
+    "flip_partage": 454,
+    "synergie_pure": 45,
+    "annulation": 503
+   }
+  }
+ },
+ "katz": {
+  "class": {
+   "n": 3800,
+   "valides": 3750,
+   "p_manquants": 50,
+   "pilote_agents28": {
+    "changes": 94,
+    "n": 3800,
+    "taux": 0.024736842105263158
+   },
+   "drivers_agents28": {
+    "Danco": 483,
+    "PCA_Participation": 276,
+    "BoxCounting": 232,
+    "PermutationEntropy": 214,
+    "PersistentHomology": 210,
+    "Higuchi": 180,
+    "DFA": 173,
+    "CorrelationD2": 163,
+    "LevinaBickel": 157,
+    "GrassbergerProcaccia": 134,
+    "Hurst": 125,
+    "GraphCluster": 115,
+    "Autocorr1": 111,
+    "SampleEn": 108,
+    "LocalPCA": 107,
+    "TwoNN": 105,
+    "InformationD1": 103,
+    "LyapunovRosenstein": 103,
+    "Sevcik": 103,
+    "VisibilityGraph": 102,
+    "MFA": 100,
+    "MFDFASpectrum": 95,
+    "Katz": 94,
+    "Petrosian": 91,
+    "KolmogorovLZ": 66,
+    "": 50
+   },
+   "drivers_katz27": {
+    "Danco": 486,
+    "PCA_Participation": 280,
+    "BoxCounting": 234,
+    "PersistentHomology": 219,
+    "PermutationEntropy": 217,
+    "Higuchi": 180,
+    "DFA": 175,
+    "CorrelationD2": 165,
+    "LevinaBickel": 158,
+    "Autocorr1": 152,
+    "GrassbergerProcaccia": 137,
+    "Hurst": 126,
+    "GraphCluster": 122,
+    "SampleEn": 110,
+    "LocalPCA": 109,
+    "InformationD1": 108,
+    "TwoNN": 107,
+    "Sevcik": 106,
+    "LyapunovRosenstein": 104,
+    "VisibilityGraph": 103,
+    "MFA": 100,
+    "MFDFASpectrum": 95,
+    "Petrosian": 91,
+    "KolmogorovLZ": 66,
+    "": 50
+   },
+   "significatifs_alpha003": {
+    "agents28": 102,
+    "katz27": 121,
+    "perdus": 7,
+    "gagnes": 26
+   },
+   "p_moyen_agents28": 0.48117647058823526,
+   "p_moyen_katz27": 0.4689333333333333,
+   "retention_min": 1.0,
+   "significatifs_full": {
+    "agents28": [
+     "cap-shape__o",
+     "stem-root__r",
+     "stem-color__o",
+     "veil-type__manquant",
+     "ring-type__g",
+     "ring-type__e",
+     "Spore-print-color__n",
+     "cap-diameter__max"
+    ],
+    "katz27": [
+     "Cap-surface__d",
+     "stem-root__r",
+     "stem-color__o",
+     "veil-type__manquant",
+     "ring-type__g",
+     "ring-type__e",
+     "Spore-print-color__n",
+     "season__s",
+     "cap-diameter__max"
+    ]
+   }
+  },
+  "family": {
+   "n": 3800,
+   "valides": 3750,
+   "p_manquants": 50,
+   "pilote_agents28": {
+    "changes": 122,
+    "n": 3800,
+    "taux": 0.032105263157894734
+   },
+   "drivers_agents28": {
+    "Danco": 479,
+    "PCA_Participation": 277,
+    "PermutationEntropy": 255,
+    "Higuchi": 195,
+    "PersistentHomology": 195,
+    "BoxCounting": 192,
+    "CorrelationD2": 173,
+    "LevinaBickel": 160,
+    "DFA": 153,
+    "Hurst": 144,
+    "Autocorr1": 131,
+    "SampleEn": 126,
+    "Katz": 122,
+    "InformationD1": 120,
+    "GrassbergerProcaccia": 118,
+    "TwoNN": 116,
+    "Sevcik": 110,
+    "GraphCluster": 107,
+    "Petrosian": 101,
+    "MFA": 100,
+    "LyapunovRosenstein": 94,
+    "VisibilityGraph": 84,
+    "LocalPCA": 81,
+    "MFDFASpectrum": 60,
+    "KolmogorovLZ": 57,
+    "": 50
+   },
+   "drivers_katz27": {
+    "Danco": 482,
+    "PCA_Participation": 289,
+    "PermutationEntropy": 259,
+    "PersistentHomology": 209,
+    "Higuchi": 196,
+    "BoxCounting": 195,
+    "CorrelationD2": 178,
+    "Autocorr1": 172,
+    "LevinaBickel": 168,
+    "DFA": 157,
+    "Hurst": 147,
+    "InformationD1": 128,
+    "SampleEn": 127,
+    "GrassbergerProcaccia": 121,
+    "TwoNN": 117,
+    "Sevcik": 113,
+    "GraphCluster": 108,
+    "MFA": 102,
+    "Petrosian": 102,
+    "LyapunovRosenstein": 96,
+    "VisibilityGraph": 85,
+    "LocalPCA": 81,
+    "MFDFASpectrum": 61,
+    "KolmogorovLZ": 57,
+    "": 50
+   },
+   "significatifs_alpha003": {
+    "agents28": 107,
+    "katz27": 116,
+    "perdus": 16,
+    "gagnes": 25
+   },
+   "p_moyen_agents28": 0.4863607843137255,
+   "p_moyen_katz27": 0.4763529411764706,
+   "retention_min": 1.0,
+   "significatifs_full": {
+    "agents28": [
+     "stem-root__r",
+     "ring-type__g"
+    ],
+    "katz27": [
+     "gill-attachment__a",
+     "stem-root__r",
+     "ring-type__g",
+     "ring-type__f"
+    ]
+   }
+  },
+  "total_deux_loupes": {
+   "n": 7600,
+   "valides": 7500,
+   "p_manquants": 100,
+   "pilote_agents28": {
+    "changes": 216,
+    "n": 7600,
+    "taux": 0.028421052631578948
+   },
+   "drivers_agents28": {
+    "Danco": 962,
+    "PCA_Participation": 553,
+    "PermutationEntropy": 469,
+    "BoxCounting": 424,
+    "PersistentHomology": 405,
+    "Higuchi": 375,
+    "CorrelationD2": 336,
+    "DFA": 326,
+    "LevinaBickel": 317,
+    "Hurst": 269,
+    "GrassbergerProcaccia": 252,
+    "Autocorr1": 242,
+    "SampleEn": 234,
+    "InformationD1": 223,
+    "GraphCluster": 222,
+    "TwoNN": 221,
+    "Katz": 216,
+    "Sevcik": 213,
+    "MFA": 200,
+    "LyapunovRosenstein": 197,
+    "Petrosian": 192,
+    "LocalPCA": 188,
+    "VisibilityGraph": 186,
+    "MFDFASpectrum": 155,
+    "KolmogorovLZ": 123,
+    "": 100
+   },
+   "drivers_katz27": {
+    "Danco": 968,
+    "PCA_Participation": 569,
+    "PermutationEntropy": 476,
+    "BoxCounting": 429,
+    "PersistentHomology": 428,
+    "Higuchi": 376,
+    "CorrelationD2": 343,
+    "DFA": 332,
+    "LevinaBickel": 326,
+    "Autocorr1": 324,
+    "Hurst": 273,
+    "GrassbergerProcaccia": 258,
+    "SampleEn": 237,
+    "InformationD1": 236,
+    "GraphCluster": 230,
+    "TwoNN": 224,
+    "Sevcik": 219,
+    "MFA": 202,
+    "LyapunovRosenstein": 200,
+    "Petrosian": 193,
+    "LocalPCA": 190,
+    "VisibilityGraph": 188,
+    "MFDFASpectrum": 156,
+    "KolmogorovLZ": 123,
+    "": 100
+   },
+   "significatifs_alpha003": {
+    "agents28": 209,
+    "katz27": 237,
+    "perdus": 23,
+    "gagnes": 51
+   },
+   "p_moyen_agents28": 0.48376862745098037,
+   "p_moyen_katz27": 0.4726431372549019,
+   "retention_min": 1.0,
+   "significatifs_full": {
+    "agents28": [
+     "cap-shape__o",
+     "stem-root__r",
+     "stem-color__o",
+     "veil-type__manquant",
+     "ring-type__g",
+     "ring-type__e",
+     "Spore-print-color__n",
+     "cap-diameter__max",
+     "stem-root__r",
+     "ring-type__g"
+    ],
+    "katz27": [
+     "Cap-surface__d",
+     "stem-root__r",
+     "stem-color__o",
+     "veil-type__manquant",
+     "ring-type__g",
+     "ring-type__e",
+     "Spore-print-color__n",
+     "season__s",
+     "cap-diameter__max",
+     "gill-attachment__a",
+     "stem-root__r",
+     "ring-type__g",
+     "ring-type__f"
+    ]
+   }
+  }
+ },
+ "concordance": {
+  "class": {
+   "accord": 127,
+   "desaccord": 23,
+   "indetermine": 2,
+   "taux_hors_indetermine": 0.8466666666666667,
+   "desaccords": {
+    "Cap-surface__d": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "Cap-surface__h": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "Spore-print-color__r": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "cap-color__o": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "cap-color__y": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "cap-diameter__min": {
+     "moteur1_FULL": "SATURATED",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "cap-shape__x": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "gill-attachment__p": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "gill-color__e": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "gill-color__p": {
+     "moteur1_FULL": "SATURATED",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "habitat__nb_modalites": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "habitat__w": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "ring-type__f": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "season__s": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "stem-color__f": {
+     "moteur1_FULL": "SATURATED",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "stem-color__l": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "stem-color__nb_modalites": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "stem-height__max": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "stem-root__f": {
+     "moteur1_FULL": "TENSION_SPLIT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "stem-root__r": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "stem-surface__f": {
+     "moteur1_FULL": "TENSION_SPLIT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "stem-surface__i": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "veil-color__manquant": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    }
+   },
+   "indetermines": [
+    "does-bruise-or-bleed__nb_modalites",
+    "has-ring__nb_modalites"
+   ]
+  },
+  "family": {
+   "accord": 126,
+   "desaccord": 24,
+   "indetermine": 2,
+   "taux_hors_indetermine": 0.84,
+   "desaccords": {
+    "Cap-surface__h": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "Cap-surface__manquant": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "cap-color__g": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "cap-color__l": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "cap-color__r": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "cap-shape__c": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "cap-shape__x": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "gill-attachment__f": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "gill-color__f": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "gill-color__n": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "gill-spacing__f": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "habitat__h": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "habitat__nb_modalites": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "habitat__w": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "ring-type__f": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "ring-type__nb_modalites": {
+     "moteur1_FULL": "SATURATED",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "stem-color__k": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "stem-color__u": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    },
+    "stem-height__largeur": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "stem-height__min": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "stem-root__r": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "NONLINEAR_STRUCTURE",
+     "lecture": "DESACCORD"
+    },
+    "stem-surface__t": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "veil-color__u": {
+     "moteur1_FULL": "DIVERGENT",
+     "champion_FULL": "LINEAR_OR_STOCHASTIC_NULL",
+     "lecture": "DESACCORD"
+    },
+    "veil-type__nb_modalites": {
+     "moteur1_FULL": "NULL_CONTRADICTED",
+     "champion_FULL": "DIM_ANOMALY_VS_SURROGATE",
+     "lecture": "DESACCORD"
+    }
+   },
+   "indetermines": [
+    "does-bruise-or-bleed__nb_modalites",
+    "has-ring__nb_modalites"
+   ]
+  }
+ },
+ "focus_metriques_season": {
+  "flux": [
+   "cap-diameter__min",
+   "cap-diameter__max",
+   "cap-diameter__largeur",
+   "stem-height__min",
+   "stem-height__max",
+   "stem-height__largeur",
+   "stem-width__min",
+   "stem-width__max",
+   "stem-width__largeur",
+   "season__u",
+   "season__a",
+   "season__w",
+   "season__s",
+   "season__nb_modalites"
+  ],
+  "par_loupe": {
+   "class": {
+    "pivots_moteur1": {
+     "cap-diameter__min": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126,
+      "rang_sur_153": 78
+     },
+     "cap-diameter__max": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391,
+      "rang_sur_153": 26
+     },
+     "cap-diameter__largeur": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736,
+      "rang_sur_153": 105
+     },
+     "stem-height__min": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516,
+      "rang_sur_153": 61
+     },
+     "stem-height__max": {
+      "changes": 11,
+      "n": 151,
+      "taux": 0.0728476821192053,
+      "rang_sur_153": 20
+     },
+     "stem-height__largeur": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736,
+      "rang_sur_153": 124
+     },
+     "stem-width__min": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126,
+      "rang_sur_153": 97
+     },
+     "stem-width__max": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126,
+      "rang_sur_153": 96
+     },
+     "stem-width__largeur": {
+      "changes": 9,
+      "n": 151,
+      "taux": 0.059602649006622516,
+      "rang_sur_153": 67
+     },
+     "season__u": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736,
+      "rang_sur_153": 120
+     },
+     "season__a": {
+      "changes": 7,
+      "n": 151,
+      "taux": 0.046357615894039736,
+      "rang_sur_153": 119
+     },
+     "season__w": {
+      "changes": 6,
+      "n": 151,
+      "taux": 0.039735099337748346,
+      "rang_sur_153": 138
+     },
+     "season__s": {
+      "changes": 10,
+      "n": 151,
+      "taux": 0.06622516556291391,
+      "rang_sur_153": 34
+     },
+     "season__nb_modalites": {
+      "changes": 8,
+      "n": 151,
+      "taux": 0.052980132450331126,
+      "rang_sur_153": 90
+     }
+    },
+    "pivots_bloc_champion": {
+     "cap-diameter": {
+      "changes": 19,
+      "n": 149,
+      "taux": 0.12751677852348994
+     },
+     "stem-height": {
+      "changes": 19,
+      "n": 149,
+      "taux": 0.12751677852348994
+     },
+     "stem-width": {
+      "changes": 21,
+      "n": 149,
+      "taux": 0.14093959731543623
+     },
+     "season": {
+      "changes": 22,
+      "n": 147,
+      "taux": 0.14965986394557823
+     }
+    },
+    "cibles_full_moteur1": {
+     "cap-diameter__min": "SATURATED",
+     "cap-diameter__max": "NULL_CONTRADICTED",
+     "cap-diameter__largeur": "NULL_CONTRADICTED",
+     "stem-height__min": "NULL_CONTRADICTED",
+     "stem-height__max": "DIVERGENT",
+     "stem-height__largeur": "NULL_CONTRADICTED",
+     "stem-width__min": "NULL_CONTRADICTED",
+     "stem-width__max": "NULL_CONTRADICTED",
+     "stem-width__largeur": "NULL_CONTRADICTED",
+     "season__u": "NULL_CONTRADICTED",
+     "season__a": "NULL_CONTRADICTED",
+     "season__w": "NULL_CONTRADICTED",
+     "season__s": "NULL_CONTRADICTED",
+     "season__nb_modalites": "NULL_CONTRADICTED"
+    },
+    "cibles_full_champion": {
+     "cap-diameter__min": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.3823529411764705,
+      "p_agents28": 0.3823529411764705
+     },
+     "cap-diameter__max": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.0294117647058823,
+      "p_agents28": 0.0294117647058823
+     },
+     "cap-diameter__largeur": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.4705882352941176,
+      "p_agents28": 0.4705882352941176
+     },
+     "stem-height__min": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.6176470588235294,
+      "p_agents28": 0.6176470588235294
+     },
+     "stem-height__max": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.7941176470588235,
+      "p_agents28": 0.7941176470588235
+     },
+     "stem-height__largeur": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.4411764705882353,
+      "p_agents28": 0.4411764705882353
+     },
+     "stem-width__min": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.3235294117647059,
+      "p_agents28": 0.3235294117647059
+     },
+     "stem-width__max": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.8823529411764706,
+      "p_agents28": 0.8823529411764706
+     },
+     "stem-width__largeur": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.3529411764705882,
+      "p_agents28": 0.3529411764705882
+     },
+     "season__u": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.1764705882352941,
+      "p_agents28": 0.1764705882352941
+     },
+     "season__a": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.2058823529411764,
+      "p_agents28": 0.2647058823529412
+     },
+     "season__w": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.3529411764705882,
+      "p_agents28": 0.3529411764705882
+     },
+     "season__s": {
+      "verdict": "NONLINEAR_STRUCTURE",
+      "p_katz27": 0.0294117647058823,
+      "p_agents28": 0.0588235294117647
+     },
+     "season__nb_modalites": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.2941176470588235,
+      "p_agents28": 0.3235294117647059
+     }
+    }
+   },
+   "family": {
+    "pivots_moteur1": {
+     "cap-diameter__min": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781,
+      "rang_sur_153": 124
+     },
+     "cap-diameter__max": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563,
+      "rang_sur_153": 58
+     },
+     "cap-diameter__largeur": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563,
+      "rang_sur_153": 57
+     },
+     "stem-height__min": {
+      "changes": 2,
+      "n": 151,
+      "taux": 0.013245033112582781,
+      "rang_sur_153": 134
+     },
+     "stem-height__max": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173,
+      "rang_sur_153": 111
+     },
+     "stem-height__largeur": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173,
+      "rang_sur_153": 110
+     },
+     "stem-width__min": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391,
+      "rang_sur_153": 152
+     },
+     "stem-width__max": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563,
+      "rang_sur_153": 78
+     },
+     "stem-width__largeur": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563,
+      "rang_sur_153": 77
+     },
+     "season__u": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563,
+      "rang_sur_153": 67
+     },
+     "season__a": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391,
+      "rang_sur_153": 147
+     },
+     "season__w": {
+      "changes": 4,
+      "n": 151,
+      "taux": 0.026490066225165563,
+      "rang_sur_153": 68
+     },
+     "season__s": {
+      "changes": 3,
+      "n": 151,
+      "taux": 0.019867549668874173,
+      "rang_sur_153": 104
+     },
+     "season__nb_modalites": {
+      "changes": 1,
+      "n": 151,
+      "taux": 0.006622516556291391,
+      "rang_sur_153": 148
+     }
+    },
+    "pivots_bloc_champion": {
+     "cap-diameter": {
+      "changes": 21,
+      "n": 149,
+      "taux": 0.14093959731543623
+     },
+     "stem-height": {
+      "changes": 23,
+      "n": 149,
+      "taux": 0.15436241610738255
+     },
+     "stem-width": {
+      "changes": 24,
+      "n": 149,
+      "taux": 0.1610738255033557
+     },
+     "season": {
+      "changes": 31,
+      "n": 147,
+      "taux": 0.2108843537414966
+     }
+    },
+    "cibles_full_moteur1": {
+     "cap-diameter__min": "NULL_CONTRADICTED",
+     "cap-diameter__max": "NULL_CONTRADICTED",
+     "cap-diameter__largeur": "NULL_CONTRADICTED",
+     "stem-height__min": "DIVERGENT",
+     "stem-height__max": "NULL_CONTRADICTED",
+     "stem-height__largeur": "NULL_CONTRADICTED",
+     "stem-width__min": "NULL_CONTRADICTED",
+     "stem-width__max": "NULL_CONTRADICTED",
+     "stem-width__largeur": "NULL_CONTRADICTED",
+     "season__u": "NULL_CONTRADICTED",
+     "season__a": "NULL_CONTRADICTED",
+     "season__w": "NULL_CONTRADICTED",
+     "season__s": "NULL_CONTRADICTED",
+     "season__nb_modalites": "NULL_CONTRADICTED"
+    },
+    "cibles_full_champion": {
+     "cap-diameter__min": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.7647058823529411,
+      "p_agents28": 0.7647058823529411
+     },
+     "cap-diameter__max": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.5882352941176471,
+      "p_agents28": 0.5882352941176471
+     },
+     "cap-diameter__largeur": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.2647058823529412,
+      "p_agents28": 0.2647058823529412
+     },
+     "stem-height__min": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.08823529411764706,
+      "p_agents28": 0.08823529411764706
+     },
+     "stem-height__max": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.3235294117647059,
+      "p_agents28": 0.3235294117647059
+     },
+     "stem-height__largeur": {
+      "verdict": "NONLINEAR_STRUCTURE",
+      "p_katz27": 0.08823529411764706,
+      "p_agents28": 0.08823529411764706
+     },
+     "stem-width__min": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.9117647058823529,
+      "p_agents28": 0.9117647058823529
+     },
+     "stem-width__max": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.8235294117647058,
+      "p_agents28": 0.8235294117647058
+     },
+     "stem-width__largeur": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.2647058823529412,
+      "p_agents28": 0.2647058823529412
+     },
+     "season__u": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.1176470588235294,
+      "p_agents28": 0.1176470588235294
+     },
+     "season__a": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.1470588235294117,
+      "p_agents28": 0.2058823529411764
+     },
+     "season__w": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.2647058823529412,
+      "p_agents28": 0.2647058823529412
+     },
+     "season__s": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.1470588235294117,
+      "p_agents28": 0.1470588235294117
+     },
+     "season__nb_modalites": {
+      "verdict": "LINEAR_OR_STOCHASTIC_NULL",
+      "p_katz27": 0.2058823529411764,
+      "p_agents28": 0.2647058823529412
+     }
+    }
+   }
+  }
+ },
+ "full_non_nuls": {
+  "class": {
+   "moteur1": {
+    "cap-color__y": "DIVERGENT",
+    "cap-diameter__min": "SATURATED",
+    "cap-shape__x": "DIVERGENT",
+    "gill-color__p": "SATURATED",
+    "stem-color__f": "SATURATED",
+    "stem-height__max": "DIVERGENT",
+    "stem-root__f": "TENSION_SPLIT",
+    "stem-surface__f": "TENSION_SPLIT"
+   },
+   "champion": {
+    "Cap-surface__d": "NONLINEAR_STRUCTURE",
+    "Cap-surface__h": "DIM_ANOMALY_VS_SURROGATE",
+    "Spore-print-color__r": "DIM_ANOMALY_VS_SURROGATE",
+    "cap-color__o": "NONLINEAR_STRUCTURE",
+    "does-bruise-or-bleed__nb_modalites": "INSUFFICIENT_VALID_SURROGATES",
+    "gill-attachment__p": "DIM_ANOMALY_VS_SURROGATE",
+    "gill-color__e": "DIM_ANOMALY_VS_SURROGATE",
+    "habitat__nb_modalites": "NONLINEAR_STRUCTURE",
+    "habitat__w": "DIM_ANOMALY_VS_SURROGATE",
+    "has-ring__nb_modalites": "INSUFFICIENT_VALID_SURROGATES",
+    "ring-type__f": "NONLINEAR_STRUCTURE",
+    "season__s": "NONLINEAR_STRUCTURE",
+    "stem-color__l": "NONLINEAR_STRUCTURE",
+    "stem-color__nb_modalites": "NONLINEAR_STRUCTURE",
+    "stem-root__r": "NONLINEAR_STRUCTURE",
+    "stem-surface__i": "DIM_ANOMALY_VS_SURROGATE",
+    "veil-color__manquant": "DIM_ANOMALY_VS_SURROGATE"
+   }
+  },
+  "family": {
+   "moteur1": {
+    "cap-color__r": "DIVERGENT",
+    "cap-shape__c": "DIVERGENT",
+    "gill-attachment__f": "DIVERGENT",
+    "gill-color__f": "DIVERGENT",
+    "gill-spacing__f": "DIVERGENT",
+    "habitat__h": "DIVERGENT",
+    "ring-type__m": "SATURATED",
+    "ring-type__nb_modalites": "SATURATED",
+    "stem-height__min": "DIVERGENT",
+    "stem-surface__t": "DIVERGENT",
+    "veil-color__u": "DIVERGENT"
+   },
+   "champion": {
+    "Cap-surface__h": "DIM_ANOMALY_VS_SURROGATE",
+    "Cap-surface__manquant": "NONLINEAR_STRUCTURE",
+    "cap-color__g": "NONLINEAR_STRUCTURE",
+    "cap-color__l": "DIM_ANOMALY_VS_SURROGATE",
+    "cap-shape__x": "DIM_ANOMALY_VS_SURROGATE",
+    "does-bruise-or-bleed__nb_modalites": "INSUFFICIENT_VALID_SURROGATES",
+    "gill-color__n": "DIM_ANOMALY_VS_SURROGATE",
+    "habitat__nb_modalites": "DIM_ANOMALY_VS_SURROGATE",
+    "habitat__w": "DIM_ANOMALY_VS_SURROGATE",
+    "has-ring__nb_modalites": "INSUFFICIENT_VALID_SURROGATES",
+    "ring-type__f": "NONLINEAR_STRUCTURE",
+    "ring-type__m": "NONLINEAR_STRUCTURE",
+    "stem-color__k": "NONLINEAR_STRUCTURE",
+    "stem-color__u": "DIM_ANOMALY_VS_SURROGATE",
+    "stem-height__largeur": "NONLINEAR_STRUCTURE",
+    "stem-root__r": "NONLINEAR_STRUCTURE",
+    "veil-type__nb_modalites": "DIM_ANOMALY_VS_SURROGATE"
+   }
+  }
+ }
+}

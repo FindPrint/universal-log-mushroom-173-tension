@@ -1,0 +1,1007 @@
+[2026-12-08T11:01:29] ÉTAPE moteur1 : début
+[moteur1] class × family : 156 signatures, 23s (total 23s)
+[moteur1] class × cap-shape__x : 156 signatures, 22s (total 45s)
+[moteur1] class × cap-shape__f : 156 signatures, 22s (total 67s)
+[moteur1] class × cap-shape__p : 156 signatures, 22s (total 89s)
+[moteur1] class × cap-shape__b : 156 signatures, 22s (total 110s)
+[moteur1] class × cap-shape__c : 156 signatures, 22s (total 132s)
+[moteur1] class × cap-shape__s : 156 signatures, 22s (total 154s)
+[moteur1] class × cap-shape__o : 156 signatures, 22s (total 176s)
+[moteur1] class × cap-shape__nb_modalites : 156 signatures, 22s (total 197s)
+[moteur1] class × Cap-surface__g : 156 signatures, 22s (total 219s)
+[moteur1] class × Cap-surface__h : 156 signatures, 22s (total 241s)
+[moteur1] class × Cap-surface__t : 156 signatures, 22s (total 262s)
+[moteur1] class × Cap-surface__y : 156 signatures, 22s (total 284s)
+[moteur1] class × Cap-surface__e : 156 signatures, 22s (total 306s)
+[moteur1] class × Cap-surface__s : 156 signatures, 22s (total 328s)
+[moteur1] class × Cap-surface__l : 156 signatures, 22s (total 350s)
+[moteur1] class × Cap-surface__d : 156 signatures, 22s (total 372s)
+[moteur1] class × Cap-surface__w : 156 signatures, 22s (total 394s)
+[moteur1] class × Cap-surface__i : 156 signatures, 22s (total 416s)
+[moteur1] class × Cap-surface__k : 156 signatures, 22s (total 438s)
+[moteur1] class × Cap-surface__nb_modalites : 156 signatures, 22s (total 460s)
+[moteur1] class × Cap-surface__manquant : 156 signatures, 22s (total 482s)
+[moteur1] class × cap-color__e : 156 signatures, 22s (total 504s)
+[moteur1] class × cap-color__o : 156 signatures, 22s (total 525s)
+[moteur1] class × cap-color__n : 156 signatures, 22s (total 547s)
+[moteur1] class × cap-color__g : 156 signatures, 22s (total 569s)
+[moteur1] class × cap-color__r : 156 signatures, 22s (total 591s)
+[moteur1] class × cap-color__w : 156 signatures, 21s (total 612s)
+[moteur1] class × cap-color__y : 156 signatures, 21s (total 633s)
+[moteur1] class × cap-color__p : 156 signatures, 22s (total 655s)
+[moteur1] class × cap-color__b : 156 signatures, 22s (total 677s)
+[moteur1] class × cap-color__u : 156 signatures, 22s (total 699s)
+[moteur1] class × cap-color__l : 156 signatures, 21s (total 720s)
+[moteur1] class × cap-color__k : 156 signatures, 22s (total 742s)
+[moteur1] class × cap-color__nb_modalites : 156 signatures, 22s (total 764s)
+[2026-12-08T11:23:38] ÉTAPE moteur1 : début
+[moteur1] class × does-bruise-or-bleed__f : 156 signatures, 22s (total 22s)
+[moteur1] class × does-bruise-or-bleed__t : 156 signatures, 23s (total 45s)
+[moteur1] class × does-bruise-or-bleed__nb_modalites : 156 signatures, 20s (total 65s)
+[moteur1] class × gill-attachment__e : 156 signatures, 22s (total 87s)
+[moteur1] class × gill-attachment__a : 156 signatures, 22s (total 109s)
+[moteur1] class × gill-attachment__d : 156 signatures, 22s (total 131s)
+[moteur1] class × gill-attachment__s : 156 signatures, 22s (total 153s)
+[moteur1] class × gill-attachment__x : 156 signatures, 22s (total 175s)
+[moteur1] class × gill-attachment__p : 156 signatures, 22s (total 197s)
+[moteur1] class × gill-attachment__f : 156 signatures, 22s (total 219s)
+[moteur1] class × gill-attachment__nb_modalites : 156 signatures, 22s (total 241s)
+[moteur1] class × gill-attachment__manquant : 156 signatures, 22s (total 263s)
+[moteur1] class × gill-spacing__c : 156 signatures, 21s (total 284s)
+[moteur1] class × gill-spacing__d : 156 signatures, 22s (total 306s)
+[moteur1] class × gill-spacing__f : 156 signatures, 21s (total 327s)
+[2026-12-08T11:38:42] ÉTAPE moteur1 : début
+[moteur1] class × gill-spacing__nb_modalites : 156 signatures, 22s (total 22s)
+[moteur1] class × gill-spacing__manquant : 156 signatures, 23s (total 45s)
+[moteur1] class × gill-color__w : 156 signatures, 23s (total 68s)
+[moteur1] class × gill-color__n : 156 signatures, 22s (total 90s)
+[moteur1] class × gill-color__p : 156 signatures, 22s (total 112s)
+[moteur1] class × gill-color__u : 156 signatures, 22s (total 134s)
+[moteur1] class × gill-color__b : 156 signatures, 22s (total 156s)
+[moteur1] class × gill-color__g : 156 signatures, 22s (total 178s)
+[moteur1] class × gill-color__y : 156 signatures, 22s (total 200s)
+[moteur1] class × gill-color__r : 156 signatures, 22s (total 221s)
+[moteur1] class × gill-color__e : 156 signatures, 22s (total 244s)
+[moteur1] class × gill-color__o : 156 signatures, 22s (total 266s)
+[moteur1] class × gill-color__k : 156 signatures, 22s (total 288s)
+[moteur1] class × gill-color__f : 156 signatures, 23s (total 310s)
+[moteur1] class × gill-color__nb_modalites : 156 signatures, 22s (total 332s)
+[2026-12-08T11:53:38] ÉTAPE moteur1 : début
+[moteur1] class × stem-root__s : 156 signatures, 22s (total 22s)
+[moteur1] class × stem-root__b : 156 signatures, 22s (total 44s)
+[moteur1] class × stem-root__r : 156 signatures, 22s (total 66s)
+[moteur1] class × stem-root__c : 156 signatures, 22s (total 88s)
+[moteur1] class × stem-root__f : 156 signatures, 22s (total 110s)
+[moteur1] class × stem-root__nb_modalites : 156 signatures, 22s (total 132s)
+[moteur1] class × stem-root__manquant : 156 signatures, 22s (total 154s)
+[moteur1] class × stem-surface__y : 156 signatures, 22s (total 176s)
+[moteur1] class × stem-surface__s : 156 signatures, 22s (total 198s)
+[moteur1] class × stem-surface__k : 156 signatures, 22s (total 220s)
+[moteur1] class × stem-surface__i : 156 signatures, 22s (total 241s)
+[moteur1] class × stem-surface__h : 156 signatures, 22s (total 263s)
+[moteur1] class × stem-surface__t : 156 signatures, 22s (total 285s)
+[moteur1] class × stem-surface__g : 156 signatures, 21s (total 306s)
+[moteur1] class × stem-surface__f : 156 signatures, 22s (total 328s)
+[2026-12-08T12:08:42] ÉTAPE moteur1 : début
+[moteur1] class × stem-surface__nb_modalites : 156 signatures, 23s (total 23s)
+[moteur1] class × stem-surface__manquant : 156 signatures, 23s (total 46s)
+[moteur1] class × stem-color__w : 156 signatures, 22s (total 68s)
+[moteur1] class × stem-color__y : 156 signatures, 22s (total 90s)
+[moteur1] class × stem-color__n : 156 signatures, 22s (total 112s)
+[moteur1] class × stem-color__b : 156 signatures, 22s (total 135s)
+[moteur1] class × stem-color__u : 156 signatures, 22s (total 157s)
+[moteur1] class × stem-color__l : 156 signatures, 22s (total 179s)
+[moteur1] class × stem-color__r : 156 signatures, 22s (total 201s)
+[moteur1] class × stem-color__p : 156 signatures, 22s (total 223s)
+[moteur1] class × stem-color__e : 156 signatures, 22s (total 245s)
+[moteur1] class × stem-color__k : 156 signatures, 22s (total 267s)
+[moteur1] class × stem-color__g : 156 signatures, 22s (total 289s)
+[moteur1] class × stem-color__o : 156 signatures, 22s (total 311s)
+[moteur1] class × stem-color__f : 156 signatures, 22s (total 333s)
+[2026-12-08T12:23:42] ÉTAPE moteur1 : début
+[moteur1] class × stem-color__nb_modalites : 156 signatures, 22s (total 23s)
+[moteur1] class × veil-type__u : 156 signatures, 23s (total 46s)
+[moteur1] class × veil-type__nb_modalites : 156 signatures, 23s (total 69s)
+[moteur1] class × veil-type__manquant : 156 signatures, 22s (total 91s)
+[moteur1] class × veil-color__w : 156 signatures, 22s (total 113s)
+[moteur1] class × veil-color__y : 156 signatures, 23s (total 136s)
+[moteur1] class × veil-color__e : 156 signatures, 22s (total 158s)
+[moteur1] class × veil-color__n : 156 signatures, 22s (total 180s)
+[moteur1] class × veil-color__u : 156 signatures, 22s (total 202s)
+[moteur1] class × veil-color__k : 156 signatures, 22s (total 225s)
+[moteur1] class × veil-color__nb_modalites : 156 signatures, 22s (total 247s)
+[moteur1] class × veil-color__manquant : 156 signatures, 22s (total 269s)
+[moteur1] class × has-ring__t : 156 signatures, 22s (total 291s)
+[moteur1] class × has-ring__f : 156 signatures, 22s (total 313s)
+[moteur1] class × has-ring__nb_modalites : 156 signatures, 20s (total 333s)
+[2026-12-08T12:38:43] ÉTAPE moteur1 : début
+[moteur1] class × ring-type__g : 156 signatures, 22s (total 23s)
+[moteur1] class × ring-type__p : 156 signatures, 22s (total 45s)
+[moteur1] class × ring-type__e : 156 signatures, 22s (total 68s)
+[moteur1] class × ring-type__l : 156 signatures, 22s (total 90s)
+[moteur1] class × ring-type__f : 156 signatures, 22s (total 111s)
+[moteur1] class × ring-type__m : 156 signatures, 22s (total 133s)
+[moteur1] class × ring-type__r : 156 signatures, 22s (total 155s)
+[moteur1] class × ring-type__z : 156 signatures, 22s (total 177s)
+[moteur1] class × ring-type__nb_modalites : 156 signatures, 22s (total 199s)
+[moteur1] class × ring-type__manquant : 156 signatures, 22s (total 221s)
+[moteur1] class × Spore-print-color__w : 156 signatures, 22s (total 243s)
+[moteur1] class × Spore-print-color__p : 156 signatures, 22s (total 265s)
+[moteur1] class × Spore-print-color__k : 156 signatures, 22s (total 287s)
+[moteur1] class × Spore-print-color__r : 156 signatures, 22s (total 309s)
+[moteur1] class × Spore-print-color__u : 156 signatures, 22s (total 330s)
+[moteur1] class × Spore-print-color__n : 156 signatures, 22s (total 352s)
+[moteur1] class × Spore-print-color__g : 156 signatures, 22s (total 374s)
+[moteur1] class × Spore-print-color__nb_modalites : 156 signatures, 22s (total 395s)
+[moteur1] class × Spore-print-color__manquant : 156 signatures, 22s (total 417s)
+[moteur1] class × habitat__d : 156 signatures, 22s (total 439s)
+[moteur1] class × habitat__m : 156 signatures, 22s (total 461s)
+[moteur1] class × habitat__g : 156 signatures, 22s (total 483s)
+[moteur1] class × habitat__h : 156 signatures, 23s (total 506s)
+[moteur1] class × habitat__l : 156 signatures, 23s (total 529s)
+[moteur1] class × habitat__p : 156 signatures, 23s (total 552s)
+[moteur1] class × habitat__w : 156 signatures, 23s (total 574s)
+[moteur1] class × habitat__u : 156 signatures, 23s (total 597s)
+[moteur1] class × habitat__nb_modalites : 156 signatures, 22s (total 620s)
+[moteur1] class × season__u : 156 signatures, 22s (total 642s)
+[moteur1] class × season__a : 156 signatures, 22s (total 664s)
+[moteur1] class × season__w : 156 signatures, 22s (total 686s)
+[moteur1] class × season__s : 156 signatures, 22s (total 708s)
+[moteur1] class × season__nb_modalites : 156 signatures, 22s (total 730s)
+[moteur1] class × cap-diameter__min : 156 signatures, 22s (total 752s)
+[moteur1] class × cap-diameter__max : 156 signatures, 22s (total 774s)
+[moteur1] class × cap-diameter__largeur : 156 signatures, 22s (total 796s)
+[moteur1] class × stem-height__min : 156 signatures, 22s (total 818s)
+[moteur1] class × stem-height__max : 156 signatures, 22s (total 840s)
+[moteur1] class × stem-height__largeur : 156 signatures, 22s (total 862s)
+[moteur1] class × stem-width__min : 156 signatures, 22s (total 884s)
+[moteur1] class × stem-width__max : 156 signatures, 22s (total 906s)
+[moteur1] class × stem-width__largeur : 156 signatures, 22s (total 928s)
+[moteur1] class : TERMINÉ 23712 signatures
+[moteur1] family × class : 156 signatures, 22s (total 950s)
+[moteur1] family × cap-shape__x : 156 signatures, 22s (total 972s)
+[moteur1] family × cap-shape__f : 156 signatures, 22s (total 994s)
+[moteur1] family × cap-shape__p : 156 signatures, 21s (total 1015s)
+[moteur1] family × cap-shape__b : 156 signatures, 22s (total 1037s)
+[moteur1] family × cap-shape__c : 156 signatures, 22s (total 1059s)
+[moteur1] family × cap-shape__s : 156 signatures, 22s (total 1081s)
+[moteur1] family × cap-shape__o : 156 signatures, 22s (total 1103s)
+[moteur1] family × cap-shape__nb_modalites : 156 signatures, 22s (total 1124s)
+[moteur1] family × Cap-surface__g : 156 signatures, 22s (total 1146s)
+[moteur1] family × Cap-surface__h : 156 signatures, 22s (total 1168s)
+[moteur1] family × Cap-surface__t : 156 signatures, 22s (total 1190s)
+[moteur1] family × Cap-surface__y : 156 signatures, 22s (total 1213s)
+[moteur1] family × Cap-surface__e : 156 signatures, 22s (total 1235s)
+[2026-12-08T13:08:54] ÉTAPE moteur1 : début
+[moteur1] class : checkpoint présent, sauté
+[moteur1] family × Cap-surface__s : 156 signatures, 22s (total 22s)
+[moteur1] family × Cap-surface__l : 156 signatures, 22s (total 44s)
+[moteur1] family × Cap-surface__d : 156 signatures, 23s (total 67s)
+[moteur1] family × Cap-surface__w : 156 signatures, 22s (total 89s)
+[moteur1] family × Cap-surface__i : 156 signatures, 22s (total 111s)
+[moteur1] family × Cap-surface__k : 156 signatures, 22s (total 132s)
+[moteur1] family × Cap-surface__nb_modalites : 156 signatures, 22s (total 154s)
+[moteur1] family × Cap-surface__manquant : 156 signatures, 21s (total 175s)
+[moteur1] family × cap-color__e : 156 signatures, 22s (total 197s)
+[moteur1] family × cap-color__o : 156 signatures, 21s (total 219s)
+[moteur1] family × cap-color__n : 156 signatures, 22s (total 240s)
+[moteur1] family × cap-color__g : 156 signatures, 22s (total 262s)
+[moteur1] family × cap-color__r : 156 signatures, 21s (total 283s)
+[moteur1] family × cap-color__w : 156 signatures, 22s (total 305s)
+[2026-12-08T13:23:44] ÉTAPE moteur1 : début
+[moteur1] class : checkpoint présent, sauté
+[moteur1] family × cap-color__y : 156 signatures, 22s (total 22s)
+[moteur1] family × cap-color__p : 156 signatures, 22s (total 45s)
+[moteur1] family × cap-color__b : 156 signatures, 22s (total 67s)
+[moteur1] family × cap-color__u : 156 signatures, 22s (total 89s)
+[moteur1] family × cap-color__l : 156 signatures, 22s (total 111s)
+[moteur1] family × cap-color__k : 156 signatures, 22s (total 132s)
+[moteur1] family × cap-color__nb_modalites : 156 signatures, 22s (total 154s)
+[moteur1] family × does-bruise-or-bleed__f : 156 signatures, 22s (total 176s)
+[moteur1] family × does-bruise-or-bleed__t : 156 signatures, 22s (total 198s)
+[moteur1] family × does-bruise-or-bleed__nb_modalites : 156 signatures, 20s (total 218s)
+[moteur1] family × gill-attachment__e : 156 signatures, 22s (total 239s)
+[moteur1] family × gill-attachment__a : 156 signatures, 22s (total 261s)
+[moteur1] family × gill-attachment__d : 156 signatures, 22s (total 283s)
+[moteur1] family × gill-attachment__s : 156 signatures, 22s (total 305s)
+[moteur1] family × gill-attachment__x : 156 signatures, 22s (total 327s)
+[2026-12-08T13:38:40] ÉTAPE moteur1 : début
+[moteur1] class : checkpoint présent, sauté
+[moteur1] family × gill-attachment__p : 156 signatures, 22s (total 22s)
+[moteur1] family × gill-attachment__f : 156 signatures, 22s (total 45s)
+[moteur1] family × gill-attachment__nb_modalites : 156 signatures, 22s (total 67s)
+[moteur1] family × gill-attachment__manquant : 156 signatures, 22s (total 89s)
+[moteur1] family × gill-spacing__c : 156 signatures, 21s (total 110s)
+[moteur1] family × gill-spacing__d : 156 signatures, 21s (total 132s)
+[moteur1] family × gill-spacing__f : 156 signatures, 22s (total 153s)
+[moteur1] family × gill-spacing__nb_modalites : 156 signatures, 22s (total 175s)
+[moteur1] family × gill-spacing__manquant : 156 signatures, 22s (total 197s)
+[moteur1] family × gill-color__w : 156 signatures, 22s (total 219s)
+[moteur1] family × gill-color__n : 156 signatures, 22s (total 241s)
+[moteur1] family × gill-color__p : 156 signatures, 22s (total 262s)
+[moteur1] family × gill-color__u : 156 signatures, 22s (total 284s)
+[moteur1] family × gill-color__b : 156 signatures, 22s (total 306s)
+[moteur1] family × gill-color__g : 156 signatures, 22s (total 328s)
+[moteur1] family × gill-color__y : 156 signatures, 22s (total 349s)
+[moteur1] family × gill-color__r : 156 signatures, 22s (total 371s)
+[moteur1] family × gill-color__e : 156 signatures, 22s (total 393s)
+[moteur1] family × gill-color__o : 156 signatures, 22s (total 415s)
+[moteur1] family × gill-color__k : 156 signatures, 22s (total 437s)
+[2026-12-08T13:47:40] ÉTAPE moteur1 : début
+[moteur1] class : checkpoint présent, sauté
+[moteur1] family × gill-color__f : 156 signatures, 23s (total 23s)
+[moteur1] family × gill-color__nb_modalites : 156 signatures, 23s (total 46s)
+[moteur1] family × stem-root__s : 156 signatures, 23s (total 68s)
+[moteur1] family × stem-root__b : 156 signatures, 23s (total 91s)
+[moteur1] family × stem-root__r : 156 signatures, 22s (total 113s)
+[moteur1] family × stem-root__c : 156 signatures, 22s (total 136s)
+[moteur1] family × stem-root__f : 156 signatures, 22s (total 158s)
+[moteur1] family × stem-root__nb_modalites : 156 signatures, 22s (total 180s)
+[moteur1] family × stem-root__manquant : 156 signatures, 22s (total 202s)
+[moteur1] family × stem-surface__y : 156 signatures, 22s (total 225s)
+[moteur1] family × stem-surface__s : 156 signatures, 23s (total 248s)
+[moteur1] family × stem-surface__k : 156 signatures, 23s (total 271s)
+[moteur1] family × stem-surface__i : 156 signatures, 22s (total 293s)
+[moteur1] family × stem-surface__h : 156 signatures, 22s (total 315s)
+[moteur1] family × stem-surface__t : 156 signatures, 23s (total 339s)
+[moteur1] family × stem-surface__g : 156 signatures, 23s (total 362s)
+[moteur1] family × stem-surface__f : 156 signatures, 23s (total 385s)
+[moteur1] family × stem-surface__nb_modalites : 156 signatures, 23s (total 408s)
+[moteur1] family × stem-surface__manquant : 156 signatures, 23s (total 430s)
+[moteur1] family × stem-color__w : 156 signatures, 23s (total 453s)
+[moteur1] family × stem-color__y : 156 signatures, 23s (total 476s)
+[moteur1] family × stem-color__n : 156 signatures, 23s (total 499s)
+[moteur1] family × stem-color__b : 156 signatures, 22s (total 521s)
+[moteur1] family × stem-color__u : 156 signatures, 22s (total 544s)
+[moteur1] family × stem-color__l : 156 signatures, 22s (total 566s)
+[moteur1] family × stem-color__r : 156 signatures, 22s (total 588s)
+[moteur1] family × stem-color__p : 156 signatures, 22s (total 611s)
+[moteur1] family × stem-color__e : 156 signatures, 22s (total 633s)
+[moteur1] family × stem-color__k : 156 signatures, 22s (total 655s)
+[moteur1] family × stem-color__g : 156 signatures, 22s (total 677s)
+[2026-12-08T14:08:45] ÉTAPE moteur1 : début
+[moteur1] class : checkpoint présent, sauté
+[moteur1] family × stem-color__o : 156 signatures, 22s (total 23s)
+[moteur1] family × stem-color__f : 156 signatures, 23s (total 46s)
+[moteur1] family × stem-color__nb_modalites : 156 signatures, 23s (total 68s)
+[moteur1] family × veil-type__u : 156 signatures, 22s (total 91s)
+[moteur1] family × veil-type__nb_modalites : 156 signatures, 22s (total 113s)
+[moteur1] family × veil-type__manquant : 156 signatures, 22s (total 135s)
+[moteur1] family × veil-color__w : 156 signatures, 22s (total 158s)
+[moteur1] family × veil-color__y : 156 signatures, 22s (total 180s)
+[moteur1] family × veil-color__e : 156 signatures, 22s (total 201s)
+[moteur1] family × veil-color__n : 156 signatures, 22s (total 223s)
+[moteur1] family × veil-color__u : 156 signatures, 22s (total 245s)
+[moteur1] family × veil-color__k : 156 signatures, 22s (total 267s)
+[moteur1] family × veil-color__nb_modalites : 156 signatures, 22s (total 289s)
+[moteur1] family × veil-color__manquant : 156 signatures, 22s (total 311s)
+[2026-12-08T14:23:58] ÉTAPE moteur1 : début
+[moteur1] class : checkpoint présent, sauté
+[moteur1] family × has-ring__t : 156 signatures, 23s (total 23s)
+[moteur1] family × has-ring__f : 156 signatures, 23s (total 46s)
+[moteur1] family × has-ring__nb_modalites : 156 signatures, 20s (total 66s)
+[moteur1] family × ring-type__g : 156 signatures, 22s (total 88s)
+[moteur1] family × ring-type__p : 156 signatures, 23s (total 111s)
+[moteur1] family × ring-type__e : 156 signatures, 22s (total 133s)
+[moteur1] family × ring-type__l : 156 signatures, 22s (total 155s)
+[moteur1] family × ring-type__f : 156 signatures, 22s (total 177s)
+[moteur1] family × ring-type__m : 156 signatures, 22s (total 199s)
+[moteur1] family × ring-type__r : 156 signatures, 22s (total 222s)
+[moteur1] family × ring-type__z : 156 signatures, 22s (total 244s)
+[moteur1] family × ring-type__nb_modalites : 156 signatures, 22s (total 266s)
+[moteur1] family × ring-type__manquant : 156 signatures, 22s (total 288s)
+[moteur1] family × Spore-print-color__w : 156 signatures, 22s (total 310s)
+[2026-12-08T14:38:56] ÉTAPE moteur1 : début
+[moteur1] class : checkpoint présent, sauté
+[moteur1] family × Spore-print-color__p : 156 signatures, 22s (total 23s)
+[moteur1] family × Spore-print-color__k : 156 signatures, 22s (total 45s)
+[moteur1] family × Spore-print-color__r : 156 signatures, 23s (total 68s)
+[moteur1] family × Spore-print-color__u : 156 signatures, 22s (total 91s)
+[moteur1] family × Spore-print-color__n : 156 signatures, 23s (total 113s)
+[moteur1] family × Spore-print-color__g : 156 signatures, 22s (total 136s)
+[moteur1] family × Spore-print-color__nb_modalites : 156 signatures, 22s (total 158s)
+[moteur1] family × Spore-print-color__manquant : 156 signatures, 22s (total 180s)
+[moteur1] family × habitat__d : 156 signatures, 22s (total 202s)
+[moteur1] family × habitat__m : 156 signatures, 22s (total 224s)
+[moteur1] family × habitat__g : 156 signatures, 22s (total 246s)
+[moteur1] family × habitat__h : 156 signatures, 22s (total 268s)
+[moteur1] family × habitat__l : 156 signatures, 22s (total 290s)
+[moteur1] family × habitat__p : 156 signatures, 22s (total 312s)
+[moteur1] family × habitat__w : 156 signatures, 22s (total 334s)
+[moteur1] family × habitat__u : 156 signatures, 23s (total 357s)
+[moteur1] family × habitat__nb_modalites : 156 signatures, 23s (total 380s)
+[moteur1] family × season__u : 156 signatures, 22s (total 402s)
+[moteur1] family × season__a : 156 signatures, 22s (total 425s)
+[moteur1] family × season__w : 156 signatures, 22s (total 447s)
+[moteur1] family × season__s : 156 signatures, 23s (total 470s)
+[moteur1] family × season__nb_modalites : 156 signatures, 23s (total 493s)
+[moteur1] family × cap-diameter__min : 156 signatures, 23s (total 516s)
+[moteur1] family × cap-diameter__max : 156 signatures, 22s (total 538s)
+[moteur1] family × cap-diameter__largeur : 156 signatures, 22s (total 560s)
+[moteur1] family × stem-height__min : 156 signatures, 22s (total 583s)
+[moteur1] family × stem-height__max : 156 signatures, 23s (total 605s)
+[moteur1] family × stem-height__largeur : 156 signatures, 22s (total 627s)
+[moteur1] family × stem-width__min : 156 signatures, 22s (total 649s)
+[moteur1] family × stem-width__max : 156 signatures, 22s (total 672s)
+[moteur1] family × stem-width__largeur : 156 signatures, 22s (total 694s)
+[moteur1] family : TERMINÉ 23712 signatures
+[moteur1] TERMINÉ : 47424 signatures
+[2026-12-08T14:50:32] ÉTAPE moteur1 : fin rc=0
+[2026-12-08T14:50:32] ÉTAPE paires : début
+[paires] class × family : top5 ['veil-color__manquant', 'cap-color__nb_modalites', 'Spore-print-color__u', 'Cap-surface__k', 'cap-diameter__largeur']
+[paires] class × cap-shape__x : top5 ['cap-shape__s', 'cap-shape__p', 'veil-color__manquant', 'cap-shape__c', 'ring-type__manquant']
+[paires] class × cap-shape__f : top5 ['stem-color__y', 'veil-color__manquant', 'family', 'stem-surface__manquant', 'ring-type__g']
+[paires] class × cap-shape__p : top5 ['cap-shape__c', 'cap-shape__x', 'cap-shape__f', 'cap-shape__b', 'Cap-surface__y']
+[paires] class × cap-shape__b : top5 ['cap-shape__f', 'cap-shape__nb_modalites', 'habitat__g', 'cap-color__u', 'cap-shape__c']
+[paires] class × cap-shape__c : top5 ['cap-shape__p', 'cap-shape__b', 'cap-shape__s', 'cap-shape__x', 'stem-surface__manquant']
+[paires] class × cap-shape__s : top5 ['cap-shape__x', 'cap-shape__c', 'cap-shape__b', 'Cap-surface__nb_modalites', 'stem-surface__t']
+[paires] class × cap-shape__o : top5 ['cap-shape__f', 'cap-shape__x', 'cap-shape__nb_modalites', 'gill-attachment__manquant', 'cap-shape__b']
+[paires] class × cap-shape__nb_modalites : top5 ['habitat__m', 'gill-spacing__manquant', 'stem-surface__t', 'stem-color__l', 'gill-color__p']
+[paires] class × Cap-surface__g : top5 ['Cap-surface__i', 'Cap-surface__d', 'Cap-surface__e', 'Cap-surface__y', 'Cap-surface__manquant']
+[paires] class × Cap-surface__h : top5 ['Cap-surface__i', 'Cap-surface__d', 'ring-type__manquant', 'Cap-surface__t', 'Cap-surface__nb_modalites']
+[paires] class × Cap-surface__t : top5 ['gill-attachment__manquant', 'Cap-surface__y', 'season__u', 'stem-surface__y', 'gill-color__e']
+[paires] class × Cap-surface__y : top5 ['Cap-surface__d', 'Cap-surface__t', 'Cap-surface__i', 'Cap-surface__manquant', 'Cap-surface__s']
+[paires] class × Cap-surface__e : top5 ['Cap-surface__d', 'Cap-surface__nb_modalites', 'Cap-surface__k', 'Cap-surface__l', 'Cap-surface__s']
+[paires] class × Cap-surface__s : top5 ['Cap-surface__nb_modalites', 'Cap-surface__e', 'Cap-surface__d', 'ring-type__l', 'gill-spacing__f']
+[paires] class × Cap-surface__l : top5 ['stem-color__o', 'ring-type__z', 'stem-color__e', 'stem-surface__f', 'ring-type__r']
+[paires] class × Cap-surface__d : top5 ['Cap-surface__y', 'Spore-print-color__manquant', 'ring-type__manquant', 'gill-color__u', 'stem-surface__f']
+[paires] class × Cap-surface__w : top5 ['Cap-surface__i', 'Cap-surface__d', 'family', 'Cap-surface__e', 'Cap-surface__t']
+[paires] class × Cap-surface__i : top5 ['Cap-surface__h', 'Cap-surface__t', 'Cap-surface__g', 'Cap-surface__y', 'Cap-surface__d']
+[paires] class × Cap-surface__k : top5 ['stem-surface__manquant', 'Cap-surface__e', 'Cap-surface__i', 'Cap-surface__d', 'Cap-surface__s']
+[paires] class × Cap-surface__nb_modalites : top5 ['stem-root__f', 'veil-color__e', 'habitat__l', 'stem-surface__f', 'season__u']
+[paires] class × Cap-surface__manquant : top5 ['family', 'stem-color__l', 'Cap-surface__t', 'gill-color__nb_modalites', 'gill-color__y']
+[paires] class × cap-color__e : top5 ['cap-color__l', 'cap-color__k', 'cap-color__b', 'cap-color__y', 'Cap-surface__manquant']
+[paires] class × cap-color__o : top5 ['cap-color__y', 'cap-color__r', 'cap-color__g', 'cap-color__l', 'cap-color__u']
+[paires] class × cap-color__n : top5 ['cap-color__nb_modalites', 'cap-color__l', 'cap-color__r', 'cap-color__k', 'cap-color__p']
+[paires] class × cap-color__g : top5 ['cap-color__o', 'cap-color__b', 'cap-color__y', 'cap-color__r', 'cap-color__p']
+[paires] class × cap-color__r : top5 ['ring-type__manquant', 'cap-color__n', 'stem-surface__manquant', 'cap-color__o', 'habitat__g']
+[paires] class × cap-color__w : top5 ['cap-color__l', 'cap-color__g', 'cap-color__u', 'cap-color__r', 'cap-color__o']
+[paires] class × cap-color__y : top5 ['cap-color__o', 'cap-color__u', 'cap-color__e', 'cap-color__r', 'cap-color__p']
+[paires] class × cap-color__p : top5 ['cap-color__u', 'cap-shape__s', 'gill-attachment__s', 'cap-color__n', 'Spore-print-color__n']
+[paires] class × cap-color__b : top5 ['cap-color__k', 'cap-color__e', 'cap-color__g', 'cap-color__r', 'cap-color__p']
+[paires] class × cap-color__u : top5 ['cap-color__p', 'cap-color__l', 'cap-color__k', 'cap-color__y', 'ring-type__r']
+[paires] class × cap-color__l : top5 ['cap-color__u', 'cap-color__n', 'habitat__h', 'cap-color__e', 'stem-surface__i']
+[paires] class × cap-color__k : top5 ['cap-color__b', 'cap-color__e', 'cap-color__u', 'cap-color__nb_modalites', 'cap-color__n']
+[paires] class × cap-color__nb_modalites : top5 ['cap-color__n', 'cap-color__r', 'cap-color__k', 'cap-color__y', 'cap-color__o']
+[paires] class × does-bruise-or-bleed__f : top5 ['family', 'cap-color__u', 'cap-shape__f', 'cap-shape__b', 'cap-shape__c']
+[paires] class × does-bruise-or-bleed__t : top5 ['veil-color__manquant', 'stem-color__f', 'family', 'stem-root__b', 'stem-surface__k']
+[paires] class × does-bruise-or-bleed__nb_modalites : top5 ['family', 'cap-shape__x', 'cap-shape__f', 'cap-shape__p', 'cap-shape__b']
+[paires] class × gill-attachment__e : top5 ['ring-type__manquant', 'gill-color__k', 'gill-attachment__manquant', 'cap-color__p', 'stem-color__l']
+[paires] class × gill-attachment__a : top5 ['gill-attachment__d', 'gill-attachment__manquant', 'gill-color__b', 'gill-color__u', 'has-ring__f']
+[paires] class × gill-attachment__d : top5 ['gill-attachment__a', 'gill-spacing__f', 'cap-diameter__largeur', 'Spore-print-color__w', 'veil-color__y']
+[paires] class × gill-attachment__s : top5 ['gill-color__e', 'gill-attachment__x', 'gill-attachment__d', 'gill-attachment__p', 'gill-attachment__manquant']
+[paires] class × gill-attachment__x : top5 ['gill-color__e', 'gill-color__p', 'gill-color__y', 'gill-color__n', 'cap-color__n']
+[paires] class × gill-attachment__p : top5 ['Cap-surface__e', 'stem-surface__manquant', 'gill-attachment__manquant', 'gill-attachment__e', 'Cap-surface__y']
+[paires] class × gill-attachment__f : top5 ['gill-attachment__a', 'gill-attachment__e', 'gill-color__g', 'gill-color__o', 'gill-color__e']
+[paires] class × gill-attachment__nb_modalites : top5 ['gill-attachment__e', 'cap-color__g', 'habitat__m', 'veil-color__manquant', 'Spore-print-color__manquant']
+[paires] class × gill-attachment__manquant : top5 ['cap-color__g', 'stem-surface__f', 'Cap-surface__manquant', 'gill-color__w', 'stem-surface__y']
+[paires] class × gill-spacing__c : top5 ['gill-color__e', 'gill-color__p', 'gill-attachment__nb_modalites', 'stem-surface__manquant', 'gill-attachment__manquant']
+[paires] class × gill-spacing__d : top5 ['gill-color__y', 'gill-color__nb_modalites', 'gill-attachment__e', 'gill-spacing__manquant', 'gill-color__g']
+[paires] class × gill-spacing__f : top5 ['gill-attachment__e', 'gill-color__g', 'gill-color__e', 'gill-color__o', 'gill-attachment__manquant']
+[paires] class × gill-spacing__nb_modalites : top5 ['gill-attachment__p', 'Cap-surface__manquant', 'gill-attachment__nb_modalites', 'gill-spacing__d', 'gill-color__r']
+[paires] class × gill-spacing__manquant : top5 ['gill-attachment__p', 'gill-attachment__x', 'gill-attachment__nb_modalites', 'Cap-surface__manquant', 'gill-spacing__d']
+[paires] class × gill-color__w : top5 ['gill-color__b', 'gill-color__p', 'gill-color__y', 'gill-attachment__manquant', 'gill-color__nb_modalites']
+[paires] class × gill-color__n : top5 ['Spore-print-color__manquant', 'Cap-surface__i', 'veil-color__n', 'veil-color__u', 'veil-type__u']
+[paires] class × gill-color__p : top5 ['gill-color__n', 'gill-color__r', 'family', 'gill-color__e', 'stem-surface__manquant']
+[paires] class × gill-color__u : top5 ['gill-color__b', 'gill-color__r', 'gill-color__e', 'gill-color__n', 'gill-color__g']
+[paires] class × gill-color__b : top5 ['gill-color__y', 'gill-color__p', 'gill-color__u', 'gill-color__e', 'gill-color__g']
+[paires] class × gill-color__g : top5 ['Spore-print-color__k', 'cap-color__k', 'season__nb_modalites', 'stem-height__largeur', 'gill-attachment__p']
+[paires] class × gill-color__y : top5 ['gill-color__b', 'gill-color__w', 'gill-attachment__manquant', 'gill-color__e', 'gill-color__o']
+[paires] class × gill-color__r : top5 ['gill-color__u', 'ring-type__manquant', 'gill-color__g', 'cap-color__r', 'veil-color__manquant']
+[paires] class × gill-color__e : top5 ['family', 'gill-color__nb_modalites', 'gill-color__b', 'Cap-surface__e', 'stem-color__k']
+[paires] class × gill-color__o : top5 ['gill-spacing__d', 'gill-spacing__f', 'gill-attachment__nb_modalites', 'gill-color__e', 'gill-color__b']
+[paires] class × gill-color__k : top5 ['gill-color__n', 'gill-color__g', 'Cap-surface__manquant', 'gill-spacing__c', 'stem-surface__manquant']
+[paires] class × gill-color__f : top5 ['gill-attachment__a', 'gill-attachment__e', 'gill-color__g', 'gill-color__e', 'gill-color__o']
+[paires] class × gill-color__nb_modalites : top5 ['gill-attachment__nb_modalites', 'ring-type__manquant', 'gill-color__e', 'gill-color__w', 'gill-color__n']
+[paires] class × stem-root__s : top5 ['Spore-print-color__manquant', 'gill-attachment__manquant', 'stem-color__k', 'stem-root__c', 'Cap-surface__g']
+[paires] class × stem-root__b : top5 ['season__u', 'stem-surface__s', 'stem-root__r', 'gill-attachment__p', 'ring-type__nb_modalites']
+[paires] class × stem-root__r : top5 ['stem-surface__y', 'stem-surface__g', 'stem-root__b', 'stem-root__s', 'stem-color__l']
+[paires] class × stem-root__c : top5 ['Spore-print-color__manquant', 'family', 'Cap-surface__y', 'gill-color__b', 'stem-color__e']
+[paires] class × stem-root__f : top5 ['stem-color__l', 'stem-color__b', 'stem-color__u', 'stem-color__r', 'Spore-print-color__manquant']
+[paires] class × stem-root__nb_modalites : top5 ['stem-color__g', 'stem-root__b', 'stem-root__r', 'stem-root__s', 'stem-color__b']
+[paires] class × stem-root__manquant : top5 ['stem-color__g', 'stem-root__b', 'stem-root__r', 'stem-color__b', 'stem-root__s']
+[paires] class × stem-surface__y : top5 ['stem-surface__nb_modalites', 'stem-surface__s', 'stem-surface__i', 'stem-color__l', 'stem-color__u']
+[paires] class × stem-surface__s : top5 ['stem-color__k', 'stem-surface__i', 'stem-surface__y', 'gill-attachment__manquant', 'stem-color__p']
+[paires] class × stem-surface__k : top5 ['stem-surface__g', 'stem-color__l', 'stem-surface__h', 'stem-surface__nb_modalites', 'stem-surface__f']
+[paires] class × stem-surface__i : top5 ['season__a', 'gill-attachment__a', 'Spore-print-color__u', 'Cap-surface__d', 'Spore-print-color__manquant']
+[paires] class × stem-surface__h : top5 ['stem-surface__nb_modalites', 'stem-surface__k', 'gill-attachment__manquant', 'stem-surface__i', 'Cap-surface__manquant']
+[paires] class × stem-surface__t : top5 ['Cap-surface__g', 'cap-diameter__min', 'Cap-surface__d', 'gill-color__e', 'season__nb_modalites']
+[paires] class × stem-surface__g : top5 ['stem-surface__nb_modalites', 'stem-surface__i', 'stem-surface__k', 'stem-surface__t', 'stem-surface__s']
+[paires] class × stem-surface__f : top5 ['stem-color__l', 'stem-color__b', 'stem-color__u', 'stem-color__r', 'Spore-print-color__manquant']
+[paires] class × stem-surface__nb_modalites : top5 ['stem-surface__y', 'stem-surface__h', 'stem-root__c', 'ring-type__r', 'veil-type__nb_modalites']
+[paires] class × stem-surface__manquant : top5 ['gill-attachment__p', 'stem-height__max', 'Spore-print-color__w', 'gill-color__nb_modalites', 'ring-type__r']
+[paires] class × stem-color__w : top5 ['stem-color__p', 'stem-root__f', 'stem-color__f', 'stem-surface__h', 'stem-root__b']
+[paires] class × stem-color__y : top5 ['stem-color__l', 'stem-color__b', 'stem-color__e', 'stem-color__u', 'stem-height__min']
+[paires] class × stem-color__n : top5 ['gill-spacing__c', 'stem-height__max', 'family', 'stem-color__e', 'stem-color__nb_modalites']
+[paires] class × stem-color__b : top5 ['stem-color__nb_modalites', 'Spore-print-color__n', 'stem-surface__y', 'gill-color__k', 'cap-color__w']
+[paires] class × stem-color__u : top5 ['stem-color__p', 'stem-root__r', 'veil-type__manquant', 'stem-color__b', 'cap-color__n']
+[paires] class × stem-color__l : top5 ['stem-color__y', 'gill-attachment__manquant', 'stem-color__b', 'stem-color__n', 'stem-color__u']
+[paires] class × stem-color__r : top5 ['stem-color__b', 'stem-color__y', 'stem-color__k', 'veil-color__manquant', 'stem-color__p']
+[paires] class × stem-color__p : top5 ['stem-height__max', 'stem-color__w', 'stem-color__u', 'stem-color__b', 'stem-color__e']
+[paires] class × stem-color__e : top5 ['gill-spacing__c', 'stem-color__n', 'gill-attachment__manquant', 'cap-color__g', 'has-ring__f']
+[paires] class × stem-color__k : top5 ['gill-attachment__manquant', 'stem-color__o', 'stem-color__b', 'stem-color__nb_modalites', 'Spore-print-color__manquant']
+[paires] class × stem-color__g : top5 ['stem-color__b', 'stem-color__u', 'stem-color__e', 'stem-color__n', 'stem-color__p']
+[paires] class × stem-color__o : top5 ['family', 'cap-shape__nb_modalites', 'does-bruise-or-bleed__nb_modalites', 'gill-attachment__f', 'gill-spacing__d']
+[paires] class × stem-color__f : top5 ['stem-color__l', 'stem-color__b', 'stem-color__u', 'stem-color__r', 'stem-surface__t']
+[paires] class × stem-color__nb_modalites : top5 ['Cap-surface__manquant', 'stem-color__b', 'gill-attachment__nb_modalites', 'gill-attachment__e', 'ring-type__l']
+[paires] class × veil-type__u : top5 ['ring-type__manquant', 'Cap-surface__manquant', 'stem-root__r', 'has-ring__t', 'Cap-surface__t']
+[paires] class × veil-type__nb_modalites : top5 ['Cap-surface__manquant', 'veil-color__manquant', 'gill-attachment__f', 'habitat__p', 'ring-type__manquant']
+[paires] class × veil-type__manquant : top5 ['Cap-surface__manquant', 'gill-color__f', 'ring-type__manquant', 'stem-color__k', 'cap-color__y']
+[paires] class × veil-color__w : top5 ['veil-color__manquant', 'veil-color__k', 'veil-color__u', 'veil-color__e', 'veil-color__y']
+[paires] class × veil-color__y : top5 ['gill-attachment__manquant', 'veil-color__manquant', 'veil-color__nb_modalites', 'veil-color__u', 'veil-color__k']
+[paires] class × veil-color__e : top5 ['veil-color__n', 'veil-color__w', 'has-ring__nb_modalites', 'stem-height__largeur', 'Cap-surface__h']
+[paires] class × veil-color__n : top5 ['veil-color__e', 'veil-color__k', 'gill-attachment__manquant', 'veil-color__y', 'stem-root__r']
+[paires] class × veil-color__u : top5 ['gill-attachment__manquant', 'Spore-print-color__manquant', 'cap-diameter__largeur', 'stem-width__largeur', 'gill-attachment__s']
+[paires] class × veil-color__k : top5 ['veil-color__nb_modalites', 'stem-color__f', 'gill-attachment__s', 'cap-diameter__largeur', 'veil-color__w']
+[paires] class × veil-color__nb_modalites : top5 ['stem-root__b', 'gill-color__nb_modalites', 'cap-shape__p', 'cap-diameter__max', 'stem-surface__k']
+[paires] class × veil-color__manquant : top5 ['ring-type__manquant', 'stem-surface__manquant', 'cap-color__u', 'habitat__d', 'gill-spacing__manquant']
+[paires] class × has-ring__t : top5 ['Cap-surface__w', 'family', 'ring-type__e', 'stem-color__g', 'habitat__h']
+[paires] class × has-ring__f : top5 ['season__a', 'stem-surface__f', 'cap-shape__s', 'family', 'ring-type__e']
+[paires] class × has-ring__nb_modalites : top5 ['family', 'cap-shape__x', 'cap-shape__f', 'cap-shape__p', 'cap-shape__b']
+[paires] class × ring-type__g : top5 ['ring-type__m', 'ring-type__z', 'ring-type__f', 'gill-attachment__manquant', 'stem-surface__manquant']
+[paires] class × ring-type__p : top5 ['ring-type__e', 'veil-color__manquant', 'ring-type__r', 'ring-type__nb_modalites', 'ring-type__l']
+[paires] class × ring-type__e : top5 ['ring-type__p', 'cap-shape__s', 'ring-type__l', 'ring-type__nb_modalites', 'Spore-print-color__manquant']
+[paires] class × ring-type__l : top5 ['family', 'ring-type__m', 'ring-type__r', 'cap-diameter__min', 'ring-type__e']
+[paires] class × ring-type__f : top5 ['ring-type__m', 'ring-type__nb_modalites', 'ring-type__l', 'gill-attachment__d', 'veil-color__manquant']
+[paires] class × ring-type__m : top5 ['ring-type__g', 'ring-type__l', 'ring-type__r', 'Spore-print-color__manquant', 'ring-type__f']
+[paires] class × ring-type__r : top5 ['ring-type__l', 'ring-type__m', 'stem-surface__manquant', 'ring-type__nb_modalites', 'ring-type__e']
+[paires] class × ring-type__z : top5 ['ring-type__l', 'ring-type__nb_modalites', 'ring-type__g', 'ring-type__f', 'ring-type__m']
+[paires] class × ring-type__nb_modalites : top5 ['stem-surface__manquant', 'season__u', 'ring-type__f', 'gill-attachment__manquant', 'gill-spacing__nb_modalites']
+[paires] class × ring-type__manquant : top5 ['cap-color__p', 'Spore-print-color__manquant', 'Spore-print-color__n', 'stem-root__r', 'cap-shape__nb_modalites']
+[paires] class × Spore-print-color__w : top5 ['Spore-print-color__k', 'Spore-print-color__n', 'Cap-surface__manquant', 'Spore-print-color__u', 'gill-color__g']
+[paires] class × Spore-print-color__p : top5 ['Spore-print-color__n', 'Spore-print-color__g', 'Spore-print-color__u', 'Spore-print-color__nb_modalites', 'Spore-print-color__k']
+[paires] class × Spore-print-color__k : top5 ['Spore-print-color__n', 'family', 'Spore-print-color__w', 'Spore-print-color__p', 'Spore-print-color__u']
+[paires] class × Spore-print-color__r : top5 ['Spore-print-color__manquant', 'Spore-print-color__nb_modalites', 'Spore-print-color__k', 'Spore-print-color__g', 'ring-type__manquant']
+[paires] class × Spore-print-color__u : top5 ['Spore-print-color__g', 'Spore-print-color__manquant', 'stem-width__min', 'gill-attachment__s', 'Spore-print-color__p']
+[paires] class × Spore-print-color__n : top5 ['Spore-print-color__k', 'Spore-print-color__nb_modalites', 'gill-attachment__manquant', 'ring-type__manquant', 'Spore-print-color__manquant']
+[paires] class × Spore-print-color__g : top5 ['Spore-print-color__u', 'Cap-surface__manquant', 'Spore-print-color__p', 'Spore-print-color__n', 'Spore-print-color__nb_modalites']
+[paires] class × Spore-print-color__nb_modalites : top5 ['Spore-print-color__r', 'ring-type__manquant', 'gill-color__w', 'veil-color__w', 'gill-color__u']
+[paires] class × Spore-print-color__manquant : top5 ['ring-type__manquant', 'gill-attachment__manquant', 'gill-color__b', 'gill-attachment__p', 'stem-height__largeur']
+[paires] class × habitat__d : top5 ['habitat__p', 'habitat__nb_modalites', 'family', 'habitat__h', 'ring-type__m']
+[paires] class × habitat__m : top5 ['habitat__p', 'Spore-print-color__g', 'Cap-surface__l', 'stem-surface__y', 'family']
+[paires] class × habitat__g : top5 ['habitat__p', 'Cap-surface__manquant', 'habitat__w', 'gill-attachment__manquant', 'stem-color__w']
+[paires] class × habitat__h : top5 ['habitat__w', 'habitat__p', 'habitat__l', 'habitat__d', 'habitat__g']
+[paires] class × habitat__l : top5 ['habitat__p', 'habitat__nb_modalites', 'habitat__w', 'has-ring__f', 'habitat__h']
+[paires] class × habitat__p : top5 ['cap-diameter__largeur', 'gill-attachment__s', 'stem-height__max', 'season__u', 'stem-surface__f']
+[paires] class × habitat__w : top5 ['stem-surface__t', 'Cap-surface__l', 'cap-color__u', 'Cap-surface__manquant', 'stem-surface__s']
+[paires] class × habitat__u : top5 ['habitat__w', 'habitat__p', 'ring-type__manquant', 'habitat__d', 'habitat__g']
+[paires] class × habitat__nb_modalites : top5 ['habitat__p', 'cap-color__e', 'has-ring__nb_modalites', 'cap-diameter__largeur', 'Cap-surface__manquant']
+[paires] class × season__u : top5 ['family', 'Spore-print-color__k', 'ring-type__r', 'ring-type__e', 'Spore-print-color__nb_modalites']
+[paires] class × season__a : top5 ['family', 'season__s', 'ring-type__e', 'veil-color__manquant', 'gill-color__g']
+[paires] class × season__w : top5 ['gill-attachment__manquant', 'season__nb_modalites', 'season__u', 'Cap-surface__manquant', 'stem-root__c']
+[paires] class × season__s : top5 ['season__nb_modalites', 'season__a', 'stem-surface__manquant', 'gill-color__nb_modalites', 'gill-color__n']
+[paires] class × season__nb_modalites : top5 ['season__s', 'season__w', 'season__u', 'gill-spacing__d', 'cap-diameter__largeur']
+[paires] class × cap-diameter__min : top5 ['ring-type__e', 'stem-width__largeur', 'gill-spacing__f', 'ring-type__g', 'stem-root__manquant']
+[paires] class × cap-diameter__max : top5 ['cap-shape__c', 'cap-diameter__min', 'stem-color__o', 'veil-color__y', 'cap-color__b']
+[paires] class × cap-diameter__largeur : top5 ['ring-type__manquant', 'Cap-surface__s', 'cap-color__nb_modalites', 'stem-surface__i', 'stem-root__b']
+[paires] class × stem-height__min : top5 ['stem-height__largeur', 'ring-type__manquant', 'family', 'Spore-print-color__manquant', 'gill-attachment__manquant']
+[paires] class × stem-height__max : top5 ['stem-height__largeur', 'veil-color__manquant', 'Spore-print-color__k', 'cap-color__nb_modalites', 'Cap-surface__nb_modalites']
+[paires] class × stem-height__largeur : top5 ['veil-color__e', 'does-bruise-or-bleed__nb_modalites', 'gill-attachment__d', 'habitat__d', 'veil-color__k']
+[paires] class × stem-width__min : top5 ['veil-color__manquant', 'stem-width__max', 'family', 'Spore-print-color__manquant', 'stem-surface__manquant']
+[paires] class × stem-width__max : top5 ['Cap-surface__manquant', 'stem-root__nb_modalites', 'ring-type__nb_modalites', 'does-bruise-or-bleed__f', 'Cap-surface__y']
+[paires] class × stem-width__largeur : top5 ['veil-color__manquant', 'stem-surface__manquant', 'cap-color__o', 'ring-type__f', 'gill-attachment__a']
+[paires] family × class : top5 ['veil-color__manquant', 'gill-color__w', 'stem-root__manquant', 'cap-shape__x', 'gill-attachment__s']
+[paires] family × cap-shape__x : top5 ['cap-shape__s', 'cap-shape__b', 'cap-shape__c', 'Cap-surface__manquant', 'cap-shape__nb_modalites']
+[paires] family × cap-shape__f : top5 ['class', 'Spore-print-color__manquant', 'Cap-surface__y', 'Spore-print-color__w', 'cap-shape__nb_modalites']
+[paires] family × cap-shape__p : top5 ['cap-shape__c', 'cap-shape__nb_modalites', 'cap-shape__f', 'cap-shape__o', 'cap-shape__b']
+[paires] family × cap-shape__b : top5 ['stem-surface__manquant', 'cap-shape__s', 'Cap-surface__manquant', 'cap-shape__nb_modalites', 'stem-color__w']
+[paires] family × cap-shape__c : top5 ['cap-shape__o', 'cap-shape__x', 'cap-shape__p', 'class', 'cap-shape__b']
+[paires] family × cap-shape__s : top5 ['cap-shape__b', 'gill-attachment__manquant', 'stem-color__nb_modalites', 'Spore-print-color__p', 'cap-diameter__largeur']
+[paires] family × cap-shape__o : top5 ['cap-shape__c', 'cap-shape__nb_modalites', 'gill-attachment__manquant', 'class', 'stem-color__y']
+[paires] family × cap-shape__nb_modalites : top5 ['Cap-surface__h', 'cap-color__l', 'cap-color__u', 'gill-attachment__manquant', 'veil-color__y']
+[paires] family × Cap-surface__g : top5 ['Cap-surface__d', 'Cap-surface__l', 'Cap-surface__t', 'Cap-surface__s', 'Cap-surface__k']
+[paires] family × Cap-surface__h : top5 ['Cap-surface__d', 'Cap-surface__e', 'Cap-surface__t', 'gill-attachment__manquant', 'Cap-surface__nb_modalites']
+[paires] family × Cap-surface__t : top5 ['Cap-surface__d', 'Cap-surface__l', 'Cap-surface__nb_modalites', 'Spore-print-color__n', 'does-bruise-or-bleed__f']
+[paires] family × Cap-surface__y : top5 ['Cap-surface__w', 'Cap-surface__s', 'Cap-surface__e', 'stem-surface__manquant', 'Cap-surface__manquant']
+[paires] family × Cap-surface__e : top5 ['Cap-surface__i', 'Cap-surface__k', 'Cap-surface__h', 'Cap-surface__l', 'cap-color__e']
+[paires] family × Cap-surface__s : top5 ['Cap-surface__e', 'class', 'Cap-surface__k', 'Cap-surface__y', 'Cap-surface__t']
+[paires] family × Cap-surface__l : top5 ['Cap-surface__w', 'Cap-surface__i', 'class', 'stem-color__p', 'stem-root__nb_modalites']
+[paires] family × Cap-surface__d : top5 ['gill-attachment__f', 'gill-color__r', 'Cap-surface__h', 'gill-attachment__p', 'cap-shape__b']
+[paires] family × Cap-surface__w : top5 ['Cap-surface__y', 'Cap-surface__l', 'cap-shape__nb_modalites', 'gill-color__e', 'Spore-print-color__g']
+[paires] family × Cap-surface__i : top5 ['Cap-surface__e', 'ring-type__manquant', 'Cap-surface__l', 'Cap-surface__d', 'Cap-surface__w']
+[paires] family × Cap-surface__k : top5 ['Cap-surface__s', 'Cap-surface__e', 'Cap-surface__nb_modalites', 'Cap-surface__t', 'Cap-surface__d']
+[paires] family × Cap-surface__nb_modalites : top5 ['Cap-surface__d', 'Spore-print-color__manquant', 'Cap-surface__l', 'Cap-surface__k', 'Cap-surface__t']
+[paires] family × Cap-surface__manquant : top5 ['stem-surface__manquant', 'season__u', 'does-bruise-or-bleed__f', 'season__nb_modalites', 'Spore-print-color__nb_modalites']
+[paires] family × cap-color__e : top5 ['cap-color__w', 'cap-color__p', 'cap-color__g', 'stem-color__k', 'cap-color__nb_modalites']
+[paires] family × cap-color__o : top5 ['cap-color__r', 'cap-color__g', 'cap-color__l', 'cap-color__e', 'Cap-surface__manquant']
+[paires] family × cap-color__n : top5 ['cap-color__l', 'cap-color__u', 'cap-color__w', 'cap-color__b', 'cap-color__g']
+[paires] family × cap-color__g : top5 ['cap-color__r', 'cap-color__e', 'stem-width__max', 'habitat__nb_modalites', 'stem-root__c']
+[paires] family × cap-color__r : top5 ['cap-color__g', 'class', 'ring-type__manquant', 'gill-color__p', 'gill-color__b']
+[paires] family × cap-color__w : top5 ['cap-color__b', 'cap-color__e', 'cap-color__n', 'cap-color__l', 'cap-color__r']
+[paires] family × cap-color__y : top5 ['habitat__nb_modalites', 'stem-surface__h', 'stem-color__p', 'Cap-surface__i', 'habitat__d']
+[paires] family × cap-color__p : top5 ['cap-color__u', 'cap-color__e', 'ring-type__m', 'veil-color__n', 'cap-diameter__largeur']
+[paires] family × cap-color__b : top5 ['class', 'cap-color__l', 'cap-color__w', 'cap-color__n', 'stem-surface__h']
+[paires] family × cap-color__u : top5 ['class', 'cap-color__p', 'cap-color__l', 'cap-color__w', 'stem-surface__f']
+[paires] family × cap-color__l : top5 ['cap-color__n', 'cap-color__u', 'cap-color__b', 'cap-color__w', 'class']
+[paires] family × cap-color__k : top5 ['Cap-surface__manquant', 'cap-color__y', 'cap-color__l', 'cap-color__p', 'cap-color__g']
+[paires] family × cap-color__nb_modalites : top5 ['cap-color__l', 'cap-color__r', 'cap-color__g', 'cap-color__e', 'stem-color__b']
+[paires] family × does-bruise-or-bleed__f : top5 ['ring-type__manquant', 'gill-spacing__d', 'Cap-surface__i', 'habitat__m', 'Cap-surface__y']
+[paires] family × does-bruise-or-bleed__t : top5 ['ring-type__manquant', 'gill-attachment__x', 'Cap-surface__g', 'cap-shape__nb_modalites', 'Cap-surface__t']
+[paires] family × does-bruise-or-bleed__nb_modalites : top5 ['class', 'cap-shape__x', 'cap-shape__f', 'cap-shape__p', 'cap-shape__b']
+[paires] family × gill-attachment__e : top5 ['gill-attachment__x', 'gill-attachment__d', 'stem-height__largeur', 'gill-color__e', 'ring-type__e']
+[paires] family × gill-attachment__a : top5 ['gill-attachment__manquant', 'gill-attachment__x', 'gill-attachment__s', 'gill-attachment__nb_modalites', 'gill-attachment__d']
+[paires] family × gill-attachment__d : top5 ['gill-attachment__p', 'gill-attachment__nb_modalites', 'class', 'gill-color__b', 'gill-color__g']
+[paires] family × gill-attachment__s : top5 ['gill-attachment__d', 'gill-attachment__nb_modalites', 'gill-attachment__a', 'veil-type__u', 'stem-height__max']
+[paires] family × gill-attachment__x : top5 ['gill-attachment__p', 'Cap-surface__t', 'Cap-surface__h', 'gill-spacing__manquant', 'cap-shape__x']
+[paires] family × gill-attachment__p : top5 ['gill-attachment__nb_modalites', 'gill-attachment__x', 'gill-attachment__d', 'veil-color__manquant', 'cap-diameter__max']
+[paires] family × gill-attachment__f : top5 ['gill-color__r', 'gill-attachment__d', 'gill-color__o', 'gill-attachment__nb_modalites', 'gill-color__g']
+[paires] family × gill-attachment__nb_modalites : top5 ['gill-attachment__p', 'cap-color__y', 'gill-color__w', 'habitat__w', 'gill-color__p']
+[paires] family × gill-attachment__manquant : top5 ['cap-color__b', 'Cap-surface__manquant', 'stem-root__s', 'Cap-surface__d', 'veil-type__manquant']
+[paires] family × gill-spacing__c : top5 ['gill-color__p', 'gill-color__w', 'gill-color__o', 'gill-attachment__p', 'gill-color__b']
+[paires] family × gill-spacing__d : top5 ['gill-color__nb_modalites', 'gill-spacing__c', 'gill-attachment__d', 'gill-color__r', 'stem-surface__manquant']
+[paires] family × gill-spacing__f : top5 ['gill-color__r', 'gill-attachment__d', 'gill-color__g', 'gill-color__o', 'gill-attachment__nb_modalites']
+[paires] family × gill-spacing__nb_modalites : top5 ['stem-surface__manquant', 'veil-color__manquant', 'gill-attachment__nb_modalites', 'gill-color__b', 'gill-attachment__x']
+[paires] family × gill-spacing__manquant : top5 ['gill-attachment__nb_modalites', 'gill-color__y', 'stem-surface__manquant', 'gill-color__b', 'stem-width__max']
+[paires] family × gill-color__w : top5 ['gill-color__y', 'gill-color__r', 'gill-color__b', 'gill-color__g', 'gill-color__o']
+[paires] family × gill-color__n : top5 ['gill-attachment__e', 'Spore-print-color__manquant', 'gill-attachment__manquant', 'ring-type__manquant', 'stem-height__largeur']
+[paires] family × gill-color__p : top5 ['gill-color__o', 'gill-color__n', 'gill-color__e', 'gill-color__b', 'gill-color__g']
+[paires] family × gill-color__u : top5 ['gill-color__n', 'gill-color__o', 'gill-color__nb_modalites', 'gill-color__b', 'gill-color__k']
+[paires] family × gill-color__b : top5 ['gill-color__u', 'gill-color__r', 'gill-color__o', 'gill-color__w', 'gill-color__n']
+[paires] family × gill-color__g : top5 ['gill-color__r', 'Cap-surface__manquant', 'gill-color__o', 'stem-surface__manquant', 'gill-color__w']
+[paires] family × gill-color__y : top5 ['gill-color__w', 'gill-color__o', 'gill-color__r', 'gill-color__b', 'gill-color__n']
+[paires] family × gill-color__r : top5 ['gill-color__nb_modalites', 'gill-attachment__manquant', 'stem-color__f', 'habitat__nb_modalites', 'Spore-print-color__manquant']
+[paires] family × gill-color__e : top5 ['gill-color__r', 'gill-color__p', 'gill-color__o', 'gill-color__b', 'gill-color__g']
+[paires] family × gill-color__o : top5 ['gill-attachment__d', 'cap-color__y', 'stem-color__l', 'season__u', 'Spore-print-color__g']
+[paires] family × gill-color__k : top5 ['gill-color__u', 'gill-color__r', 'gill-color__n', 'gill-color__b', 'gill-color__g']
+[paires] family × gill-color__f : top5 ['gill-color__r', 'gill-attachment__d', 'gill-color__o', 'gill-attachment__nb_modalites', 'gill-color__g']
+[paires] family × gill-color__nb_modalites : top5 ['gill-color__r', 'gill-color__u', 'gill-color__g', 'gill-color__n', 'Cap-surface__manquant']
+[paires] family × stem-root__s : top5 ['stem-root__r', 'stem-root__c', 'gill-attachment__manquant', 'stem-color__b', 'class']
+[paires] family × stem-root__b : top5 ['stem-root__r', 'stem-surface__k', 'Spore-print-color__manquant', 'stem-surface__h', 'stem-color__b']
+[paires] family × stem-root__r : top5 ['stem-root__s', 'stem-root__c', 'stem-root__b', 'ring-type__manquant', 'Cap-surface__manquant']
+[paires] family × stem-root__c : top5 ['veil-color__e', 'ring-type__g', 'Spore-print-color__w', 'Cap-surface__e', 'Spore-print-color__n']
+[paires] family × stem-root__f : top5 ['stem-surface__s', 'stem-surface__k', 'stem-surface__g', 'stem-color__b', 'stem-color__r']
+[paires] family × stem-root__nb_modalites : top5 ['stem-root__c', 'stem-surface__h', 'Cap-surface__y', 'stem-root__manquant', 'has-ring__t']
+[paires] family × stem-root__manquant : top5 ['stem-root__c', 'stem-color__e', 'stem-surface__h', 'stem-color__o', 'season__a']
+[paires] family × stem-surface__y : top5 ['stem-surface__i', 'stem-surface__nb_modalites', 'cap-color__u', 'gill-attachment__e', 'stem-color__u']
+[paires] family × stem-surface__s : top5 ['stem-surface__nb_modalites', 'stem-surface__t', 'stem-surface__g', 'stem-surface__k', 'stem-surface__h']
+[paires] family × stem-surface__k : top5 ['ring-type__manquant', 'stem-surface__h', 'stem-root__s', 'season__w', 'Cap-surface__g']
+[paires] family × stem-surface__i : top5 ['stem-surface__g', 'habitat__p', 'gill-attachment__manquant', 'stem-color__k', 'stem-root__c']
+[paires] family × stem-surface__h : top5 ['stem-color__b', 'veil-color__manquant', 'stem-surface__nb_modalites', 'class', 'stem-color__e']
+[paires] family × stem-surface__t : top5 ['class', 'stem-surface__nb_modalites', 'stem-surface__manquant', 'veil-color__e', 'stem-surface__s']
+[paires] family × stem-surface__g : top5 ['stem-width__max', 'season__a', 'Spore-print-color__r', 'cap-color__n', 'gill-color__u']
+[paires] family × stem-surface__f : top5 ['stem-surface__g', 'stem-surface__s', 'stem-surface__k', 'stem-color__r', 'stem-color__b']
+[paires] family × stem-surface__nb_modalites : top5 ['veil-color__manquant', 'stem-surface__y', 'Cap-surface__manquant', 'gill-attachment__manquant', 'stem-color__e']
+[paires] family × stem-surface__manquant : top5 ['ring-type__manquant', 'Cap-surface__nb_modalites', 'stem-height__max', 'stem-color__r', 'stem-surface__f']
+[paires] family × stem-color__w : top5 ['stem-color__o', 'stem-color__b', 'stem-color__nb_modalites', 'stem-surface__f', 'stem-root__s']
+[paires] family × stem-color__y : top5 ['stem-color__u', 'stem-color__e', 'stem-color__b', 'stem-color__nb_modalites', 'stem-surface__manquant']
+[paires] family × stem-color__n : top5 ['stem-color__u', 'stem-color__b', 'stem-color__nb_modalites', 'season__a', 'stem-width__min']
+[paires] family × stem-color__b : top5 ['stem-color__u', 'habitat__d', 'cap-shape__c', 'Cap-surface__w', 'gill-attachment__f']
+[paires] family × stem-color__u : top5 ['stem-color__b', 'stem-color__n', 'stem-color__o', 'class', 'stem-color__r']
+[paires] family × stem-color__l : top5 ['stem-root__c', 'stem-surface__h', 'gill-attachment__manquant', 'stem-color__k', 'stem-color__p']
+[paires] family × stem-color__r : top5 ['stem-color__k', 'stem-color__u', 'stem-color__l', 'stem-color__b', 'stem-color__o']
+[paires] family × stem-color__p : top5 ['stem-color__g', 'stem-color__l', 'stem-color__b', 'stem-color__u', 'stem-color__n']
+[paires] family × stem-color__e : top5 ['cap-color__o', 'gill-color__nb_modalites', 'cap-diameter__min', 'veil-color__n', 'veil-color__u']
+[paires] family × stem-color__k : top5 ['stem-color__g', 'stem-color__l', 'stem-color__r', 'stem-color__b', 'stem-surface__manquant']
+[paires] family × stem-color__g : top5 ['stem-color__l', 'stem-color__k', 'stem-color__p', 'stem-color__b', 'stem-surface__k']
+[paires] family × stem-color__o : top5 ['stem-color__u', 'stem-color__w', 'stem-color__b', 'stem-color__r', 'stem-color__k']
+[paires] family × stem-color__f : top5 ['stem-surface__g', 'stem-color__r', 'stem-surface__k', 'stem-color__p', 'stem-surface__s']
+[paires] family × stem-color__nb_modalites : top5 ['stem-color__b', 'stem-surface__k', 'stem-surface__manquant', 'cap-color__g', 'gill-color__y']
+[paires] family × veil-type__u : top5 ['veil-color__manquant', 'ring-type__e', 'Cap-surface__i', 'cap-color__l', 'stem-color__w']
+[paires] family × veil-type__nb_modalites : top5 ['veil-color__manquant', 'stem-height__max', 'stem-color__n', 'Cap-surface__t', 'habitat__h']
+[paires] family × veil-type__manquant : top5 ['veil-color__manquant', 'Cap-surface__manquant', 'gill-color__b', 'Spore-print-color__w', 'stem-color__o']
+[paires] family × veil-color__w : top5 ['veil-color__u', 'stem-surface__manquant', 'ring-type__nb_modalites', 'stem-color__y', 'Cap-surface__g']
+[paires] family × veil-color__y : top5 ['veil-color__k', 'veil-color__nb_modalites', 'Spore-print-color__manquant', 'stem-width__min', 'Cap-surface__nb_modalites']
+[paires] family × veil-color__e : top5 ['veil-color__k', 'gill-attachment__manquant', 'veil-color__w', 'veil-color__u', 'veil-color__n']
+[paires] family × veil-color__n : top5 ['veil-color__u', 'habitat__g', 'ring-type__e', 'stem-color__y', 'does-bruise-or-bleed__f']
+[paires] family × veil-color__u : top5 ['veil-color__w', 'veil-color__k', 'veil-color__n', 'veil-color__manquant', 'stem-color__f']
+[paires] family × veil-color__k : top5 ['Spore-print-color__nb_modalites', 'gill-color__r', 'stem-color__p', 'stem-color__y', 'stem-color__k']
+[paires] family × veil-color__nb_modalites : top5 ['stem-surface__manquant', 'veil-color__k', 'veil-color__y', 'veil-color__w', 'veil-color__n']
+[paires] family × veil-color__manquant : top5 ['cap-color__r', 'season__nb_modalites', 'ring-type__r', 'gill-attachment__s', 'veil-type__nb_modalites']
+[paires] family × has-ring__t : top5 ['Cap-surface__manquant', 'gill-attachment__manquant', 'stem-surface__manquant', 'gill-attachment__e', 'habitat__m']
+[paires] family × has-ring__f : top5 ['Cap-surface__manquant', 'gill-attachment__manquant', 'stem-surface__manquant', 'veil-color__manquant', 'gill-attachment__f']
+[paires] family × has-ring__nb_modalites : top5 ['class', 'cap-shape__x', 'cap-shape__f', 'cap-shape__p', 'cap-shape__b']
+[paires] family × ring-type__g : top5 ['ring-type__nb_modalites', 'ring-type__m', 'ring-type__f', 'veil-color__manquant', 'ring-type__l']
+[paires] family × ring-type__p : top5 ['cap-color__k', 'gill-attachment__manquant', 'stem-color__e', 'gill-color__nb_modalites', 'gill-attachment__p']
+[paires] family × ring-type__e : top5 ['ring-type__m', 'class', 'ring-type__f', 'ring-type__p', 'gill-color__w']
+[paires] family × ring-type__l : top5 ['ring-type__z', 'ring-type__r', 'ring-type__e', 'stem-color__p', 'stem-color__g']
+[paires] family × ring-type__f : top5 ['ring-type__e', 'stem-height__largeur', 'stem-surface__f', 'stem-root__nb_modalites', 'class']
+[paires] family × ring-type__m : top5 ['ring-type__g', 'ring-type__f', 'does-bruise-or-bleed__nb_modalites', 'stem-surface__manquant', 'gill-attachment__f']
+[paires] family × ring-type__r : top5 ['ring-type__m', 'ring-type__l', 'ring-type__e', 'ring-type__p', 'ring-type__nb_modalites']
+[paires] family × ring-type__z : top5 ['ring-type__p', 'ring-type__m', 'ring-type__l', 'ring-type__f', 'ring-type__e']
+[paires] family × ring-type__nb_modalites : top5 ['ring-type__e', 'ring-type__r', 'ring-type__p', 'ring-type__f', 'ring-type__manquant']
+[paires] family × ring-type__manquant : top5 ['veil-color__manquant', 'stem-surface__manquant', 'habitat__m', 'stem-color__f', 'stem-surface__f']
+[paires] family × Spore-print-color__w : top5 ['Spore-print-color__n', 'Cap-surface__manquant', 'gill-color__nb_modalites', 'gill-attachment__manquant', 'Cap-surface__d']
+[paires] family × Spore-print-color__p : top5 ['Spore-print-color__manquant', 'Spore-print-color__u', 'Spore-print-color__nb_modalites', 'gill-attachment__manquant', 'cap-color__u']
+[paires] family × Spore-print-color__k : top5 ['Spore-print-color__g', 'Spore-print-color__r', 'Spore-print-color__u', 'Spore-print-color__n', 'Spore-print-color__p']
+[paires] family × Spore-print-color__r : top5 ['Spore-print-color__g', 'has-ring__t', 'stem-color__g', 'Spore-print-color__u', 'season__u']
+[paires] family × Spore-print-color__u : top5 ['Cap-surface__manquant', 'stem-surface__manquant', 'stem-color__l', 'stem-color__nb_modalites', 'stem-surface__nb_modalites']
+[paires] family × Spore-print-color__n : top5 ['Spore-print-color__w', 'Spore-print-color__g', 'Spore-print-color__manquant', 'Spore-print-color__p', 'gill-attachment__manquant']
+[paires] family × Spore-print-color__g : top5 ['Spore-print-color__r', 'Spore-print-color__n', 'Spore-print-color__k', 'Spore-print-color__u', 'Spore-print-color__nb_modalites']
+[paires] family × Spore-print-color__nb_modalites : top5 ['Spore-print-color__k', 'ring-type__manquant', 'does-bruise-or-bleed__nb_modalites', 'ring-type__f', 'gill-color__f']
+[paires] family × Spore-print-color__manquant : top5 ['gill-attachment__manquant', 'class', 'veil-type__manquant', 'stem-root__s', 'cap-shape__f']
+[paires] family × habitat__d : top5 ['habitat__w', 'Cap-surface__e', 'gill-color__p', 'stem-color__p', 'stem-root__s']
+[paires] family × habitat__m : top5 ['habitat__d', 'habitat__u', 'habitat__p', 'habitat__g', 'habitat__w']
+[paires] family × habitat__g : top5 ['habitat__u', 'stem-color__f', 'Cap-surface__i', 'Spore-print-color__w', 'gill-attachment__d']
+[paires] family × habitat__h : top5 ['veil-color__manquant', 'habitat__u', 'Cap-surface__nb_modalites', 'stem-width__max', 'habitat__nb_modalites']
+[paires] family × habitat__l : top5 ['gill-attachment__nb_modalites', 'Cap-surface__t', 'habitat__u', 'habitat__h', 'habitat__d']
+[paires] family × habitat__p : top5 ['habitat__u', 'stem-surface__f', 'habitat__w', 'stem-color__n', 'stem-root__b']
+[paires] family × habitat__w : top5 ['habitat__nb_modalites', 'habitat__d', 'stem-root__s', 'stem-width__min', 'gill-color__n']
+[paires] family × habitat__u : top5 ['ring-type__p', 'class', 'habitat__g', 'gill-color__o', 'Spore-print-color__k']
+[paires] family × habitat__nb_modalites : top5 ['habitat__w', 'habitat__m', 'habitat__u', 'veil-type__manquant', 'stem-surface__manquant']
+[paires] family × season__u : top5 ['season__nb_modalites', 'gill-color__nb_modalites', 'stem-surface__h', 'Cap-surface__i', 'gill-spacing__nb_modalites']
+[paires] family × season__a : top5 ['season__s', 'gill-color__nb_modalites', 'season__u', 'stem-color__n', 'cap-shape__x']
+[paires] family × season__w : top5 ['season__u', 'season__nb_modalites', 'season__a', 'ring-type__manquant', 'cap-color__n']
+[paires] family × season__s : top5 ['ring-type__manquant', 'stem-color__b', 'ring-type__l', 'gill-color__n', 'does-bruise-or-bleed__t']
+[paires] family × season__nb_modalites : top5 ['season__u', 'stem-surface__manquant', 'habitat__nb_modalites', 'cap-diameter__min', 'gill-color__w']
+[paires] family × cap-diameter__min : top5 ['cap-diameter__largeur', 'gill-attachment__s', 'Cap-surface__g', 'ring-type__m', 'stem-width__largeur']
+[paires] family × cap-diameter__max : top5 ['stem-height__max', 'Cap-surface__manquant', 'veil-type__nb_modalites', 'cap-shape__x', 'cap-shape__f']
+[paires] family × cap-diameter__largeur : top5 ['cap-diameter__min', 'gill-attachment__manquant', 'class', 'gill-color__n', 'stem-surface__h']
+[paires] family × stem-height__min : top5 ['ring-type__manquant', 'Spore-print-color__manquant', 'stem-height__largeur', 'class', 'ring-type__g']
+[paires] family × stem-height__max : top5 ['stem-height__largeur', 'ring-type__manquant', 'season__u', 'Cap-surface__manquant', 'stem-surface__y']
+[paires] family × stem-height__largeur : top5 ['Cap-surface__t', 'veil-color__w', 'Spore-print-color__k', 'habitat__h', 'Cap-surface__w']
+[paires] family × stem-width__min : top5 ['veil-color__manquant', 'does-bruise-or-bleed__t', 'cap-color__r', 'veil-color__nb_modalites', 'gill-spacing__d']
+[paires] family × stem-width__max : top5 ['stem-width__min', 'Cap-surface__manquant', 'ring-type__manquant', 'cap-shape__nb_modalites', 'cap-color__b']
+[paires] family × stem-width__largeur : top5 ['gill-attachment__manquant', 'Cap-surface__manquant', 'stem-surface__h', 'stem-surface__manquant', 'stem-color__o']
+[paires] TERMINÉ : 3040 paires, taux changement 0.164
+[2026-12-08T14:57:52] ÉTAPE paires : fin rc=0
+[2026-12-08T14:57:52] ÉTAPE champion : début
+[champion] class × family : 25 signatures, 34s écoulées
+[champion] class × cap-shape__x : 25 signatures, 69s écoulées
+[2026-12-08T15:08:49] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T15:08:49] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T15:08:49] ÉTAPE champion : début
+[champion] class × cap-shape__f : 25 signatures, 35s écoulées
+[champion] class × cap-shape__p : 25 signatures, 70s écoulées
+[champion] class × cap-shape__b : 25 signatures, 104s écoulées
+[champion] class × cap-shape__c : 25 signatures, 138s écoulées
+[champion] class × cap-shape__s : 25 signatures, 172s écoulées
+[champion] class × cap-shape__o : 25 signatures, 206s écoulées
+[champion] class × cap-shape__nb_modalites : 25 signatures, 240s écoulées
+[champion] class × Cap-surface__g : 25 signatures, 274s écoulées
+[champion] class × Cap-surface__h : 25 signatures, 308s écoulées
+[2026-12-08T15:23:51] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T15:23:51] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T15:23:51] ÉTAPE champion : début
+[champion] class × Cap-surface__t : 25 signatures, 35s écoulées
+[champion] class × Cap-surface__y : 25 signatures, 70s écoulées
+[champion] class × Cap-surface__e : 25 signatures, 105s écoulées
+[champion] class × Cap-surface__s : 25 signatures, 139s écoulées
+[champion] class × Cap-surface__l : 25 signatures, 174s écoulées
+[champion] class × Cap-surface__d : 25 signatures, 208s écoulées
+[champion] class × Cap-surface__w : 25 signatures, 244s écoulées
+[champion] class × Cap-surface__i : 25 signatures, 279s écoulées
+[champion] class × Cap-surface__k : 25 signatures, 313s écoulées
+[champion] class × Cap-surface__nb_modalites : 25 signatures, 347s écoulées
+[champion] class × Cap-surface__manquant : 25 signatures, 381s écoulées
+[champion] class × cap-color__e : 25 signatures, 415s écoulées
+[champion] class × cap-color__o : 25 signatures, 450s écoulées
+[champion] class × cap-color__n : 25 signatures, 484s écoulées
+[champion] class × cap-color__g : 25 signatures, 518s écoulées
+[champion] class × cap-color__r : 25 signatures, 553s écoulées
+[champion] class × cap-color__w : 25 signatures, 587s écoulées
+[champion] class × cap-color__y : 25 signatures, 622s écoulées
+[champion] class × cap-color__p : 25 signatures, 655s écoulées
+[champion] class × cap-color__b : 25 signatures, 690s écoulées
+[champion] class × cap-color__u : 25 signatures, 724s écoulées
+[champion] class × cap-color__l : 25 signatures, 759s écoulées
+[champion] class × cap-color__k : 25 signatures, 793s écoulées
+[champion] class × cap-color__nb_modalites : 25 signatures, 827s écoulées
+[champion] class × does-bruise-or-bleed__f : 25 signatures, 861s écoulées
+[champion] class × does-bruise-or-bleed__t : 25 signatures, 896s écoulées
+[champion] class × does-bruise-or-bleed__nb_modalites : 25 signatures, 896s écoulées
+[champion] class × gill-attachment__e : 25 signatures, 931s écoulées
+[champion] class × gill-attachment__a : 25 signatures, 966s écoulées
+[champion] class × gill-attachment__d : 25 signatures, 1001s écoulées
+[champion] class × gill-attachment__s : 25 signatures, 1036s écoulées
+[champion] class × gill-attachment__x : 25 signatures, 1071s écoulées
+[champion] class × gill-attachment__p : 25 signatures, 1105s écoulées
+[champion] class × gill-attachment__f : 25 signatures, 1140s écoulées
+[champion] class × gill-attachment__nb_modalites : 25 signatures, 1174s écoulées
+[champion] class × gill-attachment__manquant : 25 signatures, 1209s écoulées
+[champion] class × gill-spacing__c : 25 signatures, 1243s écoulées
+[champion] class × gill-spacing__d : 25 signatures, 1277s écoulées
+[champion] class × gill-spacing__f : 25 signatures, 1312s écoulées
+[champion] class × gill-spacing__nb_modalites : 25 signatures, 1347s écoulées
+[champion] class × gill-spacing__manquant : 25 signatures, 1381s écoulées
+[champion] class × gill-color__w : 25 signatures, 1416s écoulées
+[champion] class × gill-color__n : 25 signatures, 1451s écoulées
+[champion] class × gill-color__p : 25 signatures, 1486s écoulées
+[2026-12-08T15:53:43] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T15:53:43] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T15:53:43] ÉTAPE champion : début
+[champion] class × gill-color__u : 25 signatures, 49s écoulées
+[champion] class × gill-color__b : 25 signatures, 96s écoulées
+[champion] class × gill-color__g : 25 signatures, 143s écoulées
+[champion] class × gill-color__y : 25 signatures, 190s écoulées
+[champion] class × gill-color__r : 25 signatures, 238s écoulées
+[champion] class × gill-color__e : 25 signatures, 287s écoulées
+[champion] class × gill-color__o : 25 signatures, 334s écoulées
+[2026-12-08T16:08:48] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T16:08:48] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T16:08:48] ÉTAPE champion : début
+[champion] class × gill-color__k : 25 signatures, 35s écoulées
+[champion] class × gill-color__f : 25 signatures, 70s écoulées
+[champion] class × gill-color__nb_modalites : 25 signatures, 104s écoulées
+[champion] class × stem-root__s : 25 signatures, 138s écoulées
+[champion] class × stem-root__b : 25 signatures, 172s écoulées
+[champion] class × stem-root__r : 25 signatures, 206s écoulées
+[champion] class × stem-root__c : 25 signatures, 240s écoulées
+[champion] class × stem-root__f : 25 signatures, 274s écoulées
+[champion] class × stem-root__nb_modalites : 25 signatures, 309s écoulées
+[2026-12-08T16:23:47] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T16:23:47] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T16:23:47] ÉTAPE champion : début
+[champion] class × stem-root__manquant : 25 signatures, 35s écoulées
+[champion] class × stem-surface__y : 25 signatures, 69s écoulées
+[champion] class × stem-surface__s : 25 signatures, 103s écoulées
+[champion] class × stem-surface__k : 25 signatures, 137s écoulées
+[champion] class × stem-surface__i : 25 signatures, 171s écoulées
+[champion] class × stem-surface__h : 25 signatures, 205s écoulées
+[champion] class × stem-surface__t : 25 signatures, 239s écoulées
+[champion] class × stem-surface__g : 25 signatures, 273s écoulées
+[champion] class × stem-surface__f : 25 signatures, 307s écoulées
+[2026-12-08T16:38:39] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T16:38:39] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T16:38:39] ÉTAPE champion : début
+[champion] class × stem-surface__nb_modalites : 25 signatures, 35s écoulées
+[champion] class × stem-surface__manquant : 25 signatures, 70s écoulées
+[champion] class × stem-color__w : 25 signatures, 105s écoulées
+[champion] class × stem-color__y : 25 signatures, 139s écoulées
+[champion] class × stem-color__n : 25 signatures, 173s écoulées
+[champion] class × stem-color__b : 25 signatures, 208s écoulées
+[champion] class × stem-color__u : 25 signatures, 242s écoulées
+[champion] class × stem-color__l : 25 signatures, 277s écoulées
+[champion] class × stem-color__r : 25 signatures, 312s écoulées
+[champion] class × stem-color__p : 25 signatures, 346s écoulées
+[champion] class × stem-color__e : 25 signatures, 381s écoulées
+[champion] class × stem-color__k : 25 signatures, 416s écoulées
+[champion] class × stem-color__g : 25 signatures, 450s écoulées
+[champion] class × stem-color__o : 25 signatures, 485s écoulées
+[champion] class × stem-color__f : 25 signatures, 520s écoulées
+[champion] class × stem-color__nb_modalites : 25 signatures, 554s écoulées
+[champion] class × veil-type__u : 25 signatures, 588s écoulées
+[champion] class × veil-type__nb_modalites : 25 signatures, 622s écoulées
+[champion] class × veil-type__manquant : 25 signatures, 658s écoulées
+[champion] class × veil-color__w : 25 signatures, 693s écoulées
+[champion] class × veil-color__y : 25 signatures, 728s écoulées
+[champion] class × veil-color__e : 25 signatures, 763s écoulées
+[champion] class × veil-color__n : 25 signatures, 798s écoulées
+[champion] class × veil-color__u : 25 signatures, 832s écoulées
+[champion] class × veil-color__k : 25 signatures, 867s écoulées
+[champion] class × veil-color__nb_modalites : 25 signatures, 902s écoulées
+[champion] class × veil-color__manquant : 25 signatures, 938s écoulées
+[champion] class × has-ring__t : 25 signatures, 972s écoulées
+[champion] class × has-ring__f : 25 signatures, 1007s écoulées
+[champion] class × has-ring__nb_modalites : 25 signatures, 1007s écoulées
+[champion] class × ring-type__g : 25 signatures, 1042s écoulées
+[champion] class × ring-type__p : 25 signatures, 1078s écoulées
+[champion] class × ring-type__e : 25 signatures, 1112s écoulées
+[champion] class × ring-type__l : 25 signatures, 1147s écoulées
+[champion] class × ring-type__f : 25 signatures, 1181s écoulées
+[champion] class × ring-type__m : 25 signatures, 1215s écoulées
+[2026-12-08T17:08:44] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T17:08:44] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T17:08:44] ÉTAPE champion : début
+[champion] class × ring-type__r : 25 signatures, 36s écoulées
+[champion] class × ring-type__z : 25 signatures, 71s écoulées
+[champion] class × ring-type__nb_modalites : 25 signatures, 106s écoulées
+[champion] class × ring-type__manquant : 25 signatures, 141s écoulées
+[champion] class × Spore-print-color__w : 25 signatures, 176s écoulées
+[champion] class × Spore-print-color__p : 25 signatures, 210s écoulées
+[champion] class × Spore-print-color__k : 25 signatures, 245s écoulées
+[champion] class × Spore-print-color__r : 25 signatures, 279s écoulées
+[champion] class × Spore-print-color__u : 25 signatures, 314s écoulées
+[2026-12-08T17:23:39] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T17:23:39] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T17:23:39] ÉTAPE champion : début
+[champion] class × Spore-print-color__n : 25 signatures, 35s écoulées
+[champion] class × Spore-print-color__g : 25 signatures, 71s écoulées
+[champion] class × Spore-print-color__nb_modalites : 25 signatures, 106s écoulées
+[champion] class × Spore-print-color__manquant : 25 signatures, 141s écoulées
+[champion] class × habitat__d : 25 signatures, 175s écoulées
+[champion] class × habitat__m : 25 signatures, 210s écoulées
+[champion] class × habitat__g : 25 signatures, 245s écoulées
+[champion] class × habitat__h : 25 signatures, 279s écoulées
+[champion] class × habitat__l : 25 signatures, 314s écoulées
+[2026-12-08T17:38:42] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T17:38:42] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T17:38:42] ÉTAPE champion : début
+[champion] class × habitat__p : 25 signatures, 36s écoulées
+[champion] class × habitat__w : 25 signatures, 72s écoulées
+[champion] class × habitat__u : 25 signatures, 107s écoulées
+[champion] class × habitat__nb_modalites : 25 signatures, 141s écoulées
+[champion] class × season__u : 25 signatures, 176s écoulées
+[champion] class × season__a : 25 signatures, 211s écoulées
+[champion] class × season__w : 25 signatures, 246s écoulées
+[champion] class × season__s : 25 signatures, 281s écoulées
+[champion] class × season__nb_modalites : 25 signatures, 316s écoulées
+[champion] class × cap-diameter__min : 25 signatures, 351s écoulées
+[champion] class × cap-diameter__max : 25 signatures, 385s écoulées
+[champion] class × cap-diameter__largeur : 25 signatures, 419s écoulées
+[2026-12-08T17:53:43] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T17:53:43] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T17:53:43] ÉTAPE champion : début
+[champion] class × stem-height__min : 25 signatures, 36s écoulées
+[champion] class × stem-height__max : 25 signatures, 72s écoulées
+[champion] class × stem-height__largeur : 25 signatures, 106s écoulées
+[champion] class × stem-width__min : 25 signatures, 141s écoulées
+[champion] class × stem-width__max : 25 signatures, 176s écoulées
+[champion] class × stem-width__largeur : 25 signatures, 211s écoulées
+[champion] family × class : 25 signatures, 246s écoulées
+[champion] family × cap-shape__x : 25 signatures, 280s écoulées
+[champion] family × cap-shape__f : 25 signatures, 315s écoulées
+[2026-12-08T18:08:44] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T18:08:44] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T18:08:44] ÉTAPE champion : début
+[champion] family × cap-shape__p : 25 signatures, 36s écoulées
+[champion] family × cap-shape__b : 25 signatures, 72s écoulées
+[champion] family × cap-shape__c : 25 signatures, 107s écoulées
+[champion] family × cap-shape__s : 25 signatures, 141s écoulées
+[champion] family × cap-shape__o : 25 signatures, 176s écoulées
+[champion] family × cap-shape__nb_modalites : 25 signatures, 211s écoulées
+[champion] family × Cap-surface__g : 25 signatures, 246s écoulées
+[champion] family × Cap-surface__h : 25 signatures, 280s écoulées
+[champion] family × Cap-surface__t : 25 signatures, 314s écoulées
+[2026-12-08T18:23:40] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T18:23:40] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T18:23:40] ÉTAPE champion : début
+[champion] family × Cap-surface__y : 25 signatures, 36s écoulées
+[champion] family × Cap-surface__e : 25 signatures, 71s écoulées
+[champion] family × Cap-surface__s : 25 signatures, 106s écoulées
+[champion] family × Cap-surface__l : 25 signatures, 141s écoulées
+[champion] family × Cap-surface__d : 25 signatures, 176s écoulées
+[champion] family × Cap-surface__w : 25 signatures, 211s écoulées
+[champion] family × Cap-surface__i : 25 signatures, 246s écoulées
+[champion] family × Cap-surface__k : 25 signatures, 281s écoulées
+[champion] family × Cap-surface__nb_modalites : 25 signatures, 316s écoulées
+[champion] family × Cap-surface__manquant : 25 signatures, 351s écoulées
+[champion] family × cap-color__e : 25 signatures, 386s écoulées
+[champion] family × cap-color__o : 25 signatures, 420s écoulées
+[champion] family × cap-color__n : 25 signatures, 455s écoulées
+[champion] family × cap-color__g : 25 signatures, 489s écoulées
+[champion] family × cap-color__r : 25 signatures, 524s écoulées
+[champion] family × cap-color__w : 25 signatures, 558s écoulées
+[champion] family × cap-color__y : 25 signatures, 593s écoulées
+[champion] family × cap-color__p : 25 signatures, 627s écoulées
+[champion] family × cap-color__b : 25 signatures, 662s écoulées
+[champion] family × cap-color__u : 25 signatures, 696s écoulées
+[champion] family × cap-color__l : 25 signatures, 731s écoulées
+[champion] family × cap-color__k : 25 signatures, 766s écoulées
+[champion] family × cap-color__nb_modalites : 25 signatures, 800s écoulées
+[champion] family × does-bruise-or-bleed__f : 25 signatures, 834s écoulées
+[champion] family × does-bruise-or-bleed__t : 25 signatures, 868s écoulées
+[champion] family × does-bruise-or-bleed__nb_modalites : 25 signatures, 868s écoulées
+[champion] family × gill-attachment__e : 25 signatures, 903s écoulées
+[champion] family × gill-attachment__a : 25 signatures, 937s écoulées
+[champion] family × gill-attachment__d : 25 signatures, 972s écoulées
+[champion] family × gill-attachment__s : 25 signatures, 1007s écoulées
+[champion] family × gill-attachment__x : 25 signatures, 1041s écoulées
+[champion] family × gill-attachment__p : 25 signatures, 1076s écoulées
+[champion] family × gill-attachment__f : 25 signatures, 1110s écoulées
+[champion] family × gill-attachment__nb_modalites : 25 signatures, 1144s écoulées
+[champion] family × gill-attachment__manquant : 25 signatures, 1179s écoulées
+[champion] family × gill-spacing__c : 25 signatures, 1213s écoulées
+[champion] family × gill-spacing__d : 25 signatures, 1247s écoulées
+[champion] family × gill-spacing__f : 25 signatures, 1282s écoulées
+[champion] family × gill-spacing__nb_modalites : 25 signatures, 1316s écoulées
+[champion] family × gill-spacing__manquant : 25 signatures, 1350s écoulées
+[champion] family × gill-color__w : 25 signatures, 1385s écoulées
+[champion] family × gill-color__n : 25 signatures, 1421s écoulées
+[champion] family × gill-color__p : 25 signatures, 1456s écoulées
+[champion] family × gill-color__u : 25 signatures, 1492s écoulées
+[champion] family × gill-color__b : 25 signatures, 1527s écoulées
+[champion] family × gill-color__g : 25 signatures, 1562s écoulées
+[champion] family × gill-color__y : 25 signatures, 1597s écoulées
+[champion] family × gill-color__r : 25 signatures, 1632s écoulées
+[champion] family × gill-color__e : 25 signatures, 1667s écoulées
+[champion] family × gill-color__o : 25 signatures, 1702s écoulées
+[champion] family × gill-color__k : 25 signatures, 1737s écoulées
+[champion] family × gill-color__f : 25 signatures, 1772s écoulées
+[champion] family × gill-color__nb_modalites : 25 signatures, 1806s écoulées
+[champion] family × stem-root__s : 25 signatures, 1841s écoulées
+[champion] family × stem-root__b : 25 signatures, 1876s écoulées
+[champion] family × stem-root__r : 25 signatures, 1911s écoulées
+[champion] family × stem-root__c : 25 signatures, 1946s écoulées
+[champion] family × stem-root__f : 25 signatures, 1980s écoulées
+[champion] family × stem-root__nb_modalites : 25 signatures, 2015s écoulées
+[champion] family × stem-root__manquant : 25 signatures, 2049s écoulées
+[champion] family × stem-surface__y : 25 signatures, 2083s écoulées
+[champion] family × stem-surface__s : 25 signatures, 2117s écoulées
+[2026-12-08T19:08:51] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T19:08:51] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T19:08:51] ÉTAPE champion : début
+[champion] family × stem-surface__k : 25 signatures, 36s écoulées
+[champion] family × stem-surface__i : 25 signatures, 71s écoulées
+[champion] family × stem-surface__h : 25 signatures, 106s écoulées
+[champion] family × stem-surface__t : 25 signatures, 141s écoulées
+[champion] family × stem-surface__g : 25 signatures, 175s écoulées
+[champion] family × stem-surface__f : 25 signatures, 210s écoulées
+[champion] family × stem-surface__nb_modalites : 25 signatures, 244s écoulées
+[champion] family × stem-surface__manquant : 25 signatures, 278s écoulées
+[champion] family × stem-color__w : 25 signatures, 313s écoulées
+[2026-12-08T19:23:42] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T19:23:42] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T19:23:42] ÉTAPE champion : début
+[champion] family × stem-color__y : 25 signatures, 36s écoulées
+[champion] family × stem-color__n : 25 signatures, 71s écoulées
+[champion] family × stem-color__b : 25 signatures, 105s écoulées
+[champion] family × stem-color__u : 25 signatures, 141s écoulées
+[champion] family × stem-color__l : 25 signatures, 176s écoulées
+[champion] family × stem-color__r : 25 signatures, 210s écoulées
+[champion] family × stem-color__p : 25 signatures, 245s écoulées
+[champion] family × stem-color__e : 25 signatures, 279s écoulées
+[champion] family × stem-color__k : 25 signatures, 314s écoulées
+[2026-12-08T19:38:41] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T19:38:41] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T19:38:41] ÉTAPE champion : début
+[champion] family × stem-color__g : 25 signatures, 49s écoulées
+[champion] family × stem-color__o : 25 signatures, 97s écoulées
+[champion] family × stem-color__f : 25 signatures, 144s écoulées
+[champion] family × stem-color__nb_modalites : 25 signatures, 190s écoulées
+[champion] family × veil-type__u : 25 signatures, 237s écoulées
+[champion] family × veil-type__nb_modalites : 25 signatures, 286s écoulées
+[champion] family × veil-type__manquant : 25 signatures, 333s écoulées
+[champion] family × veil-color__w : 25 signatures, 380s écoulées
+[champion] family × veil-color__y : 25 signatures, 427s écoulées
+[champion] family × veil-color__e : 25 signatures, 473s écoulées
+[champion] family × veil-color__n : 25 signatures, 522s écoulées
+[champion] family × veil-color__u : 25 signatures, 569s écoulées
+[2026-12-08T19:53:43] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T19:53:44] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T19:53:44] ÉTAPE champion : début
+[champion] family × veil-color__k : 25 signatures, 38s écoulées
+[champion] family × veil-color__nb_modalites : 25 signatures, 74s écoulées
+[champion] family × veil-color__manquant : 25 signatures, 109s écoulées
+[champion] family × has-ring__t : 25 signatures, 144s écoulées
+[champion] family × has-ring__f : 25 signatures, 180s écoulées
+[champion] family × has-ring__nb_modalites : 25 signatures, 180s écoulées
+[champion] family × ring-type__g : 25 signatures, 215s écoulées
+[champion] family × ring-type__p : 25 signatures, 251s écoulées
+[champion] family × ring-type__e : 25 signatures, 286s écoulées
+[champion] family × ring-type__l : 25 signatures, 321s écoulées
+[2026-12-08T20:08:41] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T20:08:41] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T20:08:41] ÉTAPE champion : début
+[champion] family × ring-type__f : 25 signatures, 52s écoulées
+[champion] family × ring-type__m : 25 signatures, 103s écoulées
+[champion] family × ring-type__r : 25 signatures, 152s écoulées
+[champion] family × ring-type__z : 25 signatures, 201s écoulées
+[champion] family × ring-type__nb_modalites : 25 signatures, 249s écoulées
+[champion] family × ring-type__manquant : 25 signatures, 298s écoulées
+[2026-12-08T20:23:43] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T20:23:43] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T20:23:43] ÉTAPE champion : début
+[champion] family × Spore-print-color__w : 25 signatures, 37s écoulées
+[champion] family × Spore-print-color__p : 25 signatures, 72s écoulées
+[champion] family × Spore-print-color__k : 25 signatures, 107s écoulées
+[champion] family × Spore-print-color__r : 25 signatures, 141s écoulées
+[champion] family × Spore-print-color__u : 25 signatures, 177s écoulées
+[champion] family × Spore-print-color__n : 25 signatures, 212s écoulées
+[champion] family × Spore-print-color__g : 25 signatures, 246s écoulées
+[champion] family × Spore-print-color__nb_modalites : 25 signatures, 281s écoulées
+[champion] family × Spore-print-color__manquant : 25 signatures, 317s écoulées
+[2026-12-08T20:38:40] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T20:38:40] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T20:38:40] ÉTAPE champion : début
+[champion] family × habitat__d : 25 signatures, 49s écoulées
+[champion] family × habitat__m : 25 signatures, 95s écoulées
+[champion] family × habitat__g : 25 signatures, 141s écoulées
+[champion] family × habitat__h : 25 signatures, 187s écoulées
+[champion] family × habitat__l : 25 signatures, 233s écoulées
+[champion] family × habitat__p : 25 signatures, 280s écoulées
+[champion] family × habitat__w : 25 signatures, 328s écoulées
+[2026-12-08T20:53:45] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T20:53:45] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T20:53:45] ÉTAPE champion : début
+[champion] family × habitat__u : 25 signatures, 37s écoulées
+[champion] family × habitat__nb_modalites : 25 signatures, 72s écoulées
+[champion] family × season__u : 25 signatures, 107s écoulées
+[champion] family × season__a : 25 signatures, 142s écoulées
+[champion] family × season__w : 25 signatures, 177s écoulées
+[champion] family × season__s : 25 signatures, 212s écoulées
+[champion] family × season__nb_modalites : 25 signatures, 247s écoulées
+[champion] family × cap-diameter__min : 25 signatures, 281s écoulées
+[champion] family × cap-diameter__max : 25 signatures, 316s écoulées
+[2026-12-08T21:08:40] ÉTAPE moteur1 : CSV présent, sautée
+[2026-12-08T21:08:40] ÉTAPE paires : CSV présent, sautée
+[2026-12-08T21:08:40] ÉTAPE champion : début
+[champion] family × cap-diameter__largeur : 25 signatures, 36s écoulées
+[champion] family × stem-height__min : 25 signatures, 71s écoulées
+[champion] family × stem-height__max : 25 signatures, 105s écoulées
+[champion] family × stem-height__largeur : 25 signatures, 139s écoulées
+[champion] family × stem-width__min : 25 signatures, 173s écoulées
+[champion] family × stem-width__max : 25 signatures, 207s écoulées
+[champion] family × stem-width__largeur : 25 signatures, 241s écoulées
+[champion] TERMINÉ : 7600 signatures
+[2026-12-08T21:12:43] ÉTAPE champion : fin rc=0
+[2026-12-08T21:12:43] CAMPAGNE TERMINÉE
