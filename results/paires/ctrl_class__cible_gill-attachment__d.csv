@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,gill-attachment__d,gill-attachment__a,gill-spacing__f,NULL_CONTRADICTED,SATURATED,True
+class,gill-attachment__d,gill-attachment__a,cap-diameter__largeur,NULL_CONTRADICTED,SATURATED,True
+class,gill-attachment__d,gill-attachment__a,Spore-print-color__w,NULL_CONTRADICTED,SATURATED,True
+class,gill-attachment__d,gill-attachment__a,veil-color__y,NULL_CONTRADICTED,SATURATED,True
+class,gill-attachment__d,gill-spacing__f,cap-diameter__largeur,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-attachment__d,gill-spacing__f,Spore-print-color__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-attachment__d,gill-spacing__f,veil-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-attachment__d,cap-diameter__largeur,Spore-print-color__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-attachment__d,cap-diameter__largeur,veil-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-attachment__d,Spore-print-color__w,veil-color__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False

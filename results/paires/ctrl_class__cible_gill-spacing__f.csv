@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,gill-spacing__f,gill-attachment__e,gill-color__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-spacing__f,gill-attachment__e,gill-color__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-spacing__f,gill-attachment__e,gill-color__o,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-spacing__f,gill-attachment__e,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-spacing__f,gill-color__g,gill-color__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-spacing__f,gill-color__g,gill-color__o,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-spacing__f,gill-color__g,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-spacing__f,gill-color__e,gill-color__o,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,gill-spacing__f,gill-color__e,gill-attachment__manquant,NULL_CONTRADICTED,DIVERGENT,True
+class,gill-spacing__f,gill-color__o,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False

@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,ring-type__nb_modalites,stem-surface__manquant,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,stem-surface__manquant,ring-type__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,stem-surface__manquant,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,stem-surface__manquant,gill-spacing__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,season__u,ring-type__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,season__u,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,season__u,gill-spacing__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,ring-type__f,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,ring-type__f,gill-spacing__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__nb_modalites,gill-attachment__manquant,gill-spacing__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False

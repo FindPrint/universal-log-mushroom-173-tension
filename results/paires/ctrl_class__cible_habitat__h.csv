@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,habitat__h,habitat__w,habitat__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__w,habitat__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__w,habitat__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__w,habitat__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__p,habitat__l,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__p,habitat__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__p,habitat__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__l,habitat__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__l,habitat__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__h,habitat__d,habitat__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False

@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,ring-type__l,family,ring-type__m,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__l,family,ring-type__r,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__l,family,cap-diameter__min,NULL_CONTRADICTED,DIVERGENT,True
+class,ring-type__l,family,ring-type__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__l,ring-type__m,ring-type__r,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__l,ring-type__m,cap-diameter__min,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__l,ring-type__m,ring-type__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__l,ring-type__r,cap-diameter__min,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__l,ring-type__r,ring-type__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,ring-type__l,cap-diameter__min,ring-type__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False

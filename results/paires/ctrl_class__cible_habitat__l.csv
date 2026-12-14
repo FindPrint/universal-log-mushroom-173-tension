@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,habitat__l,habitat__p,habitat__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,habitat__p,habitat__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,habitat__p,has-ring__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,habitat__p,habitat__h,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,habitat__nb_modalites,habitat__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,habitat__nb_modalites,has-ring__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,habitat__nb_modalites,habitat__h,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,habitat__w,has-ring__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,habitat__w,habitat__h,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__l,has-ring__f,habitat__h,NULL_CONTRADICTED,NULL_CONTRADICTED,False

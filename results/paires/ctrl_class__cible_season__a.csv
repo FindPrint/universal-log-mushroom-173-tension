@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,season__a,family,season__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,season__a,family,ring-type__e,NULL_CONTRADICTED,DIVERGENT,True
+class,season__a,family,veil-color__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,season__a,family,gill-color__g,NULL_CONTRADICTED,DIVERGENT,True
+class,season__a,season__s,ring-type__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,season__a,season__s,veil-color__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,season__a,season__s,gill-color__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,season__a,ring-type__e,veil-color__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,season__a,ring-type__e,gill-color__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,season__a,veil-color__manquant,gill-color__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False

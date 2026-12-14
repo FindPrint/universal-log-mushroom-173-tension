@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,habitat__p,cap-diameter__largeur,gill-attachment__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,cap-diameter__largeur,stem-height__max,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,cap-diameter__largeur,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,cap-diameter__largeur,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,gill-attachment__s,stem-height__max,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,gill-attachment__s,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,gill-attachment__s,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,stem-height__max,season__u,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,stem-height__max,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,habitat__p,season__u,stem-surface__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
