@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-color__p,stem-height__max,stem-color__w,NULL_CONTRADICTED,SATURATED,True
+class,stem-color__p,stem-height__max,stem-color__u,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-color__p,stem-height__max,stem-color__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__p,stem-height__max,stem-color__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__p,stem-color__w,stem-color__u,NULL_CONTRADICTED,SATURATED,True
+class,stem-color__p,stem-color__w,stem-color__b,NULL_CONTRADICTED,SATURATED,True
+class,stem-color__p,stem-color__w,stem-color__e,NULL_CONTRADICTED,SATURATED,True
+class,stem-color__p,stem-color__u,stem-color__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__p,stem-color__u,stem-color__e,NULL_CONTRADICTED,SATURATED,True
+class,stem-color__p,stem-color__b,stem-color__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False

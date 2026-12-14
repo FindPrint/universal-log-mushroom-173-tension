@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-height__max,stem-height__largeur,veil-color__manquant,DIVERGENT,NULL_CONTRADICTED,True
+class,stem-height__max,stem-height__largeur,Spore-print-color__k,DIVERGENT,NULL_CONTRADICTED,True
+class,stem-height__max,stem-height__largeur,cap-color__nb_modalites,DIVERGENT,NULL_CONTRADICTED,True
+class,stem-height__max,stem-height__largeur,Cap-surface__nb_modalites,DIVERGENT,NULL_CONTRADICTED,True
+class,stem-height__max,veil-color__manquant,Spore-print-color__k,DIVERGENT,NULL_CONTRADICTED,True
+class,stem-height__max,veil-color__manquant,cap-color__nb_modalites,DIVERGENT,NULL_CONTRADICTED,True
+class,stem-height__max,veil-color__manquant,Cap-surface__nb_modalites,DIVERGENT,NULL_CONTRADICTED,True
+class,stem-height__max,Spore-print-color__k,cap-color__nb_modalites,DIVERGENT,NULL_CONTRADICTED,True
+class,stem-height__max,Spore-print-color__k,Cap-surface__nb_modalites,DIVERGENT,DIVERGENT,False
+class,stem-height__max,cap-color__nb_modalites,Cap-surface__nb_modalites,DIVERGENT,NULL_CONTRADICTED,True

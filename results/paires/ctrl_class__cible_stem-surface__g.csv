@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-surface__g,stem-surface__nb_modalites,stem-surface__i,NULL_CONTRADICTED,SATURATED,True
+class,stem-surface__g,stem-surface__nb_modalites,stem-surface__k,NULL_CONTRADICTED,SATURATED,True
+class,stem-surface__g,stem-surface__nb_modalites,stem-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-surface__g,stem-surface__nb_modalites,stem-surface__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-surface__g,stem-surface__i,stem-surface__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-surface__g,stem-surface__i,stem-surface__t,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-surface__g,stem-surface__i,stem-surface__s,NULL_CONTRADICTED,SATURATED,True
+class,stem-surface__g,stem-surface__k,stem-surface__t,NULL_CONTRADICTED,SATURATED,True
+class,stem-surface__g,stem-surface__k,stem-surface__s,NULL_CONTRADICTED,SATURATED,True
+class,stem-surface__g,stem-surface__t,stem-surface__s,NULL_CONTRADICTED,SATURATED,True

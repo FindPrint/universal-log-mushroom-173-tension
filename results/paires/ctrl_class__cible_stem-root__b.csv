@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-root__b,season__u,stem-surface__s,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,season__u,stem-root__r,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,season__u,gill-attachment__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,season__u,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,stem-surface__s,stem-root__r,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,stem-surface__s,gill-attachment__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,stem-surface__s,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,stem-root__r,gill-attachment__p,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,stem-root__r,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__b,gill-attachment__p,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False

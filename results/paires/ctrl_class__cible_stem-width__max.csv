@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-width__max,Cap-surface__manquant,stem-root__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,Cap-surface__manquant,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,Cap-surface__manquant,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,Cap-surface__manquant,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,stem-root__nb_modalites,ring-type__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,stem-root__nb_modalites,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,stem-root__nb_modalites,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,ring-type__nb_modalites,does-bruise-or-bleed__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,ring-type__nb_modalites,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-width__max,does-bruise-or-bleed__f,Cap-surface__y,NULL_CONTRADICTED,NULL_CONTRADICTED,False

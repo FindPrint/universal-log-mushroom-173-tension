@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-root__c,Spore-print-color__manquant,family,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__c,Spore-print-color__manquant,Cap-surface__y,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-root__c,Spore-print-color__manquant,gill-color__b,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-root__c,Spore-print-color__manquant,stem-color__e,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-root__c,family,Cap-surface__y,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-root__c,family,gill-color__b,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-root__c,family,stem-color__e,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-root__c,Cap-surface__y,gill-color__b,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-root__c,Cap-surface__y,stem-color__e,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-root__c,gill-color__b,stem-color__e,NULL_CONTRADICTED,DIVERGENT,True

@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,veil-color__e,veil-color__n,veil-color__w,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-color__e,veil-color__n,has-ring__nb_modalites,NULL_CONTRADICTED,DIVERGENT,True
+class,veil-color__e,veil-color__n,stem-height__largeur,NULL_CONTRADICTED,DIVERGENT,True
+class,veil-color__e,veil-color__n,Cap-surface__h,NULL_CONTRADICTED,DIVERGENT,True
+class,veil-color__e,veil-color__w,has-ring__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-color__e,veil-color__w,stem-height__largeur,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-color__e,veil-color__w,Cap-surface__h,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-color__e,has-ring__nb_modalites,stem-height__largeur,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-color__e,has-ring__nb_modalites,Cap-surface__h,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,veil-color__e,stem-height__largeur,Cap-surface__h,NULL_CONTRADICTED,NULL_CONTRADICTED,False

@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-height__largeur,veil-color__e,does-bruise-or-bleed__nb_modalites,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,veil-color__e,gill-attachment__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,veil-color__e,habitat__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,veil-color__e,veil-color__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,does-bruise-or-bleed__nb_modalites,gill-attachment__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,does-bruise-or-bleed__nb_modalites,habitat__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,does-bruise-or-bleed__nb_modalites,veil-color__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,gill-attachment__d,habitat__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,gill-attachment__d,veil-color__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-height__largeur,habitat__d,veil-color__k,NULL_CONTRADICTED,NULL_CONTRADICTED,False

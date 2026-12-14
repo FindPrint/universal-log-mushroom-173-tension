@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-color__e,gill-spacing__c,stem-color__n,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,gill-spacing__c,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,gill-spacing__c,cap-color__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,gill-spacing__c,has-ring__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,stem-color__n,gill-attachment__manquant,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,stem-color__n,cap-color__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,stem-color__n,has-ring__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,gill-attachment__manquant,cap-color__g,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,gill-attachment__manquant,has-ring__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-color__e,cap-color__g,has-ring__f,NULL_CONTRADICTED,NULL_CONTRADICTED,False

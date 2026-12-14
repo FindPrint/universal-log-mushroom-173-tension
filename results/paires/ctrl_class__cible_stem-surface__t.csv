@@ -1,0 +1,11 @@
+control,target,flux1,flux2,verdict_full,verdict_pair,changed_pair
+class,stem-surface__t,Cap-surface__g,cap-diameter__min,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-surface__t,Cap-surface__g,Cap-surface__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-surface__t,Cap-surface__g,gill-color__e,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-surface__t,Cap-surface__g,season__nb_modalites,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-surface__t,cap-diameter__min,Cap-surface__d,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-surface__t,cap-diameter__min,gill-color__e,NULL_CONTRADICTED,NULL_CONTRADICTED,False
+class,stem-surface__t,cap-diameter__min,season__nb_modalites,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-surface__t,Cap-surface__d,gill-color__e,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-surface__t,Cap-surface__d,season__nb_modalites,NULL_CONTRADICTED,DIVERGENT,True
+class,stem-surface__t,gill-color__e,season__nb_modalites,NULL_CONTRADICTED,DIVERGENT,True
